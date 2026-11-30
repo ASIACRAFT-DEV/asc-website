@@ -1500,7 +1500,7 @@ const GUIDE = [
   {
     title: 'Get the modpack & log in',
     body:
-      'Grab the <b>CobbleAsia modpack</b> from our Discord — it is <b>required</b> to join, since Season 2 runs on a custom interface. Launch Minecraft 1.21.1 (Fabric) and add the server: <b>play.cobbleasia.net</b>. On your first join you’ll register an account — type <code>/register &lt;password&gt;</code>, and use <code>/login &lt;password&gt;</code> each time after that. Keep your password safe; staff can reset it if needed.',
+      'Grab the <b>CobbleAsia modpack</b> from our Discord — it is <b>required</b> to join, since Season 2 runs on a custom interface. Launch Minecraft 1.21.1 (Fabric) and add the server: <b>play.cobbleasia.net</b>. You’ll arrive in the <b>Cobble Asia Network lobby</b>: open the server selector with <code>/servers</code> (or the selector item in your hotbar) and pick <b>Cobblemon</b>. On your first time in Cobblemon you’ll register an account — type <code>/register &lt;password&gt;</code>, and use <code>/login &lt;password&gt;</code> each time after that. Keep your password safe; staff can reset it if needed.',
     cmds: ['/register <password>', '/login <password>'],
   },
   {
@@ -1551,6 +1551,12 @@ const GUIDE = [
 //  SERVER NEWS (landing hub). Newest first. Link points to a feature page.
 // =====================================================================
 const NEWS = [
+  {
+    tag: 'Update',
+    title: 'New network lobby, Christmas skins in the Nexus Crate, Area Zero goes festive',
+    body: 'Live now. <strong>play.cobbleasia.net</strong> takes you to the new <strong>Cobble Asia Network lobby</strong> (pick Cobblemon with <code>/servers</code>), the <strong>Christmas skins</strong> are in the Nexus Crate, and from <strong>Dec 1</strong> Area Zero has <strong>Yule bosses</strong>, <strong>staff bounties</strong> and <strong>Nexus Key fragments</strong> (<code>/nexuskey</code>), plus free flight with <code>/tempfly</code>. Also: <code>/activity</code>, and fixes for Poké Balls lost mid-catch, Paradox Energy spawns and Mystery Wormhole Pokémon.',
+    link: 'patchnotes.html',
+  },
   {
     tag: 'Event',
     title: 'The holiday season is here: 20% off, free /fly, Christmas skins and three December events',
@@ -1648,6 +1654,26 @@ const NEWS = [
 //  newest first. `type` per change is one of: new | improved | fixed.
 // =====================================================================
 const PATCHNOTES = [
+  {
+    date: '2026-11-30',
+    tag: 'Update',
+    title: 'Christmas maintenance: network lobby, Christmas skins, December Area Zero event, free flight and fixes',
+    changes: [
+      { type: 'new', text: '🌐 <strong>Cobble Asia Network lobby.</strong> <strong>play.cobbleasia.net</strong> now takes you to our new network lobby. Open the server selector with <code>/servers</code> (or the selector item in your hotbar) and pick <strong>Cobblemon</strong>. Cobblemon still needs Minecraft 1.21.1 with the CobbleAsia modpack; <code>/install</code> in the lobby shows the one-click installer and the install guide.' },
+      { type: 'new', text: '⚔️ <strong>RuneBlock Open Beta: December 5.</strong> Our fantasy MMORPG <strong>RuneBlock</strong> is in the same <code>/servers</code> selector and opens its Open Beta on <strong>December 5</strong>. It runs on Minecraft 1.21.11 with its own client, so it needs a different setup from Cobblemon.' },
+      { type: 'new', text: '🎅 <strong>Christmas skins in the Nexus Crate (live now).</strong> The rare Christmas row is in: Santa Snorlax, Sleighbell Stantler, Candy Cane Sylveon, Gift-Wrap Mimikyu, Yule Queen Lopunny, and Yule Princess Gardevoir, who becomes the <strong>Yule Empress</strong> when she Mega Evolves. They can also come <strong>shiny</strong>.' },
+      { type: 'new', text: '🎄 <strong>Yule bosses in Area Zero (Dec 1–31).</strong> From 12:00 AM GMT+8 on Dec 1, some Area Zero <strong>Alpha</strong> bosses arrive as a Christmas-skinned Snorlax, Stantler, Sylveon, Mimikyu, Lopunny or Gardevoir, with a server-wide announcement. The top damage dealer always gets a <strong>Nexus Key fragment</strong>, and every other player who dealt at least 5% of the damage has a 25% chance at one.' },
+      { type: 'new', text: '🔑 <strong>Nexus Key fragments.</strong> Collect a <strong>Head</strong>, a <strong>Shaft</strong> and <strong>Teeth</strong>, then use <code>/nexuskey</code> (or right-click a fragment) to forge them into a full <strong>Nexus Key</strong>. <code>/nexuskey all</code> forges as many as you can. If a part is missing, it shows which ones you have and takes nothing. Fragments go to <code>/mail</code> if your inventory is full.' },
+      { type: 'new', text: '🎯 <strong>Staff bounties in Area Zero (Dec 1–31).</strong> When a staff member walks into Area Zero, the whole server is told. Defeat them inside Area Zero for a chance at a <strong>Legendary Core</strong> or a <strong>Nexus Key fragment</strong>. Rewards have cooldowns per staff member and a daily limit per player.' },
+      { type: 'new', text: '🪽 <strong>Free flight for everyone (Dec 1–31).</strong> From 12:00 AM GMT+8 on Dec 1, <code>/tempfly</code> turns flight on and off for every player, and <code>/fly</code> works for everyone while the event is on. <code>/tempfly time</code> shows how long is left. It stays on through relogs and restarts, clan claims no longer take it away, and like any flight it’s off in the Warzone, dungeons, the Breakout arena and Area Zero’s no-fly zone. When the event ends you’re lowered gently with Slow Falling.' },
+      { type: 'new', text: '📊 <strong><code>/activity</code>: when is everyone online?</strong> <code>/activity</code> (or <code>/peakhours</code>) shows the average number of players online over the last 14 days, in 2-hour blocks in GMT+8, with the busiest hours highlighted. If you log in at a quiet time (fewer than 5 online), you get a one-time note with the busiest hours.' },
+      { type: 'fixed', text: '⚾ <strong>Poké Balls no longer vanish if you teleport mid-catch.</strong> Using <code>/spawn</code>, <code>/home</code> or flying away while a ball was still shaking deleted the ball and left the Pokémon free. A thrown ball now keeps its area loaded until the catch finishes, so the catch should complete even after you leave. Logging out or dying mid-catch still lets the Pokémon break free (diabloxn).' },
+      { type: 'fixed', text: '🌋 <strong>Paradox Energy legendary spawns next to the right player.</strong> When the bar fills, the legendary now spawns next to the player whose kill or boss reward filled it, if they’re inside Area Zero. Before, it went to whoever joined the server earliest among recent contributors (shimmy_sam).' },
+      { type: 'fixed', text: '🎣 <strong>Mystery Wormhole Pokémon prizes are delivered.</strong> Pokémon won from a Mystery Wormhole were announced but never given. They now go to your party or PC (vittoriooo_).' },
+      { type: 'fixed', text: '🥚 <strong>Egg Hatch passive works on breeding eggs.</strong> The <code>/passive</code> Egg Hatch speed-up now also applies to eggs from the breeding system (shimmy_sam).' },
+      { type: 'fixed', text: '🏰 <strong>Stuck damage numbers in dungeons.</strong> Floating damage numbers that stayed behind after fights are now cleaned up, which also cuts frame drops (shimmy_sam).' },
+    ],
+  },
   {
     date: '2026-11-28',
     tag: 'Event',
@@ -3418,7 +3444,7 @@ const FAQ = [
     items: [
       {
         q: 'How do I join? What is the server IP?',
-        a: 'The IP is <code>play.cobbleasia.net</code>. Cobble Asia runs on <b>Minecraft 1.21.1 (Fabric)</b>, so you need our modpack installed first — grab it and the step-by-step install guides from our <a class="js-discord" href="#">Discord</a>. Everything you need (downloads, launchers, versions) lives there.',
+        a: 'The IP is <code>play.cobbleasia.net</code>. Cobble Asia runs on <b>Minecraft 1.21.1 (Fabric)</b>, so you need our modpack installed first — grab it and the step-by-step install guides from our <a class="js-discord" href="#">Discord</a>. When you join you arrive in the network lobby: type <code>/servers</code> and pick <b>Cobblemon</b>. Everything you need (downloads, launchers, versions) lives there.',
       },
       {
         q: 'I get a "NETWORK PROTOCOL ERROR" / Connection refused when joining',

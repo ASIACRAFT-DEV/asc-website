@@ -3,16 +3,17 @@
 //  load this file instead and share the Cobble Asia page scripts.
 //  To open voting on a list, paste its RuneBlock vote link into VOTE_SITES.
 //  Do not reuse Cobble Asia's links: those votes count for Cobble Asia.
+//  Game facts checked against the live OBT server on 2026-12-01.
 // =====================================================================
 const SERVER = {
   "name": "RuneBlock",
   "home": "runeblock.html",
   "patchnotes": "rb-patchnotes.html",
-  "ip": "51.79.202.18",
+  "ip": "play.cobbleasia.net",
   "discord": "https://discord.gg/qB3ExYsUAH",
   "mc": "1.21.11",
-  "commandHint": "try &quot;class&quot;, &quot;temple&quot; or &quot;trade&quot;",
-  "patchHint": "try &quot;horse&quot;, &quot;skill&quot; or &quot;gems&quot;"
+  "commandHint": "try &quot;party&quot;, &quot;dungeon&quot; or &quot;travel&quot;",
+  "patchHint": "try &quot;casket&quot;, &quot;Act&quot; or &quot;potion&quot;"
 };
 
 const FEATURES = {
@@ -23,24 +24,28 @@ const FEATURES = {
     "tag": "/class",
     "category": "Character",
     "featured": true,
-    "blurb": "Choose one of five classes and shape it through its subclass paths.",
-    "intro": "Every adventurer follows one of five classes: Warrior, Archer, Mage, Priest or Rogue. Your class sets your skills and your role in a party. Its subclasses are branches of your skill tree, so your build grows from the paths you invest in.",
+    "blurb": "Choose one of five classes and grow it through three subclass branches.",
+    "intro": "Every adventurer follows one of five classes: Warrior, Archer, Mage, Priest or Rogue. Your class sets your weapons, your skills and your role in a party. Its three subclasses are branches of your skill tree, so your build grows from the branches you invest in.",
     "how": [
       {
-        "title": "Pick your class",
-        "body": "Use /class to browse the five classes and /class choose &lt;class&gt; to take one. You can choose at any level."
+        "title": "Pick your class on the tutorial island",
+        "body": "At the Awakening Shrine, right-click the crystal or type /class and choose. If you skipped the tutorial, use /class choose &lt;class&gt;."
       },
       {
         "title": "Know your role",
-        "body": "Warriors fight on the front line, Archers deal ranged damage, Mages deal spell damage, Priests heal, and Rogues deal melee damage."
+        "body": "Warriors hold the front line, Archers deal ranged damage, Mages deal spell damage, Priests heal, and Rogues deal melee damage."
       },
       {
-        "title": "Follow a subclass path",
-        "body": "Warrior has Guardian, Samurai and Berserker. Archer has Marksman and Ranger, with a third branch, Falconer, still being built. Mage has Elementalist, Arcanist and Riftwalker. Priest has Inquisitor, Oracle and Druid. Rogue has Assassin, Reaver and Swashbuckler."
+        "title": "Use your class weapons",
+        "body": "Warrior: axes, greatswords, hammers and katanas. Archer: bows and crossbows. Mage: wands, staffs and grimoires. Priest: staffs, sceptres, halberds and sickles. Rogue: daggers, krises, rapiers and sabres. A weapon made for another class hits like an empty hand, and only Archers can shoot bows."
+      },
+      {
+        "title": "Grow a subclass branch",
+        "body": "Warrior: Guardian, Samurai, Berserker. Archer: Marksman, Ranger, Falconer. Mage: Elementalist, Arcanist, Riftwalker. Priest: Inquisitor, Oracle, Druid. Rogue: Assassin, Reaver, Swashbuckler. Branches open at level 20 in /skilltree, and you can invest in more than one."
       },
       {
         "title": "Choose with care",
-        "body": "Class changes are switched off for now, so your class stays with your character. A Tome of Rebirth resets your skill tree and stat points, but not your class."
+        "body": "Class changes are off for now, so your class stays with your character. A Tome of Rebirth resets your skill tree and stat points, but not your class."
       }
     ],
     "commands": [
@@ -54,47 +59,47 @@ const FEATURES = {
       },
       {
         "cmd": "/class info &lt;class&gt;",
-        "desc": "Read about a class and its skills."
+        "desc": "Read about a class."
       },
       {
         "cmd": "/class choose &lt;class&gt;",
-        "desc": "Choose your class."
+        "desc": "Choose your class if you skipped the tutorial."
       }
     ],
     "notes": [
       "There is no separate subclass pick. The skill tree branches you invest in are your build.",
-      "The Tome of Rebirth is sold at the General Store."
+      "The Tome of Rebirth costs 5,000 Gold at Old Fenn's General Store in Cyrandel."
     ]
   },
   "rb-skill-trees": {
-    "name": "Skill Trees",
+    "name": "Skill Trees, Levels & Stats",
     "short": "Skill Trees",
     "accent": "azure",
     "tag": "/skilltree",
     "category": "Character",
     "featured": true,
-    "blurb": "Spend Skill Points and Souls on the skills, upgrades and passives of your class.",
-    "intro": "Your class skills, ultimates and passives all come from your class skill tree. You earn Skill Points as you level up, then decide which branches to push deeper.",
+    "blurb": "Level up to 70, spend stat points, and buy skills with Skill Points and Souls.",
+    "intro": "Every level gives you stat points and Skill Points. Stat points make you stronger in one direction; Skill Points and Souls buy the skills, upgrades, ultimates and passives in your class skill tree.",
     "how": [
       {
-        "title": "Earn your points",
-        "body": "You gain Skill Points as you level up. Nodes also cost Souls, which you collect by defeating monsters."
+        "title": "Level up",
+        "body": "Kill monsters and finish quests for XP. The level cap is 70 for now and rises as new Acts and regions arrive. Monsters more than 8 levels below you give only a quarter of their XP and Souls."
       },
       {
-        "title": "Open your tree",
-        "body": "Use /skilltree to open the tree for your class. A core section leads out to the subclass branches, your ultimates and advanced nodes."
+        "title": "Spend stat points",
+        "body": "Each level gives 2 stat points for Strength, Defence, Dexterity, Agility, Intelligence or Spirit, up to 100 in one stat. Open /stats to spend them."
       },
       {
-        "title": "Work your way in",
-        "body": "A node needs the nodes before it, and the deeper nodes of a branch need points already spent in that branch."
+        "title": "Earn Skill Points",
+        "body": "You get 1 Skill Point per level up to 50, then 1 every 2 levels: 60 at level 70. A whole tree costs more than that, so pick your path."
       },
       {
-        "title": "Commit to a keystone",
-        "body": "Keystones come in opposing pairs. Taking one locks you out of the other."
+        "title": "Buy nodes",
+        "body": "Open /skilltree. A node costs Skill Points and Souls, and needs your level and the nodes before it. Subclass branches open at level 20, ultimates at 30 and 60, and keystones at 50. Keystones come in pairs: taking one locks the other."
       },
       {
         "title": "Change your mind",
-        "body": "In a town you can refund the last node of a path for its Skill Points and part of its Souls. A Tome of Rebirth resets the whole tree and returns the Souls you spent."
+        "body": "Inside a town, out of combat, you can refund the last node of a path for its Skill Points and half its Souls. A Tome of Rebirth resets the whole tree anywhere and returns everything."
       }
     ],
     "commands": [
@@ -117,10 +122,23 @@ const FEATURES = {
       {
         "cmd": "/skilltree refund &lt;node&gt;",
         "desc": "Refund the last node of a path while in a town."
+      },
+      {
+        "cmd": "/stats",
+        "desc": "Open your stats."
+      },
+      {
+        "cmd": "/stats add &lt;stat&gt; [amount]",
+        "desc": "Spend stat points."
+      },
+      {
+        "cmd": "/souls",
+        "desc": "See your Souls and your Soul Vessel cap."
       }
     ],
     "notes": [
-      "The trees are still being built. Some nodes are marked \"effect not in the game yet\" and do nothing for now, so read a node before you buy it."
+      "Your first ability is free when you awaken your class.",
+      "Your Soul Vessel holds 1,000 + 50 × level² Souls. Souls above that are lost."
     ]
   },
   "rb-combat": {
@@ -130,34 +148,34 @@ const FEATURES = {
     "tag": "/skills",
     "category": "Combat",
     "featured": true,
-    "blurb": "Cast skills with mouse combos or rebindable keys, and fight alongside a party.",
-    "intro": "Combat runs on a skill bar of three active skills and one ultimate. You can cast with mouse combos, with skill keys, or with both, and spend stat points to suit your build.",
+    "blurb": "Cast with skill keys or mouse combos, and learn the rules that keep you alive.",
+    "intro": "Combat runs on a skill bar of three active skills and one ultimate. Cast with the RuneBlock client's skill keys or with mouse combos. Mages and Priests also fire beams with a left-click.",
     "how": [
       {
         "title": "Set your skill bar",
-        "body": "Use /skills to see your skills and /skills bind &lt;1-4&gt; &lt;skill&gt; to change a slot. Slot 4 holds your ultimate."
+        "body": "Use /skills to see your skills and /skills bind &lt;1-4&gt; &lt;skill&gt; to change a slot. Slots 1 to 3 hold actives; slot 4 holds your ultimate."
       },
       {
-        "title": "Cast with combos",
-        "body": "Click R-L-R, R-R-R or R-L-L for slots 1 to 3 and R-R-L for your ultimate. Archers use L-R-L, L-L-L, L-R-R and L-L-R, because right-click fires the bow."
+        "title": "Cast with skill keys",
+        "body": "R, Z and V cast slots 1 to 3, and Left Alt casts your ultimate. Rebind them under Options, Controls, RuneBlock."
       },
       {
-        "title": "Or use skill keys",
-        "body": "The RuneBlock client adds skill keys, set to R, Z, V and Left Alt by default. Rebind them under Options, Controls, RuneBlock."
+        "title": "Or cast with combos",
+        "body": "Hold your weapon and click R-L-R, R-R-R or R-L-L for slots 1 to 3 and R-R-L for your ultimate. Archers with a bow use L-R-L, L-L-L, L-R-R and L-L-R, because right-click shoots."
       },
       {
-        "title": "Spend your stats",
-        "body": "Level-ups give stat points for Strength, Defence, Dexterity, Agility, Intelligence and Spirit. Open /stats to spend them."
+        "title": "Beams for Mages and Priests",
+        "body": "Left-click with a wand, staff or grimoire fires a beam. A Priest's staff or sceptre fires three beams that also heal a party member they pass through."
       },
       {
-        "title": "Team up",
-        "body": "Parties hold up to four players, with no friendly fire. Members nearby earn bonus XP from kills."
+        "title": "Mind your Souls",
+        "body": "When you die you lose 25% of the Souls you carry and keep your gear. If you die carrying no Souls, your whole inventory drops."
       }
     ],
     "commands": [
       {
         "cmd": "/skills",
-        "desc": "View your skills."
+        "desc": "View your skills and skill bar."
       },
       {
         "cmd": "/skills bind &lt;1-4&gt; &lt;skill&gt;",
@@ -165,93 +183,74 @@ const FEATURES = {
       },
       {
         "cmd": "/skillkeys",
-        "desc": "See your casting options."
+        "desc": "See how you cast."
       },
       {
         "cmd": "/skillkeys mouse on|off",
         "desc": "Turn mouse combos on or off."
       },
       {
-        "cmd": "/stats",
-        "desc": "Open your stats."
-      },
-      {
-        "cmd": "/stats add &lt;stat&gt; [amount]",
-        "desc": "Spend points on strength, endurance, dexterity, agility, intellect or spirit."
-      },
-      {
-        "cmd": "/arcane party invite &lt;player&gt;",
-        "desc": "Invite a player to your party."
-      },
-      {
-        "cmd": "/arcane party accept",
-        "desc": "Accept a party invite."
-      },
-      {
-        "cmd": "/arcane party leave",
-        "desc": "Leave your party."
-      },
-      {
-        "cmd": "/pc &lt;message&gt;",
-        "desc": "Send a message to your party."
+        "cmd": "/damagenumbers [on|off]",
+        "desc": "Show or hide floating damage numbers."
       },
       {
         "cmd": "/combatlog [all|party|enemies|off]",
         "desc": "Choose what the battle log shows in chat."
+      },
+      {
+        "cmd": "/power",
+        "desc": "See your Combat Power."
+      },
+      {
+        "cmd": "/power top [class|all] [page]",
+        "desc": "See the Combat Power leaderboard."
       }
     ],
     "notes": [
-      "Souls protect you when you die: you lose a share of the Souls you carry and keep your gear. If you die carrying no Souls, your whole inventory drops.",
-      "A monster's drops belong to the player who dealt the most damage. Rare drops go straight into that player's bag."
+      "Monster drops and caskets go to the player who dealt the most damage. Kill Gold, Souls and XP go to the player who lands the killing blow.",
+      "You can't be hurt right after logging in until you move, attack or use something (up to 2 minutes).",
+      "Totems of Undying don't work on RuneBlock."
     ]
   },
   "rb-gear": {
-    "name": "Gear, Rune Caskets & Identification",
+    "name": "Gear, Rune Caskets & the Item Revealer",
     "short": "Gear",
     "accent": "amber",
-    "tag": "/identify",
+    "tag": "Item Revealer",
     "category": "Gear",
     "featured": true,
-    "blurb": "Find Rune Caskets in the wild, identify them and chase better rolls.",
-    "intro": "Monsters in the open world can drop Rune Caskets, sealed boxes that hold a weapon, a piece of armour or an accessory. Identify one to find out what you got and how well it rolled.",
+    "blurb": "Monsters drop sealed caskets. The Item Revealer opens them; the Blacksmith melts what you don't need.",
+    "intro": "Gear comes from Rune Caskets that monsters drop in the open world. Each casket is sealed until the Item Revealer in Cyrandel opens it. Every piece has a level, rolled bonus stats and, for weapons, a class.",
     "how": [
       {
         "title": "Find a casket",
-        "body": "Hostile monsters in the open world can drop caskets, from Common up to Mythic. Monsters far below your level drop none."
+        "body": "Hostile monsters in the open world can drop caskets, from Common up to Mythic. The casket goes straight into the bag of the player who dealt the most damage. Monsters 8 or more levels below you drop none."
       },
       {
-        "title": "Identify it",
-        "body": "Hold the casket in your main hand, then right-click it or type /identify to reveal the item inside."
+        "title": "Open it at the Item Revealer",
+        "body": "Bring sealed caskets to the Item Revealer by the smiths' row in Cyrandel. Opening one costs Gold: more for higher levels and rarer caskets."
+      },
+      {
+        "title": "Check the requirements",
+        "body": "Gear shows the level, and for weapons the class, it needs. From level 20, items also need stat points. Gear you can't use gives nothing, and a weapon you can't use hits like an empty hand."
       },
       {
         "title": "Read the rolls",
-        "body": "Identified gear rolls bonus stats, and higher rarities roll more of them. Better rolls show in brighter colours, the best earn up to three stars, and holding Shift with the RuneBlock client shows the exact roll."
+        "body": "Each bonus stat rolls within a range. Great rolls get ✦ stars, and holding Shift shows each roll's place in its range. Rarer gear rolls more stats and has more gem slots."
       },
       {
-        "title": "Fill your accessory slots",
-        "body": "You can wear a necklace, a bracelet and two rings. Use /accessories to open the slots."
-      },
-      {
-        "title": "Forge and repair",
-        "body": "The Blacksmith in Cyrandel forges gear from monster parts, metal and Souls. Armour wears down as you take hits, gives less as it wears, and gives nothing once broken, so have the Blacksmith repair it for Gold."
+        "title": "Melt, repair, wear",
+        "body": "Hob Marrin the Blacksmith melts unwanted gear and sealed caskets for Gold and repairs worn armour. Use /accessories for your two rings, bracelet and necklace."
       }
     ],
     "commands": [
-      {
-        "cmd": "/identify",
-        "desc": "Identify the casket in your main hand."
-      },
       {
         "cmd": "/accessories",
         "desc": "Open your accessory slots."
       },
       {
-        "cmd": "/arcane gear",
-        "desc": "See your gear bonuses and active sets."
-      },
-      {
         "cmd": "/itemlock",
-        "desc": "Lock the item in your hand so it can't be dropped."
+        "desc": "Lock the item in your hand so it can't be dropped, melted or traded."
       },
       {
         "cmd": "/unlock",
@@ -259,516 +258,482 @@ const FEATURES = {
       }
     ],
     "notes": [
-      "Weapons and accessories never lose condition. Only armour does.",
-      "To drop an item you press the drop key twice, so a single press can't throw away your gear."
+      "Rarities: Common (white), Uncommon (green), Rare (blue), Epic (purple), Legendary (gold), Mythic (red).",
+      "Pressing Q once doesn't drop an item: press it again within 2 seconds.",
+      "Older gear from before the November gear update can no longer be crafted, bought or dropped.",
+      "Armour wears down a little with every hit and 10% when you die, and protects less as it wears."
     ]
   },
   "rb-gems": {
     "name": "Gems & the Gemsmith",
     "short": "Gems",
     "accent": "emerald",
-    "tag": "Gemsmith",
+    "tag": "Ione Vess",
     "category": "Gear",
     "featured": false,
     "blurb": "Socket elemental gems into your gear for extra damage, defence and special effects.",
-    "intro": "Gems come in five elements: Fire, Water, Thunder, Earth and Air. Set in a weapon, a gem adds damage of its element. Set in armour, it adds defence against that element.",
+    "intro": "Gems come in five elements: fire, water, thunder, earth and air. Socket them into weapons for elemental damage or into armour for elemental defence.",
     "how": [
       {
-        "title": "Collect gems",
-        "body": "Elite monsters and bosses can drop Cracked gems of a random element."
+        "title": "Find gems",
+        "body": "Elite monsters (5%) and bosses (50%) drop Cracked gems of a random element."
       },
       {
         "title": "Combine them",
-        "body": "Take matching gems to the Gemsmith in Cyrandel, next to the Blacksmith, and combine them into a higher tier: Cracked, Chipped, Polished, Flawless, Perfect and Radiant."
+        "body": "At Ione Vess the Gemsmith in Cyrandel, combine 4 gems into 1 of the next tier: Cracked, Chipped, Polished, Flawless, Perfect, Radiant. It's free."
       },
       {
-        "title": "Socket your gear",
-        "body": "Hold the item in your main hand and socket gems at the Gemsmith. Rarer gear has more sockets, and accessories have none."
+        "title": "Socket them",
+        "body": "The Gemsmith sockets gems for free. A weapon gem adds damage of its element; an armour gem adds defence against it. Socketing is permanent."
       },
       {
-        "title": "Unlock a special",
-        "body": "Enough high-tier gems of one element give an item that element's special. Weapons gain Inferno, Curse, Chain Lightning, Quake or Gale. Armour gains Ignition, Recovery, Surge, Fortification or Evasion."
+        "title": "Unlock specials",
+        "body": "Two or more Tier IV or higher gems of one element in one item unlock a special effect, such as Inferno or Chain Lightning on weapons."
       }
     ],
     "commands": [],
     "notes": [
-      "A socketed gem can't be removed, so check the confirm screen before you accept."
+      "Rarer gear has more gem slots: 1 on Common and Uncommon, up to 3 on Legendary and Mythic. Accessories have none."
     ]
   },
-  "rb-nightmare-temple": {
-    "name": "Nightmare Temple",
-    "short": "Temple",
+  "rb-alchemy": {
+    "name": "Potions & the Alchemist",
+    "short": "Potions",
     "accent": "ember",
-    "tag": "/temple",
-    "category": "Endgame",
-    "featured": true,
-    "blurb": "Take on five themed boss courts across rising difficulties.",
-    "intro": "The Nightmare Temple is an instanced boss dungeon for parties of up to four. Season 1, The Four Courts, sends you through the Court of Stone, the Court of Tides, the Court of Cinders and the Court of Gales, then on to the Elemental Throne.",
-    "how": [
-      {
-        "title": "Choose your court",
-        "body": "Use /temple to open the menu and pick a court and a difficulty. Courts open in order as you clear them."
-      },
-      {
-        "title": "Climb the difficulties",
-        "body": "Normal, Hard and Nightmare are open. Clear all five courts on one difficulty to open the next."
-      },
-      {
-        "title": "Prepare the run",
-        "body": "Pick one of seven blessings to help you. Affixes make a run harder, the selection on offer changes every week, and higher difficulties require them."
-      },
-      {
-        "title": "Beat the boss",
-        "body": "Watch the ground for telegraphed attacks and manage the resurrections your party shares."
-      },
-      {
-        "title": "Grow stronger",
-        "body": "Clears pay Nightmare Sparks and Divine Armaments. These raise your Penetration and Resilience, which only count inside the Temple."
-      }
-    ],
-    "commands": [
-      {
-        "cmd": "/temple",
-        "desc": "Open the Temple menu."
-      },
-      {
-        "cmd": "/temple select &lt;dungeon&gt; &lt;difficulty&gt;",
-        "desc": "Set the court and difficulty."
-      },
-      {
-        "cmd": "/temple affix &lt;affix&gt;",
-        "desc": "Switch an affix on or off."
-      },
-      {
-        "cmd": "/temple blessing &lt;blessing&gt;",
-        "desc": "Choose your blessing."
-      },
-      {
-        "cmd": "/temple start",
-        "desc": "Start the run."
-      },
-      {
-        "cmd": "/temple ready",
-        "desc": "Confirm a ready check."
-      },
-      {
-        "cmd": "/temple decline",
-        "desc": "Decline a ready check."
-      },
-      {
-        "cmd": "/temple leave",
-        "desc": "Leave the run."
-      },
-      {
-        "cmd": "/temple stats",
-        "desc": "View your Temple stats."
-      },
-      {
-        "cmd": "/temple stats upgrade &lt;penetration|resilience&gt; [points]",
-        "desc": "Spend Sparks on a Temple stat."
-      },
-      {
-        "cmd": "/temple armaments",
-        "desc": "Manage your Divine Armaments."
-      },
-      {
-        "cmd": "/temple rewards",
-        "desc": "See what clears can pay."
-      },
-      {
-        "cmd": "/temple records",
-        "desc": "See the Temple records."
-      },
-      {
-        "cmd": "/temple claim",
-        "desc": "Collect rewards that didn't fit in your bag."
-      }
-    ],
-    "notes": [
-      "Each court pays its full rewards once a day. Further clears pay a small assist reward.",
-      "Hard and Nightmare have extra party requirements, which the menu lists before you enter."
-    ]
-  },
-  "rb-guardian-raids": {
-    "name": "Guardian Raids",
-    "short": "Raids",
-    "accent": "solar",
-    "tag": "/guardian",
-    "category": "Endgame",
-    "featured": true,
-    "blurb": "Track a guardian through its habitat, break its armour and harvest its soul.",
-    "intro": "Guardian Raids are instanced hunts for one to four players. Nine guardians wait across three raid levels, from Thornback the Bramble Tusk up to Azkharoth the God-Eater. Find your target and bring it down inside the 20-minute limit.",
-    "how": [
-      {
-        "title": "Choose a guardian",
-        "body": "Use /guardian to open the menu. Guardians unlock one after another as you clear them, and higher raid levels ask for a higher level and more Combat Power."
-      },
-      {
-        "title": "Hunt it down",
-        "body": "A wounded guardian flees to another hunting ground, so your party has to find it again. A Flare shows where it went."
-      },
-      {
-        "title": "Break and stagger",
-        "body": "Break its parts to weaken it, and deal enough damage during a stagger check to knock it down."
-      },
-      {
-        "title": "Use your battle items",
-        "body": "Everyone enters with Healing Potions, Flares, Destruction Bombs and Whirlwind Grenades. Most other consumables don't work inside."
-      },
-      {
-        "title": "Harvest the soul",
-        "body": "After a win, harvest the guardian's soul for your rewards. You get one harvest a day, reset at 00:00 UTC."
-      }
-    ],
-    "commands": [
-      {
-        "cmd": "/guardian",
-        "desc": "Open the raid menu."
-      },
-      {
-        "cmd": "/guardian select &lt;guardian&gt;",
-        "desc": "Pick a guardian."
-      },
-      {
-        "cmd": "/guardian start",
-        "desc": "Start the raid."
-      },
-      {
-        "cmd": "/guardian ready",
-        "desc": "Confirm a ready check."
-      },
-      {
-        "cmd": "/guardian decline",
-        "desc": "Decline a ready check."
-      },
-      {
-        "cmd": "/guardian leave",
-        "desc": "Leave the raid."
-      },
-      {
-        "cmd": "/guardian use &lt;potion|flare|bomb|grenade&gt;",
-        "desc": "Use a battle item."
-      },
-      {
-        "cmd": "/guardian soul on|off",
-        "desc": "Choose whether your next win spends today's harvest."
-      },
-      {
-        "cmd": "/guardian harvest",
-        "desc": "Harvest the soul after a win."
-      },
-      {
-        "cmd": "/guardian records",
-        "desc": "See the raid records."
-      },
-      {
-        "cmd": "/power",
-        "desc": "Check your Combat Power."
-      }
-    ],
-    "notes": [
-      "Your party shares three resurrections for the whole raid.",
-      "Walking out of a raid that is still running gives you the Guardian's Curse, which locks you out of raids for a while."
-    ]
-  },
-  "rb-trial-of-reflection": {
-    "name": "Trial of Reflection",
-    "short": "Trial",
-    "accent": "azure",
-    "tag": "/mirror",
-    "category": "Endgame",
+    "tag": "Alchemist",
+    "category": "Gear",
     "featured": false,
-    "blurb": "Step into a solo duel against a mirror image of your own character.",
-    "intro": "The Trial of Reflection is a solo fight against yourself. Your reflection is built from your own character, so a stronger you means a stronger opponent.",
+    "blurb": "Buy healing, mana and elixir potions from the Alchemist in Cyrandel.",
+    "intro": "The Alchemist sells potions for Gold. They heal a share of your maximum health, refill mana or give you a short boost.",
     "how": [
       {
-        "title": "Enter the trial",
-        "body": "Use /mirror to check whether you are ready, then /mirror start to step into the arena alone."
+        "title": "Buy",
+        "body": "Talk to the Alchemist by the smiths' row in Cyrandel. Left-click buys one potion, right-click buys five."
       },
       {
-        "title": "Face your reflection",
-        "body": "It wears what you wear, draws its health from your maximum health and hits with your own weapon's strength."
+        "title": "Drink",
+        "body": "All potions share one 3-second cooldown. Some need level 15."
       },
       {
-        "title": "Learn its moves",
-        "body": "Its attacks depend on your class and take the names of skills you know. Read each telegraph and move out of the way."
+        "title": "Carry limits",
+        "body": "You can carry 30 healing, 30 mana and 20 elixir potions in your bag and offhand."
+      }
+    ],
+    "commands": [],
+    "notes": [
+      "Healing: Minor Healing Draught (25 Gold, 25% health), Healing Draught (60, 45%, level 15), Mending Tonic (50, 50% over 10 s).",
+      "Mana: Minor Mana Draught (25, 30%), Mana Draught (60, 60%, level 15).",
+      "Elixirs (3 minutes): Might (+8% damage), Stoneskin (+8% defence), Precision (+5% crit) for 100 each; Ember Ward (+20% fire defence) for 80. Swiftness Draught (Speed I, 2 minutes) for 40.",
+      "Prices are still being balanced during the Open Beta."
+    ]
+  },
+  "rb-story": {
+    "name": "The Story & Quest Journal",
+    "short": "Story",
+    "accent": "solar",
+    "tag": "J · Journal",
+    "category": "Adventure",
+    "featured": true,
+    "blurb": "Six Acts and 61 main quests lead you from Cyrandel across Shinkara.",
+    "intro": "The main story is told in Acts, each set in its own region. It starts by itself when you leave the tutorial island, and each Act leads into the next.",
+    "how": [
+      {
+        "title": "Act 1 · Cyrandel (levels 1–10)",
+        "body": "Pell waits on the west road outside Cyrandel's gate. 12 quests."
       },
       {
-        "title": "Claim your reward",
-        "body": "Win before time runs out to earn Souls on your first pass. A loss costs nothing, and you can try again after a short wait."
+        "title": "Act 2 · Briar Glen (10–16)",
+        "body": "Elder Wren in the farmland village. 10 quests."
+      },
+      {
+        "title": "Act 3 · Elderwood (16–25)",
+        "body": "Tamsin Rook at the edge of the old forest. 10 quests."
+      },
+      {
+        "title": "Act 4 · Dusthaven (25–30)",
+        "body": "Captain Rusk at Tent-Ville. 9 quests."
+      },
+      {
+        "title": "Act 5 · Frostfall (30–40)",
+        "body": "Lodgekeeper Marta Sleet at the Ski Resort. 10 quests."
+      },
+      {
+        "title": "Act 6 · Havenport (40–50)",
+        "body": "Harbourmaster Orla Brine at Port City. 10 quests."
       }
     ],
     "commands": [
       {
-        "cmd": "/mirror",
-        "desc": "Check your trial status."
+        "cmd": "/arcane journal",
+        "desc": "Open your Quest Journal (or press J)."
       },
       {
-        "cmd": "/mirror start",
-        "desc": "Begin the trial."
+        "cmd": "/track next",
+        "desc": "Switch the quest your arrow follows."
       },
       {
-        "cmd": "/mirror leave",
-        "desc": "Leave the trial."
+        "cmd": "/track list",
+        "desc": "List your active quests."
+      },
+      {
+        "cmd": "/track on|off",
+        "desc": "Show or hide the quest tracker and arrow."
+      },
+      {
+        "cmd": "/codex",
+        "desc": "Open the Adventurer's Codex (or press O)."
       }
     ],
-    "notes": []
+    "notes": [
+      "Quest levels are recommendations, not locks.",
+      "More Acts arrive with new regions."
+    ]
+  },
+  "rb-neptar": {
+    "name": "The World of Shinkara",
+    "short": "The World",
+    "accent": "emerald",
+    "tag": "/travel",
+    "category": "Adventure",
+    "featured": false,
+    "blurb": "Eight regions of rising danger, seven towns, inns and fast travel.",
+    "intro": "Shinkara is a hand-built world: you are always in adventure mode, with no building or claiming. Monsters get stronger the farther a region lies from Cyrandel.",
+    "how": [
+      {
+        "title": "Know the regions",
+        "body": "Monster levels by region: Cyrandel 1–10, Briar Glen 8–18, Elderwood 12–25, Dusthaven 18–30, Frostfall 25–40, Havenport 35–50, Saffron Oasis 45–60, Stonehelm 55–70."
+      },
+      {
+        "title": "Read the zones",
+        "body": "Green zones are safe and yellow zones are neutral. Outside them, other players can attack you."
+      },
+      {
+        "title": "Travel fast",
+        "body": "Walk near Sanctuaries and Teleport Gates to discover them. Travel is free from a Sanctuary or Gate; from anywhere else it costs a Teleport Crystal (100 Gold at the General Store). Some towns need level 16 or 31."
+      },
+      {
+        "title": "Rest at inns",
+        "body": "Each of the seven towns has an Innkeeper. Resting costs 20 Souls, heals you, makes the inn your respawn point and gives Well Rested: +25% kill XP for 30 minutes."
+      },
+      {
+        "title": "Ride",
+        "body": "Buy a horse from /stable and summon it with /mount. Mounts can't enter dungeons."
+      }
+    ],
+    "commands": [
+      {
+        "cmd": "/travel",
+        "desc": "Open fast travel (or press N)."
+      },
+      {
+        "cmd": "/travel &lt;place&gt;",
+        "desc": "Travel to a place you have discovered."
+      },
+      {
+        "cmd": "/map",
+        "desc": "Open the world map (or press M)."
+      },
+      {
+        "cmd": "/zone",
+        "desc": "See the nearest town and the monster camps around you."
+      },
+      {
+        "cmd": "/arcane rest",
+        "desc": "Restore health and mana at a Sanctuary."
+      }
+    ],
+    "notes": [
+      "When you die you return at the inn you last rested at, or else the nearest Sanctuary you have discovered."
+    ]
+  },
+  "rb-wild-hunts": {
+    "name": "Camps, Elites & Rares",
+    "short": "Hunting",
+    "accent": "crimson",
+    "tag": "/zone",
+    "category": "Combat",
+    "featured": false,
+    "blurb": "Monster packs, camp elites and rare monsters that drop better caskets.",
+    "intro": "Monsters roam in packs around players and gather in 24 camps with fixed level ranges. Elites guard the camps, and the longer you hunt, the likelier a rare monster appears.",
+    "how": [
+      {
+        "title": "Find a camp",
+        "body": "Use /zone to see camps within 1,500 blocks with their levels, distance and direction."
+      },
+      {
+        "title": "Beat the elite",
+        "body": "Each camp has one elite, marked ♛, with more health, a telegraphed Slam and better drops. It returns 90 seconds after it falls."
+      },
+      {
+        "title": "Catch a rare",
+        "body": "Awakened monsters drop a Rare armour casket. Vault-Runners flee and pay Gold as you hit them. Hollowed monsters hide as barrels, lanterns or chests and drop a Rare armour casket and 60 Souls. The killer gets the reward."
+      }
+    ],
+    "commands": [
+      {
+        "cmd": "/zone",
+        "desc": "See nearby camps and their levels."
+      }
+    ],
+    "notes": [
+      "A monster that strays more than 40 blocks from where it spawned walks home."
+    ]
   },
   "rb-world-bosses": {
-    "name": "World Bosses & Mossgrave Cellars",
+    "name": "World Bosses",
     "short": "World Bosses",
-    "accent": "crimson",
+    "accent": "ember",
     "tag": "/bosses",
-    "category": "World",
+    "category": "Endgame",
     "featured": true,
-    "blurb": "Join other players against five bosses in the open world, then spend their keys in the Mossgrave Cellars.",
-    "intro": "Five world bosses have lairs across NEPTAR: the Hollow Stalker in the Early Lands, the Ashen Colossus and Frost Wyrm in the Midlands, and the Silent Commander and Echo of Azkharoth in the Endlands.",
+    "blurb": "Five bosses wake in the open world without a timer. Rain and a distant horn warn you first.",
+    "intro": "Five world bosses guard lairs across Shinkara. Anyone can join the fight, and everyone who helps is rewarded.",
     "how": [
       {
-        "title": "Watch for the warning",
-        "body": "The server announces a boss before it wakes. Use /bosses to see where each one lives and when it returns."
+        "title": "Find them",
+        "body": "Hollow Stalker (near Westfield, Cyrandel region), Ashen Colossus and Frost Wyrm (Frostfall), Silent Commander (Stonehelm) and the Echo of Azkharoth (east of the Desert Oasis). /bosses shows each lair and whether the boss is awake."
       },
       {
-        "title": "Fight together",
-        "body": "Everyone who deals a meaningful share of the damage earns rewards, so you don't need to land the final blow."
+        "title": "Watch for the signs",
+        "body": "A boss wakes 45 to 75 minutes after its last fight. In the minute before, players near the lair get rain, rumbles and a distant horn."
       },
       {
-        "title": "Collect your rewards",
-        "body": "Rewards include Souls, Gold, a monster part unique to that boss and a Mossgrave Cellars Key. The top damage dealer earns extra."
+        "title": "Bring friends",
+        "body": "A boss gains 35% health for each extra player nearby."
       },
       {
-        "title": "Open the Cellars",
-        "body": "Hold the key and speak to the Mossgrave Warden in Cyrandel, or use /dungeon start mossgrave_cellars. Parties of up to four can enter together."
-      },
-      {
-        "title": "Survive the rooms",
-        "body": "Fight through the rooms to the boss. There are no resurrections: alone, dying ends the run. In a party, you return when a living member reaches the next checkpoint."
+        "title": "Earn your share",
+        "body": "Deal at least 5% of the damage and be online when it falls for Souls, Gold and a boss part. The top damage dealer gets extra."
       }
     ],
     "commands": [
       {
         "cmd": "/bosses",
-        "desc": "See the world bosses, their lairs and timers."
+        "desc": "See the world bosses and whether they are awake."
+      }
+    ],
+    "notes": [
+      "A boss nobody fights for 30 minutes withdraws into the wilds."
+    ]
+  },
+  "rb-dungeons": {
+    "name": "Mossgrave Cellars",
+    "short": "Dungeon",
+    "accent": "violet",
+    "tag": "/dungeon",
+    "category": "Endgame",
+    "featured": true,
+    "blurb": "Hunt the Grave-Warden Herald for a key, then clear four rooms and a boss with up to four players.",
+    "intro": "Mossgrave Cellars is RuneBlock's first dungeon: four combat rooms and a boss, balanced for level 8, for 1 to 4 players at level 3 or higher.",
+    "how": [
+      {
+        "title": "Hunt the Herald",
+        "body": "The Grave-Warden Herald, a level 6 Key Guardian, appears among wild monsters in the Cyrandel region and patrols east of the town. Deal at least 10% of its damage (or stay in a party with someone who did) for a Mossgrave Cellars Key."
       },
+      {
+        "title": "Enter",
+        "body": "Hold the key in your main hand and right-click the Mossgrave Warden in Cyrandel, or use /dungeon start mossgrave_cellars. Your party must be within 16 blocks."
+      },
+      {
+        "title": "Survive",
+        "body": "There are no resurrections. Alone, dying ends the run. In a party you become a ghost until someone reaches the next checkpoint. You have 20 minutes."
+      },
+      {
+        "title": "Collect",
+        "body": "Everyone gets 120 Souls, 600 XP and grave sinew. Your first clear adds 200 Souls and a casket. There is a 35% chance of a key back."
+      }
+    ],
+    "commands": [
       {
         "cmd": "/dungeon list",
-        "desc": "List the dungeons and your clears."
+        "desc": "List the dungeons."
       },
       {
-        "cmd": "/dungeon start mossgrave_cellars",
-        "desc": "Enter with the key in your hand."
+        "cmd": "/dungeon start &lt;dungeon&gt;",
+        "desc": "Start a run with the key in your hand."
       },
       {
         "cmd": "/dungeon ready",
-        "desc": "Confirm a ready check."
+        "desc": "Accept the ready check."
       },
       {
         "cmd": "/dungeon decline",
-        "desc": "Decline a ready check."
+        "desc": "Decline the ready check."
       },
       {
         "cmd": "/dungeon leave",
-        "desc": "Leave the run."
+        "desc": "Leave your run."
       },
       {
         "cmd": "/dungeon info",
-        "desc": "See your run or your record."
+        "desc": "See your current run."
       }
     ],
     "notes": [
-      "The key is spent when the run starts."
+      "Mounts, ender pearls, chorus fruit and totems are blocked inside."
     ]
   },
-  "rb-adventurers-guild": {
-    "name": "The Adventurers' Guild",
-    "short": "Guild",
+  "rb-mounts": {
+    "name": "Mounts & Pets",
+    "short": "Mounts",
     "accent": "amber",
-    "tag": "/guild",
-    "category": "World",
-    "featured": true,
-    "blurb": "Register with the Guild, take contracts and earn your way up the ranks.",
-    "intro": "The Adventurers' Guild gives you paid work across NEPTAR. Take contracts in any town, earn Gold and reputation, and prove yourself to climb from rank F to rank C.",
+    "tag": "/stable",
+    "category": "Adventure",
+    "featured": false,
+    "blurb": "Buy a horse for Gold, call it with a whistle and ascend it to faster rarities.",
+    "intro": "Your stable holds your mounts and pets. Horses are sold for Gold, and rarer horses run faster.",
     "how": [
       {
-        "title": "Register",
-        "body": "Once you have a class and reach the required level, speak to the Guild Registrar in Cyrandel."
+        "title": "Buy a horse",
+        "body": "Open /stable: Dusk 500, Ashen 1,500, Sable 4,000, Dreadsteed 15,000 and Nethersteed 40,000 Gold. Your first mount comes with a Mount Whistle."
       },
       {
-        "title": "Take a contract",
-        "body": "Contract Officers in all seven towns post monster hunts, deliveries, bounties, escorts and event contracts. A daily board refreshes at 00:00 UTC."
+        "title": "Ride",
+        "body": "Use /mount or the whistle to call your active mount."
       },
       {
-        "title": "Follow the tracker",
-        "body": "Accepted contracts appear in your quest tracker. Party members who hold the same hunt or bounty can share kills."
-      },
-      {
-        "title": "Hand it in",
-        "body": "Return to any Contract Officer to collect your Gold and reputation."
-      },
-      {
-        "title": "Earn a promotion",
-        "body": "Reputation and materials move you up at the Registrar. Ranks D and C also require you to pass a promotion trial."
+        "title": "Ascend",
+        "body": "A mount or pet at its level cap can ascend one rarity for Souls and Gold."
       }
     ],
     "commands": [
-      {
-        "cmd": "/guild",
-        "desc": "See your Guild profile."
-      },
-      {
-        "cmd": "/guild contracts",
-        "desc": "Browse the contract board."
-      },
-      {
-        "cmd": "/guild active",
-        "desc": "See the contracts you hold."
-      },
-      {
-        "cmd": "/track",
-        "desc": "Show or hide the quest tracker."
-      },
-      {
-        "cmd": "/track next",
-        "desc": "Switch to the next tracked quest."
-      }
-    ],
-    "notes": [
-      "Contracts can only be accepted and handed in at a Contract Officer.",
-      "Some hunts only count monsters from a named camp. The contract tells you when this applies."
-    ]
-  },
-  "rb-neptar": {
-    "name": "The World of NEPTAR",
-    "short": "NEPTAR",
-    "accent": "emerald",
-    "tag": "/map",
-    "category": "World",
-    "featured": true,
-    "blurb": "Explore seven towns and three regions of rising danger, on foot or on horseback.",
-    "intro": "NEPTAR is an open world of seven towns: Cyrandel, Rural Village, Ski Resort, Tent-Ville, Port City, Desert Oasis and Mountain Village. The land is split into the Early Lands, the Midlands and the Endlands, and monsters grow stronger as you travel further out.",
-    "how": [
-      {
-        "title": "Find your bearings",
-        "body": "Use /map for the world map and /zone to see which region you are in and which grinding camps are nearby."
-      },
-      {
-        "title": "Fight at the camps",
-        "body": "Twenty-four grinding camps stay stocked with monsters while players are nearby. Fighting far below your level pays much less."
-      },
-      {
-        "title": "Travel fast",
-        "body": "Discover a town's Teleport Gate to add it to /travel. Travelling while away from a Gate costs a Teleport Crystal, and each region opens at a set level."
-      },
-      {
-        "title": "Ride a horse",
-        "body": "Buy a Dusk, Ashen or Sable Horse at /stable. Call it with your Horse Whistle or /mount. Horses use Energy while ridden and recover it while resting."
-      },
-      {
-        "title": "Rest and recover",
-        "body": "Rest at a Sanctuary to restore your health and mana, or visit an Innkeeper in any town for the Well Rested XP bonus."
-      }
-    ],
-    "commands": [
-      {
-        "cmd": "/map",
-        "desc": "Open the world map."
-      },
-      {
-        "cmd": "/zone",
-        "desc": "See your region and nearby camps."
-      },
-      {
-        "cmd": "/travel [place]",
-        "desc": "Fast travel to a place you have discovered."
-      },
-      {
-        "cmd": "/arcane rest",
-        "desc": "Rest at a Sanctuary."
-      },
       {
         "cmd": "/stable",
-        "desc": "Manage and buy horses."
+        "desc": "Open your stable (also /mounts)."
       },
       {
         "cmd": "/mount",
-        "desc": "Call or send away your active horse."
+        "desc": "Call and ride your mount (also /ride)."
       },
       {
-        "cmd": "/codex",
-        "desc": "Open the Adventurer's Codex."
+        "cmd": "/pets",
+        "desc": "Open your pets."
       },
       {
-        "cmd": "/bestiary",
-        "desc": "See the creatures you have defeated."
+        "cmd": "/pet",
+        "desc": "Call or dismiss your active pet."
       },
       {
-        "cmd": "/music [on|off]",
-        "desc": "See what's playing, or turn the music on or off."
+        "cmd": "/wardrobe",
+        "desc": "Change the look of your gear, pets and mounts."
       }
     ],
     "notes": [
-      "Cyrandel's town centre is a safe zone with no PvP and no monsters. The other towns have no PvP, but monsters can roam there.",
-      "Horses can't be called inside the Nightmare Temple, Guardian Raids or the Trial of Reflection.",
-      "A horse you are riding comes with you when you fast travel."
+      "Mounts are blocked in dungeons and raids.",
+      "Closed beta testers receive the Firstlight Lanternling pet and Firstlight Lynx mount from December 5."
     ]
   },
   "rb-bank-and-trade": {
-    "name": "Royal Bank & Player Trading",
-    "short": "Bank & Trade",
-    "accent": "solar",
+    "name": "Parties, Trading & the Bank",
+    "short": "Social",
+    "accent": "azure",
     "tag": "/trade",
-    "category": "Economy",
+    "category": "Social",
     "featured": false,
-    "blurb": "Store your valuables at the Royal Bank and trade safely with other players.",
-    "intro": "The Royal Bank of Cyrandel keeps your items safe in a personal vault, and the trade window lets you swap items and Gold directly with another player.",
+    "blurb": "Group up with the Party Finder, trade safely in towns and store items at the bank.",
+    "intro": "Parties of up to four share XP and fight without friendly fire. Trades are face to face in towns, and the Banker keeps a vault for your items.",
     "how": [
       {
-        "title": "Open a vault",
-        "body": "Speak to the Banker in the south wing of the Guild hall in Cyrandel to open your vault."
+        "title": "Form a party",
+        "body": "Invite with /arcane party invite &lt;player&gt;. Members within 32 blocks of a kill get 50% bonus XP."
       },
       {
-        "title": "Upgrade your space",
-        "body": "Spend Gold to move up through the Starter, Bronze, Silver, Gold and Royal tiers, from 9 slots up to 54."
+        "title": "Find a group",
+        "body": "Post with /lfp &lt;what&gt; [note], where what is dungeon, worldboss, quest or any. Others join with /lfp join &lt;player&gt;."
       },
       {
-        "title": "Start a trade",
-        "body": "Stand close to another player in a town, then use /trade &lt;player&gt; or sneak and right-click them."
+        "title": "Trade",
+        "body": "Stand within 8 blocks of the other player in a town and use /trade &lt;player&gt;, or sneak and right-click them. Add items and Gold, then both confirm. There is no fee."
       },
       {
-        "title": "Confirm the deal",
-        "body": "Add items and Gold, then both players mark Ready and Confirm. Any change to an offer clears both confirmations."
+        "title": "Bank",
+        "body": "Right-click the Banker in Cyrandel for your vault: 9 slots free, upgradable to 54 for Gold."
       }
     ],
     "commands": [
       {
-        "cmd": "/bank",
-        "desc": "Find out where the Banker is."
+        "cmd": "/arcane party invite &lt;player&gt;",
+        "desc": "Invite a player."
+      },
+      {
+        "cmd": "/arcane party accept",
+        "desc": "Accept an invite."
+      },
+      {
+        "cmd": "/arcane party leave",
+        "desc": "Leave your party."
+      },
+      {
+        "cmd": "/pc &lt;message&gt;",
+        "desc": "Party chat."
+      },
+      {
+        "cmd": "/lfp &lt;what&gt; [note]",
+        "desc": "Post in the Party Finder."
+      },
+      {
+        "cmd": "/lfp list",
+        "desc": "See open listings."
       },
       {
         "cmd": "/trade &lt;player&gt;",
-        "desc": "Send a trade request."
-      },
-      {
-        "cmd": "/trade accept [player]",
-        "desc": "Accept a trade request."
-      },
-      {
-        "cmd": "/trade decline [player]",
-        "desc": "Decline a trade request."
-      },
-      {
-        "cmd": "/trade toggle",
-        "desc": "Turn incoming requests on or off."
+        "desc": "Ask a player to trade."
       },
       {
         "cmd": "/trade claim",
-        "desc": "Collect items returned from a cancelled trade."
+        "desc": "Collect items returned to you."
       }
     ],
     "notes": [
-      "If a trade is cancelled for any reason, every offered item goes back to its owner.",
-      "Quest items can't be stored in a vault."
+      "Locked items (/itemlock) can't be traded."
     ]
+  },
+  "rb-guardian-raids": {
+    "name": "Guardian Raids",
+    "short": "Raids",
+    "accent": "crimson",
+    "tag": "/guardian",
+    "category": "Endgame",
+    "featured": false,
+    "soon": true,
+    "blurb": "Maelgor and Azkharoth wait for parties of the highest levels.",
+    "intro": "Guardian Raids pit a party of 1 to 4 against a colossal Guardian. Two remain: The Drowned Deep (Maelgor, level 79) and Worldbreaker (Azkharoth, level 95). Both need more than today's level cap of 70, so they open as the cap rises.",
+    "how": [
+      {
+        "title": "Coming with higher levels",
+        "body": "Watch the patch notes: the raids open when the level cap reaches them."
+      }
+    ],
+    "commands": [],
+    "notes": []
+  },
+  "rb-nightmare-temple": {
+    "name": "Nightmare Temple",
+    "short": "Temple",
+    "accent": "violet",
+    "tag": "Later update",
+    "category": "Endgame",
+    "featured": false,
+    "soon": true,
+    "blurb": "A themed boss temple, locked until a later update.",
+    "intro": "The Nightmare Temple is in the game files but locked during the Open Beta. It will be revealed in a later update.",
+    "how": [],
+    "commands": [],
+    "notes": []
+  },
+  "rb-trial-of-reflection": {
+    "name": "Trial of Reflection",
+    "short": "Trial",
+    "accent": "azure",
+    "tag": "Later update",
+    "category": "Endgame",
+    "featured": false,
+    "soon": true,
+    "blurb": "A solo duel against your own reflection, locked until a later update.",
+    "intro": "The Trial of Reflection pits you against a mirror image of your own character. It is locked during the Open Beta and will be revealed in a later update.",
+    "how": [],
+    "commands": [],
+    "notes": []
   }
 };
 
@@ -776,15 +741,19 @@ const FEATURE_ORDER = [
   "rb-classes",
   "rb-skill-trees",
   "rb-combat",
+  "rb-story",
   "rb-gear",
   "rb-gems",
-  "rb-nightmare-temple",
-  "rb-guardian-raids",
-  "rb-trial-of-reflection",
-  "rb-world-bosses",
-  "rb-adventurers-guild",
+  "rb-alchemy",
   "rb-neptar",
-  "rb-bank-and-trade"
+  "rb-wild-hunts",
+  "rb-world-bosses",
+  "rb-dungeons",
+  "rb-mounts",
+  "rb-bank-and-trade",
+  "rb-guardian-raids",
+  "rb-nightmare-temple",
+  "rb-trial-of-reflection"
 ];
 
 const COMMANDS = [
@@ -792,20 +761,24 @@ const COMMANDS = [
     "group": "Getting Started",
     "items": [
       {
-        "cmd": "/register <password> <ConfirmPassword>",
-        "desc": "Create your account on your first visit by typing the same password twice."
+        "cmd": "/register <password> <password>",
+        "desc": "Create your account on your first visit (5 to 30 characters, typed twice)."
       },
       {
         "cmd": "/login <password>",
-        "desc": "Log in when you come back to the server."
+        "desc": "Log in when you come back."
       },
       {
         "cmd": "/changepassword <oldPassword> <newPassword>",
-        "desc": "Change your account password."
+        "desc": "Change your password."
+      },
+      {
+        "cmd": "/guide",
+        "desc": "Open the Adventurer's Handbook (also /handbook)."
       },
       {
         "cmd": "/tutorial",
-        "desc": "Show your current tutorial step, or offer a replay once you have finished."
+        "desc": "Show your current tutorial step."
       },
       {
         "cmd": "/tutorial hint",
@@ -813,100 +786,150 @@ const COMMANDS = [
       },
       {
         "cmd": "/tutorial skip [confirm]",
-        "desc": "Skip the tutorial and start the story without the finishing reward."
+        "desc": "Skip the tutorial (no finishing reward)."
       },
       {
         "cmd": "/tutorial replay",
-        "desc": "Walk through the tutorial again from the open world, with no rewards."
-      },
-      {
-        "cmd": "/codex",
-        "desc": "Open the Adventurer's Codex with your character, quests, regions, bestiary and lore."
-      },
-      {
-        "cmd": "/arcane journal",
-        "desc": "Open your quest journal."
+        "desc": "Walk through the tutorial again, with no rewards."
       }
     ]
   },
   {
-    "group": "Character & Skills",
+    "group": "Character",
     "items": [
       {
         "cmd": "/class",
-        "desc": "Open the class screen to read about the classes and pick one."
+        "desc": "Open the class screen."
       },
       {
         "cmd": "/class list",
-        "desc": "List every class in chat."
+        "desc": "List the classes."
       },
       {
         "cmd": "/class info <class>",
-        "desc": "Read about a class and its skills."
+        "desc": "Read about a class."
       },
       {
         "cmd": "/class choose <class>",
-        "desc": "Pick your class: warrior, archer, mage, priest or rogue. Class changes are currently off, so choose carefully."
-      },
-      {
-        "cmd": "/skills",
-        "desc": "Open your skills and see how each one is cast."
-      },
-      {
-        "cmd": "/skills bind <slot> <skill>",
-        "desc": "Put a skill you know on slot 1, 2 or 3, or your ultimate on slot 4."
-      },
-      {
-        "cmd": "/skilltree",
-        "desc": "Open your class skill tree."
-      },
-      {
-        "cmd": "/skilltree list",
-        "desc": "List the nodes you own and the ones you can take next."
-      },
-      {
-        "cmd": "/skilltree info <node>",
-        "desc": "Show what a node does, what it costs and what it needs."
-      },
-      {
-        "cmd": "/skilltree unlock <node>",
-        "desc": "Buy a node with Skill Points and Souls."
-      },
-      {
-        "cmd": "/skilltree refund <node>",
-        "desc": "In a town, refund the last node of a path for its Skill Points and half its Souls."
+        "desc": "Choose your class if you skipped the tutorial."
       },
       {
         "cmd": "/stats",
-        "desc": "Open your character sheet and spend stat points."
-      },
-      {
-        "cmd": "/stats info",
-        "desc": "List your stat points and what each point gives."
+        "desc": "Open your stats."
       },
       {
         "cmd": "/stats add <stat> [amount]",
-        "desc": "Spend points on strength, endurance, dexterity, agility, intellect or spirit."
+        "desc": "Spend stat points on strength, defence, dexterity, agility, intelligence or spirit."
       },
       {
         "cmd": "/souls",
-        "desc": "Show your Souls, your Soul Vessel cap and your glow."
+        "desc": "See your Souls and Soul Vessel cap."
       },
       {
         "cmd": "/power",
-        "desc": "See your Combat Power and what makes it up."
+        "desc": "See your Combat Power."
       },
       {
         "cmd": "/power <player>",
-        "desc": "Check another online player's Combat Power."
+        "desc": "See an online player's Combat Power."
       },
       {
-        "cmd": "/power top [page]",
-        "desc": "View the Combat Power leaderboard."
+        "cmd": "/power party",
+        "desc": "See your party's Combat Power."
       },
       {
-        "cmd": "/bestiary",
-        "desc": "See the creatures you have defeated."
+        "cmd": "/power top [class|all] [page]",
+        "desc": "Combat Power leaderboards."
+      }
+    ]
+  },
+  {
+    "group": "Skills",
+    "items": [
+      {
+        "cmd": "/skilltree",
+        "desc": "Open your skill tree."
+      },
+      {
+        "cmd": "/skilltree list",
+        "desc": "Show owned and available nodes."
+      },
+      {
+        "cmd": "/skilltree info <node>",
+        "desc": "Read a node."
+      },
+      {
+        "cmd": "/skilltree unlock <node>",
+        "desc": "Unlock a node."
+      },
+      {
+        "cmd": "/skilltree refund <node>",
+        "desc": "Refund the last node of a path (in a town)."
+      },
+      {
+        "cmd": "/skills",
+        "desc": "View your skills and skill bar."
+      },
+      {
+        "cmd": "/skills bind <1-4> <skill>",
+        "desc": "Put a skill in a slot. Slot 4 is for your ultimate."
+      },
+      {
+        "cmd": "/skillkeys",
+        "desc": "See how you cast."
+      },
+      {
+        "cmd": "/skillkeys mouse on|off",
+        "desc": "Turn mouse combos on or off."
+      }
+    ]
+  },
+  {
+    "group": "Quests & World",
+    "items": [
+      {
+        "cmd": "/arcane journal",
+        "desc": "Open the Quest Journal (or press J)."
+      },
+      {
+        "cmd": "/track next",
+        "desc": "Switch the quest the arrow follows."
+      },
+      {
+        "cmd": "/track list",
+        "desc": "List your active quests."
+      },
+      {
+        "cmd": "/track on|off",
+        "desc": "Show or hide the quest tracker."
+      },
+      {
+        "cmd": "/codex",
+        "desc": "Open the Adventurer's Codex (or press O)."
+      },
+      {
+        "cmd": "/travel",
+        "desc": "Open fast travel (or press N)."
+      },
+      {
+        "cmd": "/travel <place>",
+        "desc": "Travel to a discovered place."
+      },
+      {
+        "cmd": "/map",
+        "desc": "Open the world map (or press M)."
+      },
+      {
+        "cmd": "/zone",
+        "desc": "See the nearest town and nearby camps."
+      },
+      {
+        "cmd": "/bosses",
+        "desc": "See the world bosses and whether they are awake."
+      },
+      {
+        "cmd": "/arcane rest",
+        "desc": "Restore health and mana at a Sanctuary."
       }
     ]
   },
@@ -914,24 +937,45 @@ const COMMANDS = [
     "group": "Gear",
     "items": [
       {
-        "cmd": "/arcane gear",
-        "desc": "See your gear bonuses and active set bonuses."
-      },
-      {
         "cmd": "/accessories",
-        "desc": "Open your necklace, bracelet and ring slots."
-      },
-      {
-        "cmd": "/identify",
-        "desc": "Open the Rune Casket in your main hand."
+        "desc": "Open your ring, bracelet and necklace slots."
       },
       {
         "cmd": "/itemlock",
-        "desc": "Lock the item in your hand so it can't be dropped."
+        "desc": "Lock the item in your hand."
       },
       {
         "cmd": "/unlock",
-        "desc": "Unlock the item in your hand so it can be dropped again."
+        "desc": "Unlock the item in your hand."
+      }
+    ]
+  },
+  {
+    "group": "Dungeons",
+    "items": [
+      {
+        "cmd": "/dungeon list",
+        "desc": "List the dungeons."
+      },
+      {
+        "cmd": "/dungeon start <dungeon>",
+        "desc": "Start a run with the key in your main hand."
+      },
+      {
+        "cmd": "/dungeon ready",
+        "desc": "Accept the ready check."
+      },
+      {
+        "cmd": "/dungeon decline",
+        "desc": "Decline the ready check."
+      },
+      {
+        "cmd": "/dungeon leave",
+        "desc": "Leave your run."
+      },
+      {
+        "cmd": "/dungeon info",
+        "desc": "See your current run."
       }
     ]
   },
@@ -940,291 +984,55 @@ const COMMANDS = [
     "items": [
       {
         "cmd": "/arcane party",
-        "desc": "Open your party screen."
+        "desc": "Open the party screen (or press Y)."
       },
       {
         "cmd": "/arcane party invite <player>",
-        "desc": "Invite an online player to your party."
+        "desc": "Invite a player (leader only)."
       },
       {
         "cmd": "/arcane party accept",
-        "desc": "Accept a party invite."
-      },
-      {
-        "cmd": "/arcane party list",
-        "desc": "List your party members in chat."
+        "desc": "Accept an invite."
       },
       {
         "cmd": "/arcane party leave",
-        "desc": "Leave your party. If you are the leader, this disbands it."
+        "desc": "Leave your party."
       },
       {
         "cmd": "/arcane party kick <member>",
-        "desc": "Remove a member from your party."
+        "desc": "Remove a member (leader only)."
       },
       {
         "cmd": "/arcane party promote <member>",
-        "desc": "Make another member the party leader."
+        "desc": "Make a member the leader."
       },
       {
         "cmd": "/arcane party disband",
         "desc": "Disband your party."
       },
       {
-        "cmd": "/arcane party chat [message]",
-        "desc": "Send a party message, or switch party chat on or off."
-      },
-      {
         "cmd": "/pc [message]",
-        "desc": "Send a party message, or switch party chat on or off."
+        "desc": "Send a party message, or toggle party chat."
       },
       {
-        "cmd": "/power party",
-        "desc": "Compare Combat Power across your party."
-      }
-    ]
-  },
-  {
-    "group": "Travel",
-    "items": [
-      {
-        "cmd": "/travel",
-        "desc": "Open fast travel to the places you have discovered."
+        "cmd": "/lfp <what> [note]",
+        "desc": "Post in the Party Finder: dungeon, worldboss, quest or any."
       },
       {
-        "cmd": "/travel <place>",
-        "desc": "Travel to a discovered place: free from a Sanctuary or Teleport Gate, otherwise it uses a Teleport Crystal."
+        "cmd": "/lfp list [what]",
+        "desc": "See Party Finder listings."
       },
       {
-        "cmd": "/arcane sanctuaries",
-        "desc": "See the Sanctuaries you have discovered."
+        "cmd": "/lfp join <player>",
+        "desc": "Join a listing."
       },
       {
-        "cmd": "/arcane rest",
-        "desc": "Rest at a discovered Sanctuary to restore your health and Mana."
-      },
-      {
-        "cmd": "/arcane regions",
-        "desc": "See the regions you have discovered."
-      },
-      {
-        "cmd": "/map",
-        "desc": "Open the world map while you are in the main world."
-      },
-      {
-        "cmd": "/zone",
-        "desc": "Show your current tier, its level range and nearby grinding camps."
-      },
-      {
-        "cmd": "/track",
-        "desc": "Turn the quest tracker on or off."
-      },
-      {
-        "cmd": "/track <on|off>",
-        "desc": "Set the quest tracker on or off."
-      },
-      {
-        "cmd": "/track list",
-        "desc": "List your tracked quests in chat."
-      },
-      {
-        "cmd": "/track next",
-        "desc": "Switch the tracker to your next quest or contract."
-      },
-      {
-        "cmd": "/stable",
-        "desc": "Manage your horses: buy one or choose your active horse."
-      },
-      {
-        "cmd": "/mount",
-        "desc": "Call and ride your active horse, or send it away."
-      }
-    ]
-  },
-  {
-    "group": "Dungeons & Raids",
-    "items": [
-      {
-        "cmd": "/dungeon list",
-        "desc": "List the dungeons, their entry levels and your clears."
-      },
-      {
-        "cmd": "/dungeon start <dungeon>",
-        "desc": "Enter a dungeon while holding its key in your main hand."
-      },
-      {
-        "cmd": "/dungeon ready",
-        "desc": "Confirm your party's ready check."
-      },
-      {
-        "cmd": "/dungeon decline",
-        "desc": "Decline your party's ready check."
-      },
-      {
-        "cmd": "/dungeon leave",
-        "desc": "Leave your current dungeon run."
-      },
-      {
-        "cmd": "/dungeon info",
-        "desc": "Show your current run or your dungeon record."
-      },
-      {
-        "cmd": "/bosses",
-        "desc": "See every world boss, where it lives and when it next wakes."
-      },
-      {
-        "cmd": "/temple",
-        "desc": "Open the Nightmare Temple menu."
-      },
-      {
-        "cmd": "/temple select <dungeon> <difficulty>",
-        "desc": "Choose the Temple dungeon and difficulty as party leader."
-      },
-      {
-        "cmd": "/temple affix <affix>",
-        "desc": "Turn one of this week's affixes on or off as party leader."
-      },
-      {
-        "cmd": "/temple blessing [blessing]",
-        "desc": "Open the blessings menu, or choose a blessing."
-      },
-      {
-        "cmd": "/temple start",
-        "desc": "Start a Temple run."
-      },
-      {
-        "cmd": "/temple ready",
-        "desc": "Confirm your party's Temple ready check."
-      },
-      {
-        "cmd": "/temple decline",
-        "desc": "Decline your party's Temple ready check."
-      },
-      {
-        "cmd": "/temple leave",
-        "desc": "Leave your Temple run."
-      },
-      {
-        "cmd": "/temple claim",
-        "desc": "Collect Temple rewards that are waiting for you."
-      },
-      {
-        "cmd": "/temple info",
-        "desc": "Show your Temple season progress."
-      },
-      {
-        "cmd": "/temple stats",
-        "desc": "Open your seasonal Temple stats."
-      },
-      {
-        "cmd": "/temple stats upgrade <stat> [points]",
-        "desc": "Upgrade penetration or resilience."
-      },
-      {
-        "cmd": "/temple armaments",
-        "desc": "Open your Divine Armaments."
-      },
-      {
-        "cmd": "/temple rewards",
-        "desc": "Browse the Temple rewards."
-      },
-      {
-        "cmd": "/temple records",
-        "desc": "Open the Temple records."
-      },
-      {
-        "cmd": "/guardian",
-        "desc": "Open the Guardian Raid menu."
-      },
-      {
-        "cmd": "/guardian select <guardian>",
-        "desc": "Choose which guardian to hunt as party leader."
-      },
-      {
-        "cmd": "/guardian soul <on|off>",
-        "desc": "Choose before entering whether your next win spends today's soul harvest."
-      },
-      {
-        "cmd": "/guardian start",
-        "desc": "Start a Guardian Raid."
-      },
-      {
-        "cmd": "/guardian ready",
-        "desc": "Confirm your party's raid ready check."
-      },
-      {
-        "cmd": "/guardian decline",
-        "desc": "Decline your party's raid ready check."
-      },
-      {
-        "cmd": "/guardian leave",
-        "desc": "Leave your Guardian Raid."
-      },
-      {
-        "cmd": "/guardian harvest",
-        "desc": "Harvest the guardian's soul after the kill."
-      },
-      {
-        "cmd": "/guardian use <item>",
-        "desc": "Use a battle item during a raid."
-      },
-      {
-        "cmd": "/guardian records",
-        "desc": "Open your Guardian Raid records."
-      },
-      {
-        "cmd": "/guardian info",
-        "desc": "Show guardians slain, today's harvest and your rest bonus."
-      },
-      {
-        "cmd": "/mirror",
-        "desc": "Show the Trial of Reflection and what you need to enter it."
-      },
-      {
-        "cmd": "/mirror start [trial]",
-        "desc": "Start your solo fight against your own reflection."
-      },
-      {
-        "cmd": "/mirror leave",
-        "desc": "Leave the Trial of Reflection."
-      }
-    ]
-  },
-  {
-    "group": "Guild",
-    "items": [
-      {
-        "cmd": "/guild",
-        "desc": "Show your Adventurers' Guild rank and progress."
-      },
-      {
-        "cmd": "/guild rank",
-        "desc": "Show your Adventurers' Guild rank and progress."
-      },
-      {
-        "cmd": "/guild contracts",
-        "desc": "Browse the contract board. Take and hand in contracts at a Contract Officer."
-      },
-      {
-        "cmd": "/guild active",
-        "desc": "List the contracts you currently hold."
-      }
-    ]
-  },
-  {
-    "group": "Economy",
-    "items": [
-      {
-        "cmd": "/bank",
-        "desc": "Find out where to meet the Royal Bank's Banker."
-      },
-      {
-        "cmd": "/trade",
-        "desc": "Show how trading with other players works."
+        "cmd": "/lfp cancel",
+        "desc": "Remove your listing."
       },
       {
         "cmd": "/trade <player>",
-        "desc": "Ask a nearby player to trade items and Gold while you are both in a town."
+        "desc": "Ask a nearby player to trade (in a town)."
       },
       {
         "cmd": "/trade accept [player]",
@@ -1236,11 +1044,36 @@ const COMMANDS = [
       },
       {
         "cmd": "/trade toggle",
-        "desc": "Turn incoming trade requests on or off."
+        "desc": "Turn trade requests on or off."
       },
       {
         "cmd": "/trade claim",
-        "desc": "Get back items held from an unfinished trade."
+        "desc": "Collect items returned to you."
+      }
+    ]
+  },
+  {
+    "group": "Mounts & Pets",
+    "items": [
+      {
+        "cmd": "/stable",
+        "desc": "Open your stable and buy horses (also /mounts)."
+      },
+      {
+        "cmd": "/mount",
+        "desc": "Call and ride your mount (also /ride)."
+      },
+      {
+        "cmd": "/pets",
+        "desc": "Open your pets."
+      },
+      {
+        "cmd": "/pet",
+        "desc": "Call or dismiss your active pet."
+      },
+      {
+        "cmd": "/companions help",
+        "desc": "Mount and pet help."
       }
     ]
   },
@@ -1248,32 +1081,20 @@ const COMMANDS = [
     "group": "Settings",
     "items": [
       {
-        "cmd": "/skillkeys",
-        "desc": "See how you cast skills and which keys are bound."
+        "cmd": "/damagenumbers [on|off]",
+        "desc": "Show or hide damage numbers."
       },
       {
-        "cmd": "/skillkeys mouse <on|off>",
-        "desc": "Turn mouse-click skill combos on or off."
+        "cmd": "/combatlog [all|party|enemies|off]",
+        "desc": "Choose what the battle log shows."
       },
       {
-        "cmd": "/skillkeys <combos|sneak|fkey>",
-        "desc": "Choose a casting mode: combos only, sneak plus 1-4, or F then 1-4."
+        "cmd": "/music [on|off]",
+        "desc": "See what is playing, or turn music on or off."
       },
       {
-        "cmd": "/combatlog",
-        "desc": "Show your current battle log setting."
-      },
-      {
-        "cmd": "/combatlog <all|party|enemies|off>",
-        "desc": "Choose whose casts and hits appear in chat."
-      },
-      {
-        "cmd": "/music",
-        "desc": "Show which track is playing."
-      },
-      {
-        "cmd": "/music <on|off>",
-        "desc": "Turn background music on or off."
+        "cmd": "/wardrobe",
+        "desc": "Change the look of your gear, pets and mounts."
       }
     ]
   }
@@ -1282,91 +1103,267 @@ const COMMANDS = [
 const GUIDE = [
   {
     "title": "Install the RuneBlock client",
-    "body": "RuneBlock needs its own client mod, and the server disconnects players who don't have it. Download the latest <code>.mrpack</code> from <a href=\"https://github.com/ASIACRAFT-DEV/runeblock-client/releases/latest\" target=\"_blank\" rel=\"noopener\">the releases page</a>, import it into the <b>Modrinth App</b> or <b>Prism Launcher</b>, and start <b>Minecraft 1.21.11</b>.",
+    "body": "RuneBlock needs its free client mod, <b>0.3.2 or newer</b>; without it the server disconnects you. Download <code>RuneBlock-0.3.2.mrpack</code> from <a href=\"https://github.com/ASIACRAFT-DEV/runeblock-client/releases/latest\" target=\"_blank\" rel=\"noopener\">the releases page</a> and import it into the <b>Modrinth App</b> (Create instance → Import from file) or <b>Prism Launcher</b> (Add Instance → Import). It sets up Minecraft 1.21.11, Fabric and Fabric API for you.",
     "cmds": []
   },
   {
-    "title": "Join and set a password",
-    "body": "Add the server <code>51.79.202.18</code> and connect. On your first visit, choose a password of 5 to 30 characters in the window that appears, or type the register command in chat. When you return, log in with the same password.",
+    "title": "Connect and pick RuneBlock",
+    "body": "Add the server <code>play.cobbleasia.net</code>. It is the Cobble Asia network: pick <b>RuneBlock</b> in the lobby. RuneBlock opens to everyone on <b>December 5</b>; until then only early-access testers get in.",
+    "cmds": []
+  },
+  {
+    "title": "Set a password",
+    "body": "On your first visit, register with a password of 5 to 30 characters, typed twice. When you return, log in with it.",
     "cmds": [
-      "/register <password> <ConfirmPassword>",
+      "/register <password> <password>",
       "/login <password>"
     ]
   },
   {
     "title": "Accept the resource pack",
-    "body": "A few seconds after you arrive, the server sends the RuneBlock resource pack. <b>Accept it.</b> It carries the game's menus and textures.",
+    "body": "The server sends the RuneBlock resource pack. <b>Accept it</b>: it carries the menus, models and music, and declining disconnects you.",
     "cmds": []
   },
   {
     "title": "Finish the tutorial island",
-    "body": "New characters start on the tutorial island. Follow the arrow through six stations: the signpost, the <b>Awakening Shrine</b> where you pick <b>Warrior, Archer, Mage, Priest or Rogue</b>, the training yard, your first fight, a <b>Rune Casket</b>, and the portal. Choose your class carefully, because class changes are currently off. Skipping forfeits the finishing reward.",
+    "body": "Six short stops, about five minutes: the signpost, the <b>Awakening Shrine</b> where you choose <b>Warrior, Archer, Mage, Priest or Rogue</b>, the training yard (you get your class weapon), your first fight, the supplies (a set of <b>Ironbound armour</b>: put it on), and the portal, where the Adventurer's Handbook opens. Finishing gives <b>100 Gold</b>; skipping gives nothing. Choose your class carefully: class changes are off.",
     "cmds": [
       "/class",
-      "/identify",
       "/tutorial hint",
-      "/tutorial skip [confirm]"
+      "/guide"
     ]
   },
   {
-    "title": "Learn to fight and grow",
-    "body": "Cast with <b>R</b>, <b>Z</b> and <b>V</b>, and use your ultimate with <b>Left Alt</b>. You can also use mouse combos: <code>R-L-R</code>, <code>R-R-R</code>, <code>R-L-L</code> and <code>R-R-L</code> for the ultimate. With a bow, use <code>L-R-L</code>, <code>L-L-L</code>, <code>L-R-R</code> and <code>L-L-R</code>. Each level gives <b>2 stat points</b>, and each level up to 50 gives <b>1 Skill Point</b> to spend in your skill tree with Souls.",
+    "title": "Start Act 1",
+    "body": "In Cyrandel the story starts by itself: <b>Pell</b> waits on the west road outside the gate. Follow the arrow and the quest panel. Press <b>J</b> for your Quest Journal.",
     "cmds": [
-      "/skills",
+      "/track next",
+      "/arcane journal"
+    ]
+  },
+  {
+    "title": "Grow stronger",
+    "body": "Every level gives <b>2 stat points</b> and a <b>Skill Point</b>; skill nodes also cost Souls. Cast with <b>R</b>, <b>Z</b>, <b>V</b> and <b>Left Alt</b>. <b>Keep some Souls on you</b>: dying costs 25% of them, but dying with none drops your whole inventory.",
+    "cmds": [
+      "/stats",
       "/skilltree",
-      "/stats"
+      "/skills",
+      "/souls"
     ]
   },
   {
-    "title": "Play Chapter I",
-    "body": "The portal takes you to <b>Cyrandel</b>, and Chapter I starts by itself. Follow the arrow and quest panel into the forest to the Ordeal stones. When the Ordeal turns on you, <b>run for Cyrandel</b>, because that fight isn't meant to be won at level 1. The story then leads you to the Guard Captain and the Adventurers' Guild. Chapter I's quest rewards take you past <b>level 3</b>.",
+    "title": "Open your first caskets",
+    "body": "Monsters drop sealed <b>Rune Caskets</b>. Take them to the <b>Item Revealer</b> by the smiths' row in Cyrandel. Melt what you don't need at <b>Hob Marrin</b> the Blacksmith for Gold, and buy potions from the <b>Alchemist</b>.",
     "cmds": [
-      "/track",
-      "/arcane journal",
-      "/map"
+      "/accessories",
+      "/itemlock"
     ]
   },
   {
     "title": "Earn a dungeon key",
-    "body": "Your first dungeon, <b>Mossgrave Cellars</b>, opens at <b>level 3</b> and needs a <b>Mossgrave Cellars Key</b>. Every world boss gives one to each player who deals a meaningful share of the damage. Check where the bosses are and when they wake, and bring a party. The Early Lands boss is the <b>Hollow Stalker</b>.",
+    "body": "From level 3, hunt the <b>Grave-Warden Herald</b> in the Cyrandel region for a <b>Mossgrave Cellars Key</b>, then bring up to three friends to the <b>Mossgrave Warden</b> in Cyrandel. Read the <a href=\"rb-wiki.html\">beginner's wiki</a> for everything else.",
     "cmds": [
-      "/bosses",
-      "/arcane party invite <player>"
-    ]
-  },
-  {
-    "title": "Enter Mossgrave Cellars",
-    "body": "Hold the key in your main hand and right-click the <b>Mossgrave Warden</b> in Cyrandel, or use the start command. Parties of 1 to 4 fight through four combat rooms and a boss within 20 minutes, and the content is balanced for level 8. There are <b>no resurrections</b>: dying alone ends the run, and fallen party members return at the next checkpoint. A clear can also give a key back. At <b>level 15</b> the Adventurers' Guild, Nightmare Temple, Guardian Raids and Trial of Reflection open up.",
-    "cmds": [
-      "/dungeon start mossgrave_cellars",
-      "/dungeon ready",
-      "/dungeon leave"
+      "/lfp dungeon",
+      "/dungeon start mossgrave_cellars"
     ]
   }
 ];
 
 const NEWS = [
   {
-    "tag": "Update",
-    "title": "RuneBlock moves to the Open Beta server",
-    "body": "The Open Beta server is now the home of RuneBlock. Character progress from the closed beta has been wiped, so everyone starts fresh.",
+    "tag": "Launch",
+    "title": "RuneBlock opens to everyone on December 5",
+    "body": "The whitelist comes off on December 5. Join at play.cobbleasia.net and pick RuneBlock in the lobby. Closed beta testers get their Firstlight pet and mount that day.",
+    "link": "rb-tutorial.html"
+  },
+  {
+    "tag": "Notice",
+    "title": "Fresh start on December 4",
+    "body": "Early-access character progress is cleared on December 4, so everyone starts level 1 at launch. Logins and passwords stay.",
     "link": "rb-patchnotes.html"
   },
   {
-    "tag": "Feature",
-    "title": "Skill Trees are live",
-    "body": "Every class now earns its skills, ultimates and passives from its own tree. Open yours in game with /skilltree.",
-    "link": "rb-patchnotes.html"
-  },
-  {
-    "tag": "Update",
-    "title": "New monsters in the Wilds of Shinkara",
-    "body": "Town-themed monsters now roam NEPTAR, and the Silent Commander world boss has a new look.",
-    "link": "rb-patchnotes.html"
+    "tag": "Guide",
+    "title": "New: the beginner's wiki",
+    "body": "Everything a new adventurer needs, from installing the client to your first dungeon key, on one page.",
+    "link": "rb-wiki.html"
   }
 ];
 
 const PATCHNOTES = [
+  {
+    "date": "2026-12-01",
+    "tag": "Update",
+    "title": "Ready for launch",
+    "changes": [
+      {
+        "type": "improved",
+        "text": "<strong>Level cap 70.</strong> The cap rises as new Acts and regions arrive."
+      },
+      {
+        "type": "new",
+        "text": "<strong>New starter gear.</strong> New characters get their class weapon in the training yard and a set of Ironbound armour from the tutorial supplies."
+      },
+      {
+        "type": "improved",
+        "text": "<strong>Older gear retired.</strong> Gear from before the November gear update can no longer be crafted, bought or dropped. Pieces you own keep working."
+      },
+      {
+        "type": "new",
+        "text": "<strong>Login protection.</strong> You can't be hurt right after logging in until you move, attack or use something."
+      },
+      {
+        "type": "improved",
+        "text": "<strong>Titles wait for conversations.</strong> Level-up and unlock titles now show after an NPC conversation closes."
+      },
+      {
+        "type": "improved",
+        "text": "<strong>Mossgrave keys.</strong> World bosses no longer give keys: hunt the Grave-Warden Herald instead. Dungeon \"Lucky find\" messages now name the reward."
+      },
+      {
+        "type": "improved",
+        "text": "<strong>Anti-heal.</strong> Hexed targets now receive half of their healing instead of none."
+      }
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "tag": "Major Update",
+    "title": "A living world",
+    "changes": [
+      {
+        "type": "new",
+        "text": "<strong>Acts 5 and 6.</strong> The story continues through Frostfall and Havenport: 6 Acts and 61 main quests in all."
+      },
+      {
+        "type": "new",
+        "text": "<strong>Quest Journal.</strong> Press J to see every Act and quest."
+      },
+      {
+        "type": "new",
+        "text": "<strong>Eight regions.</strong> Monster levels now rise region by region, from Cyrandel (1–10) to Stonehelm (55–70), and monsters roam in packs."
+      },
+      {
+        "type": "new",
+        "text": "<strong>Camp elites and rares.</strong> Every camp has an elite, and rare Awakened, Vault-Runner and Hollowed monsters can appear while you hunt."
+      },
+      {
+        "type": "improved",
+        "text": "<strong>World bosses wake without a timer.</strong> Rain, rumbles and a distant horn warn nearby players, and bosses grow stronger with more players around."
+      },
+      {
+        "type": "new",
+        "text": "<strong>Grave-Warden Herald.</strong> A Key Guardian in the Cyrandel region that drops the Mossgrave Cellars Key."
+      },
+      {
+        "type": "new",
+        "text": "<strong>Adventurer's Handbook.</strong> Type /guide for a book of every command a new player needs."
+      },
+      {
+        "type": "new",
+        "text": "<strong>Townsfolk, music and more.</strong> Townsfolk walk Cyrandel's streets, the tutorial and combat have their own music, and /wardrobe changes the look of your gear and companions."
+      },
+      {
+        "type": "improved",
+        "text": "<strong>Client 0.3.2 required.</strong> Update the RuneBlock client before you join."
+      }
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "tag": "Major Update",
+    "title": "A new story and new gear",
+    "changes": [
+      {
+        "type": "new",
+        "text": "<strong>Acts 1 to 4.</strong> A new main story from Cyrandel through Briar Glen, Elderwood and Dusthaven replaces the old chapters."
+      },
+      {
+        "type": "new",
+        "text": "<strong>New gear.</strong> 323 weapons, armour pieces and accessories from level 1 to 70, with a new tooltip, stat requirements and elemental defence."
+      },
+      {
+        "type": "improved",
+        "text": "<strong>Cyrandel's shopkeepers have names.</strong> Old Fenn runs the General Store, Brenna Kettle the Armourer, Hob Marrin the Blacksmith and Ione Vess the Gemsmith."
+      }
+    ]
+  },
+  {
+    "date": "2026-11-28",
+    "tag": "Update",
+    "title": "The Alchemist",
+    "changes": [
+      {
+        "type": "new",
+        "text": "<strong>Alchemist shop.</strong> Buy healing, mana and elixir potions for Gold. All potions share one 3-second cooldown, with carry limits per kind."
+      },
+      {
+        "type": "improved",
+        "text": "<strong>Clearer travel limits.</strong> A locked destination now says the level it needs."
+      }
+    ]
+  },
+  {
+    "date": "2026-11-26",
+    "tag": "Update",
+    "title": "Damage numbers",
+    "changes": [
+      {
+        "type": "new",
+        "text": "<strong>Floating damage numbers.</strong> Coloured by element, bold for critical hits. Turn them off with /damagenumbers off."
+      }
+    ]
+  },
+  {
+    "date": "2026-11-25",
+    "tag": "Update",
+    "title": "Melt and beams",
+    "changes": [
+      {
+        "type": "new",
+        "text": "<strong>Melt.</strong> Hob Marrin the Blacksmith melts unwanted gear and sealed caskets for Gold, with a buy-back for your last 9 items."
+      },
+      {
+        "type": "new",
+        "text": "<strong>Beam attacks.</strong> Mages and Priests attack with a left-click beam; a Priest's beams also heal party members."
+      },
+      {
+        "type": "improved",
+        "text": "<strong>Caskets fit you.</strong> Caskets give gear for your level, and weapon caskets for your class."
+      },
+      {
+        "type": "improved",
+        "text": "<strong>Class weapons.</strong> Only Archers can shoot bows, and a weapon you don't meet the requirements for hits like an empty hand."
+      },
+      {
+        "type": "improved",
+        "text": "<strong>Item Revealer prices.</strong> Opening a casket costs more for higher levels and rarer caskets."
+      },
+      {
+        "type": "improved",
+        "text": "<strong>Content locked for the Open Beta.</strong> The Nightmare Temple and Trial of Reflection are locked until a later update, the Adventurers' Guild has closed, and only the Maelgor and Azkharoth Guardian Raids remain."
+      }
+    ]
+  },
+  {
+    "date": "2026-11-21",
+    "tag": "Update",
+    "title": "Item Revealer and Mount Stable",
+    "changes": [
+      {
+        "type": "new",
+        "text": "<strong>Item Revealer.</strong> Caskets are now sealed and opened by the Item Revealer in Cyrandel."
+      },
+      {
+        "type": "new",
+        "text": "<strong>Mount Stable.</strong> /stable sells horses for Gold, and your mount comes with a Mount Whistle."
+      },
+      {
+        "type": "improved",
+        "text": "<strong>Stat cap.</strong> A single stat can hold up to 100 points."
+      }
+    ]
+  },
   {
     "date": "2026-11-18",
     "tag": "Open Beta",

@@ -118,10 +118,9 @@ h1, h2, h3, .brand, .section-title, .fp-title, .stat-num, .step-num, .eyebrow, .
 }
 .hub-hero-inner { position: relative; z-index: 1; max-width: 880px; margin: 0 auto; }
 .hub-logo {
-  width: 120px; height: 120px; margin: 0 auto 20px; display: block;
-  image-rendering: auto; border-radius: 20px;
-  border: 1px solid rgba(147, 220, 241, 0.35);
-  box-shadow: 0 6px 22px rgba(0, 0, 0, 0.5), 0 0 30px rgba(147, 220, 241, 0.28);
+  width: 140px; height: 140px; margin: 0 auto 16px; display: block;
+  image-rendering: auto; /* transparent pixel logo (2026-12-05): no tile frame */
+  filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.45)) drop-shadow(0 0 26px rgba(147, 220, 241, 0.35));
 }
 .hub-eyebrow {
   font-family: var(--font-display); color: var(--gold-soft); font-size: 13px;

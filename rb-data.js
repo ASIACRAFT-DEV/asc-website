@@ -715,15 +715,71 @@ const FEATURES = {
     "name": "Nightmare Temple",
     "short": "Temple",
     "accent": "violet",
-    "tag": "Later update",
+    "tag": "/temple",
     "category": "Endgame",
     "featured": false,
-    "soon": true,
-    "blurb": "A themed boss temple, locked until a later update.",
-    "intro": "The Nightmare Temple is in the game files but locked during the Open Beta. It will be revealed in a later update.",
-    "how": [],
-    "commands": [],
-    "notes": []
+    "blurb": "Five boss arenas on three difficulties, for parties of 1 to 4.",
+    "intro": "The Nightmare Temple is a boss challenge from level 15: four elemental Courts (Stone, Tides, Cinders and Gales) and the Elemental Throne, each with its own boss, on Normal, Hard or Nightmare, for 1 to 4 players.",
+    "how": [
+      {
+        "title": "Pick a fight",
+        "body": "/temple opens the Temple menu. Choose a dungeon and a difficulty there, or with /temple select &lt;dungeon&gt; &lt;difficulty&gt;, then /temple start. Everyone in your party confirms with /temple ready within 30 seconds."
+      },
+      {
+        "title": "Party rules",
+        "body": "1 to 4 players, at most 2 of the same class, and nobody can enter while in combat. With 3 or more players, Hard and Nightmare need a tank, a healer and a damage dealer."
+      },
+      {
+        "title": "Resurrections",
+        "body": "A run has 10 resurrections on Normal, 5 on Hard and 3 on Nightmare."
+      },
+      {
+        "title": "Rewards",
+        "body": "Clears pay Sparks, Souls, XP and Divine Armaments, the Temple's own gear. You get up to 5 rewarded clears a day, each dungeon once; the day resets at 00:00 UTC. Spend Sparks with /temple stats upgrade."
+      }
+    ],
+    "commands": [
+      {
+        "cmd": "/temple",
+        "desc": "Open the Temple menu (also /nt)."
+      },
+      {
+        "cmd": "/temple select <dungeon> <difficulty>",
+        "desc": "Choose a dungeon and difficulty."
+      },
+      {
+        "cmd": "/temple start",
+        "desc": "Start the run; your party confirms with /temple ready."
+      },
+      {
+        "cmd": "/temple leave",
+        "desc": "Leave the run."
+      },
+      {
+        "cmd": "/temple stats",
+        "desc": "Your Temple stats; /temple stats upgrade spends Sparks."
+      },
+      {
+        "cmd": "/temple armaments",
+        "desc": "Your Divine Armaments."
+      },
+      {
+        "cmd": "/temple rewards",
+        "desc": "What each difficulty pays."
+      },
+      {
+        "cmd": "/temple records",
+        "desc": "The best clears."
+      },
+      {
+        "cmd": "/temple claim",
+        "desc": "Collect rewards that didn't fit in your bag."
+      }
+    ],
+    "notes": [
+      "Hell difficulty is still locked.",
+      "Boss numbers may change while we balance them."
+    ]
   },
   "rb-trial-of-reflection": {
     "name": "Trial of Reflection",
@@ -1256,6 +1312,10 @@ const PATCHNOTES = [
     "tag": "Update",
     "title": "Auto-attack, compass pins, Corrupted runs",
     "changes": [
+      {
+        "type": "new",
+        "text": "<strong>Nightmare Temple is back.</strong> Type /temple from level 15: four elemental Courts and the Elemental Throne on Normal, Hard or Nightmare, for 1 to 4 players."
+      },
       {
         "type": "new",
         "text": "<strong>/autoattack.</strong> While it's on, the monster in your crosshair is hit whenever your weapon is ready (melee, wands, staffs, grimoires; not bows). /autoattack off stops it."

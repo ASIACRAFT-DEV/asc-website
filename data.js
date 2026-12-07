@@ -1553,6 +1553,12 @@ const GUIDE = [
 const NEWS = [
   {
     tag: 'Update',
+    title: 'Blizzard Surge weekends, SolForge Rayquaza Mega X and Y, and a cheaper Battle Tower shop',
+    body: 'Live now. <strong>Blizzard Surge</strong> doubles Global Energy on December weekends from <strong>Dec 11</strong>, <strong>SolForge Rayquaza</strong> can Mega Evolve into <strong>Mega X</strong> and <strong>Mega Y</strong>, and the <strong>Battle Tower Token Shop</strong> is much cheaper. Also: lowering IVs in <code>/pe</code> costs 100 Tokens a point, Aurelion and Arctis score more in <code>/power</code>, Dungeon Keys are bound to their owner, and splicers get 3 fusions each from Dec 8.',
+    link: 'patchnotes.html',
+  },
+  {
+    tag: 'Update',
     title: 'New network lobby, Christmas skins in the Nexus Crate, Area Zero goes festive',
     body: 'Live now. <strong>play.cobbleasia.net</strong> takes you to the new <strong>Cobble Asia Network lobby</strong> (pick Cobblemon with <code>/servers</code>), the <strong>Christmas skins</strong> are in the Nexus Crate, and from <strong>Dec 1</strong> Area Zero has <strong>Yule bosses</strong>, <strong>staff bounties</strong> and <strong>Nexus Key fragments</strong> (<code>/nexuskey</code>), plus free flight with <code>/tempfly</code>. Also: <code>/activity</code>, and fixes for Poké Balls lost mid-catch, Paradox Energy spawns and Mystery Wormhole Pokémon.',
     link: 'patchnotes.html',
@@ -1654,6 +1660,24 @@ const NEWS = [
 //  newest first. `type` per change is one of: new | improved | fixed.
 // =====================================================================
 const PATCHNOTES = [
+  {
+    date: '2026-12-07',
+    tag: 'Update',
+    title: 'Blizzard Surge weekends, SolForge Rayquaza Mega X and Y, cheaper Battle Tower shop, dungeon keys bound to you, and more',
+    changes: [
+      { type: 'new', text: '❄️ <strong>Blizzard Surge: double Global Energy on December weekends.</strong> Every Global Energy gain counts <strong>twice</strong> during these windows (GMT+8): <strong>Fri Dec 11 → Mon Dec 14</strong>, <strong>Fri Dec 18 → Mon Dec 21</strong>, <strong>Fri Dec 25 → Mon Dec 28</strong> and <strong>Thu Dec 31 → Sat Jan 2</strong>, each from 12:00 AM to 12:00 AM. Chat tells everyone when a surge starts and ends. During a surge each player can use up to <strong>2 Legendary Cores a day</strong> (the day resets at 12:00 AM GMT+8); a 3rd Core is refused and isn’t used up. Outside the surge there’s no limit (_lilcamo).' },
+      { type: 'new', text: '🐉 <strong>SolForge Rayquaza can Mega Evolve three ways.</strong> Which Mega you get depends on the move it knows: <strong>Dragon Ascent</strong> → <strong>SolForge Mega Rayquaza</strong> (Dragon/Flying, Delta Stream), <strong>Steel-Scale Slash</strong> → <strong>Mega X</strong> (Dragon/Steel, Sworded), <strong>Rings of Flame</strong> → <strong>Mega Y</strong> (Dragon/Fire, Solar Halo). It must know only one of the three, and you need a Mega Bracelet as for any Mega. Steel-Scale Slash (Steel, 150 power) and Rings of Flame (Fire, 50 power, hits 2–4 times) should be learnable from the summary’s moves screen. Accept the server resource pack when you join to see the new models (darkseverin, .arthurwayne).' },
+      { type: 'improved', text: '🗼 <strong>Battle Tower Token Shop prices cut.</strong> IV Boost <strong>600</strong> (was 2,000) · Bottle Cap (Random) <strong>1,000</strong> (was 2,000) · Bottle Caps for a chosen stat <strong>1,200</strong> (was 2,500) · Higher-tier IV Boost <strong>2,400</strong> (was 4,000) · Perfect IV Modifier <strong>6,000</strong> (was 10,000) · Perfect IV Modifier (Master) <strong>6,000</strong> (was 15,000) · Shiny Modifier <strong>5,000</strong> (was 25,000) · Shiny Mythical and Shiny Legendary Modifiers <strong>10,000</strong> (were 40,000 and 60,000) · Legendary Core <strong>30,000</strong> (was 60,000). Weekly limits are unchanged (_lilcamo).' },
+      { type: 'improved', text: '✏️ <strong>Lowering an IV with <code>/pe</code> costs 100 Tokens a point.</strong> Raising one still costs 600. Taking a stat from 31 to 0 (0 Speed for Trick Room, 0 Attack against Foul Play) now costs 3,100 Tokens instead of 18,600 (elektrozax).' },
+      { type: 'improved', text: '⚡ <strong>Aurelion and Arctis score more in Global Power.</strong> In <code>/power</code>, Aurelion Pokémon are now worth <strong>550</strong> base and Arctis Pokémon <strong>300</strong>. SolForge and Crythian stay at 250 (shimmy_sam).' },
+      { type: 'improved', text: '🎡 <strong>Casino weekly limit raised to 1,000,000,000 coins.</strong> You can now stake up to 1 billion coins a week on Roulette and Baccarat combined (was 500 million). The week still resets Monday 8:00 AM GMT+8, and Slots still don’t count.' },
+      { type: 'improved', text: '🏰 <strong>Dungeon Keys are bound to their owner.</strong> Every new Dungeon Key (Shard Shop, rewards, mail) shows <strong>“Bound to &lt;name&gt;”</strong> and only that player can use it to enter. Keys you got before this change (Dec 1, 8:11 PM GMT+8) have no owner and keep working for anyone. Party runs are unchanged: everyone still pays their own entry.' },
+      { type: 'improved', text: '🌌 <strong>No sending out Pokémon in the Breakout arena during a run.</strong> While a Breakout run is on, you can’t send out a Pokémon inside the arena, and any that are already out get called back. Pokémon battles still work.' },
+      { type: 'improved', text: '🎁 <strong>Advent gift reminder.</strong> Once your gift for the day is ready, <code>/advent</code> reminds you shortly after you join and then every 30 minutes until you claim it with <code>/advent claim</code> (shimmy_sam).' },
+      { type: 'improved', text: '🧬 <strong>Reminder: splicers get 3 fusions each from Dec 8, 12:00 AM GMT+8.</strong> Only fusing uses one up; putting a Pokémon in, taking it out and unfusing stay free. Splicers you already own start with the full 3, the tooltip shows <strong>Fusions left</strong>, and you hold one splicer at a time to use it.' },
+      { type: 'fixed', text: '🔌 <strong>Fewer disconnects while the resource pack loads.</strong> Players who took a while to load the server pack were often dropped with “An internal error occurred in your connection”. The connection now waits longer, so this should happen far less.' },
+    ],
+  },
   {
     date: '2026-11-30',
     tag: 'Update',

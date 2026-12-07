@@ -24,8 +24,8 @@ const FEATURES = {
     "tag": "/class",
     "category": "Character",
     "featured": true,
-    "blurb": "Choose one of five classes and grow it through three subclass branches.",
-    "intro": "Every adventurer follows one of five classes: Warrior, Archer, Mage, Priest or Rogue. Your class sets your weapons, your skills and your role in a party. Its three subclasses are branches of your skill tree, so your build grows from the branches you invest in.",
+    "blurb": "Choose one of five classes and grow it through its subclass branches.",
+    "intro": "Every adventurer follows one of five classes: Warrior, Archer, Mage, Priest or Rogue. Your class sets your weapons, your skills and your role in a party. Its subclasses (two or three per class) are branches of your skill tree, so your build grows from the branches you invest in.",
     "how": [
       {
         "title": "Pick your class on the tutorial island",
@@ -41,7 +41,7 @@ const FEATURES = {
       },
       {
         "title": "Grow a subclass branch",
-        "body": "Warrior: Guardian, Samurai, Berserker. Archer: Marksman, Ranger, Falconer. Mage: Elementalist, Arcanist, Riftwalker. Priest: Inquisitor, Oracle, Druid. Rogue: Assassin, Reaver, Swashbuckler. Branches open at level 20 in /skilltree, and you can invest in more than one."
+        "body": "Warrior: Guardian, Samurai, Berserker. Archer: Marksman, Ranger, Falconer. Mage: Arcanist, Summoner. Priest: Hierophant, Soulbinder. Rogue: Assassin, Reaver, Swashbuckler. Branches open at level 20 in /skilltree, and you can invest in more than one."
       },
       {
         "title": "Choose with care",
@@ -148,8 +148,8 @@ const FEATURES = {
     "tag": "/skills",
     "category": "Combat",
     "featured": true,
-    "blurb": "Cast with skill keys or mouse combos, and learn the rules that keep you alive.",
-    "intro": "Combat runs on a skill bar of three active skills and one ultimate. Cast with the RuneBlock client's skill keys or with mouse combos. Mages and Priests also fire beams with a left-click.",
+    "blurb": "Cast with skill keys, let auto-attack swing for you, and learn the rules that keep you alive.",
+    "intro": "Combat runs on a skill bar of three active skills and one ultimate. Cast with the RuneBlock client's skill keys (or mouse combos if you turn them on). Mages and Priests also fire beams with a left-click, and /autoattack can swing for you.",
     "how": [
       {
         "title": "Set your skill bar",
@@ -161,11 +161,15 @@ const FEATURES = {
       },
       {
         "title": "Or cast with combos",
-        "body": "Hold your weapon and click R-L-R, R-R-R or R-L-L for slots 1 to 3 and R-R-L for your ultimate. Archers with a bow use L-R-L, L-L-L, L-R-R and L-L-R, because right-click shoots."
+        "body": "Combos are off by default: turn them on with /skillkeys mouse on. Then hold your weapon and click R-L-R, R-R-R or R-L-L for slots 1 to 3 and R-R-L for your ultimate. Archers with a bow use L-R-L, L-L-L, L-R-R and L-L-R, because right-click shoots."
       },
       {
         "title": "Beams for Mages and Priests",
         "body": "Left-click with a wand, staff or grimoire fires a beam. A Priest's staff or sceptre fires three beams that also heal a party member they pass through."
+      },
+      {
+        "title": "Auto-attack",
+        "body": "Type /autoattack: while it's on, the monster in your crosshair is hit whenever your weapon is ready (melee, wands, staffs and grimoires, not bows). /autoattack off stops it."
       },
       {
         "title": "Mind your Souls",
@@ -413,7 +417,7 @@ const FEATURES = {
       },
       {
         "title": "Rest at inns",
-        "body": "Each of the seven towns has an Innkeeper. Resting costs 20 Souls, heals you, makes the inn your respawn point and gives Well Rested: +25% kill XP for 30 minutes."
+        "body": "Each of the seven towns has an Innkeeper. Resting costs 20 Souls, heals you and makes the inn your respawn point."
       },
       {
         "title": "Ride",
@@ -524,7 +528,7 @@ const FEATURES = {
     "category": "Endgame",
     "featured": true,
     "blurb": "Hunt the Grave-Warden Herald for a key, then clear four rooms and a boss with up to four players.",
-    "intro": "Mossgrave Cellars is RuneBlock's first dungeon: four combat rooms and a boss, balanced for level 8, for 1 to 4 players at level 3 or higher.",
+    "intro": "Mossgrave Cellars is RuneBlock's first dungeon: a chain of rooms and a boss, monsters level 3 to 8, for 1 to 4 players at level 3 or higher. Seven more dungeons wait in the later regions: /dungeon list shows them all.",
     "how": [
       {
         "title": "Hunt the Herald",
@@ -540,7 +544,7 @@ const FEATURES = {
       },
       {
         "title": "Collect",
-        "body": "Everyone gets 120 Souls, 600 XP and grave sinew. Your first clear adds 200 Souls and a casket. There is a 35% chance of a key back."
+        "body": "The rewards wait in the vault behind the boss. Everyone gets 120 Souls, 600 XP and grave sinew. Your first clear adds 200 Souls and an armour casket, and every clear has a chance at a weapon casket and a small chance at a Dragon Egg."
       }
     ],
     "commands": [
@@ -620,7 +624,7 @@ const FEATURES = {
     ],
     "notes": [
       "Mounts are blocked in dungeons and raids.",
-      "Closed beta testers receive the Firstlight Lanternling pet and Firstlight Lynx mount from December 5."
+      "Closed beta testers received the Firstlight Lanternling pet and Firstlight Lynx mount at launch."
     ]
   },
   "rb-bank-and-trade": {
@@ -810,6 +814,10 @@ const COMMANDS = [
         "desc": "Read about a class."
       },
       {
+        "cmd": "/characters",
+        "desc": "Your characters: create a new one (up to 3 per account), switch, rename or delete. Short: /chars."
+      },
+      {
         "cmd": "/class choose <class>",
         "desc": "Choose your class if you skipped the tutorial."
       },
@@ -881,6 +889,10 @@ const COMMANDS = [
       {
         "cmd": "/skillkeys mouse on|off",
         "desc": "Turn mouse combos on or off."
+      },
+      {
+        "cmd": "/autoattack [on|off]",
+        "desc": "Hit the monster in your crosshair whenever your weapon is ready (melee, wands, staffs, grimoires; not bows)."
       }
     ]
   },
@@ -908,12 +920,36 @@ const COMMANDS = [
         "desc": "Open the Adventurer's Codex (or press O)."
       },
       {
+        "cmd": "/bestiary",
+        "desc": "The monsters you have beaten and what they drop."
+      },
+      {
+        "cmd": "/news",
+        "desc": "The latest patch notes as a book."
+      },
+      {
         "cmd": "/travel",
         "desc": "Open fast travel (or press N)."
       },
       {
         "cmd": "/travel <place>",
         "desc": "Travel to a discovered place."
+      },
+      {
+        "cmd": "/pin here",
+        "desc": "Point your compass at where you stand."
+      },
+      {
+        "cmd": "/pin <x> <z>",
+        "desc": "Point your compass at a spot."
+      },
+      {
+        "cmd": "/pin party <member>",
+        "desc": "Let your compass follow a party member."
+      },
+      {
+        "cmd": "/pin clear",
+        "desc": "Point your compass back at your quest."
       },
       {
         "cmd": "/map",
@@ -976,6 +1012,14 @@ const COMMANDS = [
       {
         "cmd": "/dungeon info",
         "desc": "See your current run."
+      },
+      {
+        "cmd": "/dungeon damage",
+        "desc": "Your party's damage in the current run."
+      },
+      {
+        "cmd": "/dungeon top <dungeon>",
+        "desc": "The best clears of a dungeon."
       }
     ]
   },
@@ -985,6 +1029,10 @@ const COMMANDS = [
       {
         "cmd": "/arcane party",
         "desc": "Open the party screen (or press Y)."
+      },
+      {
+        "cmd": "/party",
+        "desc": "Short for /arcane party (works with every party command below)."
       },
       {
         "cmd": "/arcane party invite <player>",
@@ -1049,6 +1097,10 @@ const COMMANDS = [
       {
         "cmd": "/trade claim",
         "desc": "Collect items returned to you."
+      },
+      {
+        "cmd": "/market history",
+        "desc": "Hold a Mythic item to see everyone who owned it before. Buy and sell at a Market Broker."
       }
     ]
   },
@@ -1062,6 +1114,14 @@ const COMMANDS = [
       {
         "cmd": "/mount",
         "desc": "Call and ride your mount (also /ride)."
+      },
+      {
+        "cmd": "/mounts",
+        "desc": "Your mount stable (same as /stable)."
+      },
+      {
+        "cmd": "/ride",
+        "desc": "Ride your active mount (same as /mount)."
       },
       {
         "cmd": "/pets",
@@ -1103,12 +1163,12 @@ const COMMANDS = [
 const GUIDE = [
   {
     "title": "Install the RuneBlock client",
-    "body": "RuneBlock needs its free client mod, <b>0.3.2 or newer</b>; without it the server disconnects you. Download <code>RuneBlock-0.3.2.mrpack</code> from <a href=\"https://github.com/ASIACRAFT-DEV/runeblock-client/releases/latest\" target=\"_blank\" rel=\"noopener\">the releases page</a> and import it into the <b>Modrinth App</b> (Create instance → Import from file) or <b>Prism Launcher</b> (Add Instance → Import). It sets up Minecraft 1.21.11, Fabric and Fabric API for you.",
+    "body": "Play with the free RuneBlock client mod, <b>0.3.2 or newer</b>: it adds the HUD, the menus and the skill keys. Without it you can still play with plain menus (an older version is refused). Download <code>RuneBlock-0.3.2.mrpack</code> from <a href=\"https://github.com/ASIACRAFT-DEV/runeblock-client/releases/latest\" target=\"_blank\" rel=\"noopener\">the releases page</a> and import it into the <b>Modrinth App</b> (Create instance → Import from file) or <b>Prism Launcher</b> (Add Instance → Import). It sets up Minecraft 1.21.11, Fabric and Fabric API for you.",
     "cmds": []
   },
   {
     "title": "Connect and pick RuneBlock",
-    "body": "Add the server <code>play.cobbleasia.net</code>. It is the Cobble Asia network: pick <b>RuneBlock</b> in the lobby. RuneBlock opens to everyone on <b>December 5</b>; until then only early-access testers get in.",
+    "body": "Add the server <code>play.cobbleasia.net</code>. It is the Cobble Asia network: pick <b>RuneBlock</b> in the lobby. RuneBlock is open to everyone.",
     "cmds": []
   },
   {
@@ -1171,26 +1231,208 @@ const GUIDE = [
 
 const NEWS = [
   {
-    "tag": "Launch",
-    "title": "RuneBlock opens to everyone on December 5",
-    "body": "The whitelist comes off on December 5. Join at play.cobbleasia.net and pick RuneBlock in the lobby. Closed beta testers get their Firstlight pet and mount that day.",
-    "link": "rb-tutorial.html"
-  },
-  {
-    "tag": "Notice",
-    "title": "Fresh start on December 4",
-    "body": "Early-access character progress is cleared on December 4, so everyone starts level 1 at launch. Logins and passwords stay.",
+    "tag": "Update",
+    "title": "Auto-attack, compass pins and Corrupted runs",
+    "body": "/autoattack swings for you, /pin points your compass anywhere, and some dungeon runs now come Corrupted: tougher monsters, bigger rewards.",
     "link": "rb-patchnotes.html"
   },
   {
-    "tag": "Guide",
-    "title": "New: the beginner's wiki",
-    "body": "Everything a new adventurer needs, from installing the client to your first dungeon key, on one page.",
-    "link": "rb-wiki.html"
+    "tag": "Classes",
+    "title": "Mage and Priest reworked",
+    "body": "Mages pick Arcanist or Summoner, Priests pick Hierophant or Soulbinder. Every Mage and Priest got their Souls back to rebuild.",
+    "link": "rb-classes.html"
+  },
+  {
+    "tag": "Dungeons",
+    "title": "Eight dungeons, one for every region",
+    "body": "From Mossgrave Cellars to the Deep Forge: hunt the region's Key Guardian, then bring up to three friends.",
+    "link": "rb-patchnotes.html"
   }
 ];
 
 const PATCHNOTES = [
+  {
+    "date": "2026-12-07",
+    "tag": "Update",
+    "title": "Auto-attack, compass pins, Corrupted runs",
+    "changes": [
+      {
+        "type": "new",
+        "text": "<strong>/autoattack.</strong> While it's on, the monster in your crosshair is hit whenever your weapon is ready (melee, wands, staffs, grimoires; not bows). /autoattack off stops it."
+      },
+      {
+        "type": "new",
+        "text": "<strong>/pin.</strong> Point your compass at a spot (/pin here, /pin &lt;x&gt; &lt;z&gt;) or at a party member (/pin party &lt;name&gt;). /pin clear goes back to your quest."
+      },
+      {
+        "type": "improved",
+        "text": "<strong>Gems.</strong> A gem in a weapon also turns part of its neutral damage into the gem's element, more for higher gem tiers. The tooltips show how much."
+      },
+      {
+        "type": "improved",
+        "text": "<strong>Potions.</strong> Every potion holds 3 sips, and up to 30 fit in one slot."
+      },
+      {
+        "type": "new",
+        "text": "<strong>Corrupted runs.</strong> Sometimes a dungeon run is Corrupted: monsters are 10 levels higher and the rewards are 1.5× bigger."
+      },
+      {
+        "type": "improved",
+        "text": "<strong>Boss health.</strong> A dungeon boss's health bar shows its real HP numbers."
+      },
+      {
+        "type": "new",
+        "text": "<strong>Quest level lock.</strong> A quest can't be started more than 3 levels below its level. The NPC tells you when to come back."
+      },
+      {
+        "type": "new",
+        "text": "<strong>Hidden chests.</strong> Each Act hides a one-time chest somewhere its story takes you. It opens for you once you've finished that quest."
+      },
+      {
+        "type": "new",
+        "text": "<strong>Market history.</strong> Hold a Mythic item and type /market history to see everyone who owned it before."
+      },
+      {
+        "type": "improved",
+        "text": "<strong>Tips in chat.</strong> A tip about a useful command shows in chat every few minutes."
+      },
+      {
+        "type": "fixed",
+        "text": "<strong>Next server restart:</strong> auto-attack fires as soon as a normal click would · offline party members show their name · old Druid gear gives Priests its stats again · Act 2's first step no longer mentions a cart that isn't there."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "tag": "Major Update",
+    "title": "Priest rework, dragons and drops fixed",
+    "changes": [
+      {
+        "type": "fixed",
+        "text": "<strong>Drops fixed.</strong> Caskets, elemental gems and crafting parts (Raider Sigils and the rest) drop properly. A sealed casket shows the real level of the item inside, and plain vanilla zombies no longer drop caskets."
+      },
+      {
+        "type": "new",
+        "text": "<strong>Priest rework: Hierophant and Soulbinder.</strong> Hierophant heals gather Grace, and Seraph's Wrath spends it on a holy strike. Soulbinder binds its soul to an ally with Soulbond, and skill damage heals them. Inquisitor, Oracle and Druid are gone: every Priest's tree was reset once with all Souls back, plus Priest gear for their level."
+      },
+      {
+        "type": "new",
+        "text": "<strong>Dragons fly.</strong> Every dragon can fly, whatever its rarity (not over towns or in combat). Dragon Eggs: buy one at the Stable Master (25,000 Gold + 5,000 Souls, from level 40), find one from world and dungeon bosses (rare), get one for finishing Act 4, or trade one on the Player Market."
+      },
+      {
+        "type": "improved",
+        "text": "<strong>Combat and dungeons.</strong> Double Strike shows its second hit as its own number. Arrows hurt Enderman-type monsters. A dungeon boss's health bar no longer jumps back to full. When a run ends you're sent back to that dungeon's entrance."
+      },
+      {
+        "type": "improved",
+        "text": "<strong>NPCs and world.</strong> NPC conversations have a new chat-style look. No more farm animals in the wild."
+      },
+      {
+        "type": "fixed",
+        "text": "<strong>Fixes.</strong> Decorated pots can't be filled or broken any more. A weapon's stat requirement turns green as soon as you have the points. Act 5 · The Chart: the observatory hatch is back."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "tag": "Update",
+    "title": "Craft your own gear",
+    "changes": [
+      {
+        "type": "new",
+        "text": "<strong>Forge at the Blacksmith.</strong> New Weapons, Armour and Accessories tabs: forge Common to Epic gear from monster parts, metal (smelted in the Smelt tab) and Souls. Forged gear rolls its stats like a casket item. Legendary and Mythic gear still only come from caskets, dungeons and raids."
+      },
+      {
+        "type": "new",
+        "text": "<strong>Recipe book.</strong> /codex → Recipes shows everything you can forge and which materials you already have."
+      },
+      {
+        "type": "improved",
+        "text": "<strong>Weapons in hand.</strong> No floating sparkle bits; big weapons look big, daggers smaller, and grimoires are held like a book."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-06",
+    "tag": "Major Update",
+    "title": "Mage rework, character slots and a new Cyrandel",
+    "changes": [
+      {
+        "type": "new",
+        "text": "<strong>Mage rework: Arcanist and Summoner.</strong> Arcanist deals damage over time: lay your curses, then Rupture them. Summoner fights with Glimmer, swaps Ember, Stone and Gale with Call Spirit, and has the ultimate Wyrm Ascension. Every Mage's tree was reset once with all Souls back, plus a one-time gear kit."
+      },
+      {
+        "type": "new",
+        "text": "<strong>Character slots.</strong> /characters: up to 3 characters per account. Create, switch, rename or delete; a new character starts fresh with the tutorial."
+      },
+      {
+        "type": "new",
+        "text": "<strong>Cyrandel.</strong> The service NPCs have their own houses around the plaza, quest marks show where your next quest starts (gold !) and where your step sends you (green ?), a Stable Master has his own barn, and Training Dummies in the Guild hall show your damage and DPS."
+      },
+      {
+        "type": "improved",
+        "text": "<strong>Dungeons.</strong> Every dungeon has an entrance Warden: hold your key and click it. Each run ends with a damage summary (/dungeon damage, /dungeon top &lt;dungeon&gt;). Keys only come from Key Guardians, and dungeon monsters give XP and Gold: the rewards are in the vault."
+      },
+      {
+        "type": "improved",
+        "text": "<strong>Items and loot.</strong> v5 gear has its own item looks and shows Condition %, caskets drop at most 3 levels above you, the General Store has a Sell button, and the Bestiary has a Drops page for every monster."
+      },
+      {
+        "type": "fixed",
+        "text": "<strong>Fixes.</strong> Smoother server with many players online, quest bosses no longer pile up, quest monsters come back by themselves in every Act, and you can talk to NPCs 3 seconds after a fight."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "tag": "Major Update",
+    "title": "Seven new dungeons",
+    "changes": [
+      {
+        "type": "new",
+        "text": "<strong>One dungeon for every region after Cyrandel,</strong> for parties of 1 to 4: Old Granary Mine (Briar Glen), Rootdeep Hollow (Elderwood), Redrock Bandit Canyon (Dusthaven), Rimehold Crypt (Frostfall), Drowned Grotto (Havenport), Sunken Tomb (Saffron Oasis) and Deep Forge (Stonehelm). /dungeon list shows their levels."
+      },
+      {
+        "type": "new",
+        "text": "<strong>Bosses fight back.</strong> Each new dungeon has a mini-boss and a final boss with phases and marked attacks. Hit a charging boss hard to stagger it, hit it from the front when you see COUNTER!, and break its weak part for extra damage."
+      },
+      {
+        "type": "new",
+        "text": "<strong>Key Guardians.</strong> Each dungeon has a Key Guardian roaming its region. Everyone who does a real share of its damage gets a key, and so does their party nearby."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "tag": "Open Beta",
+    "title": "RuneBlock is open",
+    "changes": [
+      {
+        "type": "improved",
+        "text": "<strong>Play without the mod.</strong> You can join without the RuneBlock client mod (plain menus) and get a download link in chat. The mod adds the HUD, menus and skill keys."
+      },
+      {
+        "type": "improved",
+        "text": "<strong>Skill keys by default.</strong> Skills go on R, Z, V and Left Alt (rebindable). Mouse combos: /skillkeys mouse on."
+      },
+      {
+        "type": "improved",
+        "text": "<strong>Towns are safe.</strong> Wild monsters no longer spawn inside towns, and Fernhollow camp is neutral ground like Westfield."
+      },
+      {
+        "type": "improved",
+        "text": "<strong>Changes.</strong> Well Rested is gone, monsters no longer cast Hex, Mossgrave Cellars has a reward vault behind the boss, and Act 1's armour rewards are Sealed Armour Caskets."
+      },
+      {
+        "type": "new",
+        "text": "<strong>Social.</strong> Type [item] in chat to show the item you're holding. New shortcuts: /party and /character."
+      },
+      {
+        "type": "fixed",
+        "text": "<strong>Fixes.</strong> The \"Network Protocol Error\" disconnects, early staff and wand clicks, skills hitting pets, Blink on paths and slabs, Act 1 quest monsters coming back by themselves, and pets flickering in dungeons."
+      }
+    ]
+  },
   {
     "date": "2026-12-01",
     "tag": "Update",

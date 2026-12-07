@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Beginner's Wiki — RuneBlock</title>
-  <meta name="description" content="The RuneBlock beginner's wiki: joining, the tutorial, classes, stats, skill trees, gear and caskets, potions, regions, story Acts, world bosses, Mossgrave Cellars, mounts and parties." />
+  <meta name="description" content="The RuneBlock beginner's wiki: joining, the tutorial, classes, stats, skill trees, gear and caskets, potions, regions, story Acts, world bosses, dungeons, mounts and parties." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
@@ -81,13 +81,13 @@
           <h2>What is RuneBlock?</h2>
           <p>RuneBlock is a fantasy MMORPG built inside Minecraft 1.21.11 by the Cobble Asia team. It is its own game, not a Cobblemon mode. You play in a fixed, hand-built world called <strong>Shinkara</strong>, always in adventure mode: there is no building or land claiming.</p>
           <p><strong>Your goal:</strong> pick a class, follow the story from Cyrandel across Shinkara act by act, level up, build your skill tree, collect better gear, and take on world bosses and dungeons with other players.</p>
-          <p>RuneBlock is in <strong>Open Beta</strong>, so expect balance changes. It opens to everyone on <strong>December 5, 2026</strong>. Early-access progress is cleared on December 4, so everyone starts fresh at launch.</p>
+          <p>RuneBlock is in <strong>Open Beta</strong> and open to everyone since <strong>December 5, 2026</strong>, so expect balance changes.</p>
         </section>
 
         <section class="wiki-sec" id="join">
           <h2>Joining</h2>
           <ol class="wiki-checklist">
-            <li><strong>Get the client.</strong> RuneBlock needs its free client mod, <strong>version 0.3.2 or newer</strong>. Download <code>RuneBlock-0.3.2.mrpack</code> from the <a href="https://github.com/ASIACRAFT-DEV/runeblock-client/releases/latest" target="_blank" rel="noopener">releases page</a>.</li>
+            <li><strong>Get the client.</strong> Play with the free RuneBlock client mod, <strong>version 0.3.2 or newer</strong>: it adds the HUD, the menus and the skill keys (without it you get plain menus). Download <code>RuneBlock-0.3.2.mrpack</code> from the <a href="https://github.com/ASIACRAFT-DEV/runeblock-client/releases/latest" target="_blank" rel="noopener">releases page</a>.</li>
             <li><strong>Import it.</strong> In the <strong>Modrinth App</strong>: Create instance → Import from file → pick the .mrpack. In <strong>Prism Launcher</strong>: Add Instance → Import → pick the .mrpack. It installs Minecraft 1.21.11, Fabric Loader and Fabric API for you.</li>
             <li><strong>Connect</strong> to <code>play.cobbleasia.net</code>. This is the Cobble Asia network: pick <strong>RuneBlock</strong> in the lobby.</li>
             <li><strong>Make an account.</strong> On your first visit, register a password of 5 to 30 characters: <code>/register &lt;password&gt; &lt;password&gt;</code>. Next time, <code>/login &lt;password&gt;</code>.</li>
@@ -145,8 +145,8 @@
             <tr><th>Class</th><th>Role</th><th>Weapons</th><th>Subclass branches</th></tr>
             <tr><td><strong>Warrior</strong></td><td>Frontline fighter</td><td>Axes, greatswords, hammers, katanas</td><td>Guardian, Samurai, Berserker</td></tr>
             <tr><td><strong>Archer</strong></td><td>Ranged damage</td><td>Bows, crossbows</td><td>Marksman, Ranger, Falconer</td></tr>
-            <tr><td><strong>Mage</strong></td><td>Spell damage</td><td>Wands, staffs, grimoires</td><td>Elementalist, Arcanist, Riftwalker</td></tr>
-            <tr><td><strong>Priest</strong></td><td>Healer</td><td>Staffs, sceptres, halberds, sickles</td><td>Inquisitor, Oracle, Druid</td></tr>
+            <tr><td><strong>Mage</strong></td><td>Spell damage</td><td>Wands, staffs, grimoires</td><td>Arcanist, Summoner</td></tr>
+            <tr><td><strong>Priest</strong></td><td>Healer</td><td>Staffs, sceptres, halberds, sickles</td><td>Hierophant, Soulbinder</td></tr>
             <tr><td><strong>Rogue</strong></td><td>Melee damage</td><td>Daggers, krises, rapiers, sabres</td><td>Assassin, Reaver, Swashbuckler</td></tr>
           </table></div>
           <ul>
@@ -193,14 +193,13 @@
           <p>Your skill bar has 4 slots: three skills and your ultimate in slot 4. Change them with <code>/skills bind &lt;1-4&gt; &lt;skill&gt;</code>.</p>
           <ul>
             <li><strong>Skill keys:</strong> <code>R</code>, <code>Z</code>, <code>V</code> and <code>Left Alt</code> for the ultimate.</li>
-            <li><strong>Mouse combos</strong> (hold your weapon): <code>R-L-R</code>, <code>R-R-R</code>, <code>R-L-L</code>, ultimate <code>R-R-L</code>. Archers with a bow use <code>L-R-L</code>, <code>L-L-L</code>, <code>L-R-R</code>, ultimate <code>L-L-R</code>, because right-click shoots. Turn combos off with <code>/skillkeys mouse off</code>.</li>
+            <li><strong>Mouse combos</strong> (hold your weapon): <code>R-L-R</code>, <code>R-R-R</code>, <code>R-L-L</code>, ultimate <code>R-R-L</code>. Archers with a bow use <code>L-R-L</code>, <code>L-L-L</code>, <code>L-R-R</code>, ultimate <code>L-L-R</code>, because right-click shoots. Combos are off by default: turn them on with <code>/skillkeys mouse on</code>.</li>
             <li><strong>Beams:</strong> Mages and Priests attack with a left-click beam from wands, staffs, grimoires and sceptres. A Priest's three beams also heal a party member they pass through.</li>
           </ul>
           <h3>Rules worth knowing</h3>
           <ul>
             <li><strong>Loot:</strong> caskets and drops go to the player who dealt the most damage. Kill Gold, Souls and XP go to the player who lands the killing blow.</li>
             <li><strong>Parties:</strong> up to 4 players, no friendly fire. Members within 32 blocks of a kill get 50% bonus XP.</li>
-            <li><strong>Hexed:</strong> some attacks hex their target, which halves the healing it receives for a few seconds.</li>
             <li><strong>Login protection:</strong> right after you join you can't be hurt until you move, attack or use something (up to 2 minutes).</li>
             <li>Totems of Undying don't work.</li>
             <li><strong>Combat Power</strong> (<code>/power</code>) sums up your strength. <code>/power top</code> shows the leaderboard for your class.</li>
@@ -298,8 +297,8 @@
             <tr><td>Ione Vess (Gemsmith)</td><td>Combines and sockets gems.</td></tr>
             <tr><td>Alchemist</td><td>Healing, mana and elixir potions.</td></tr>
             <tr><td>Banker</td><td>Your item vault.</td></tr>
-            <tr><td>Innkeeper</td><td>Rest for 20 Souls: heal, set your respawn and get Well Rested.</td></tr>
-            <tr><td>Mossgrave Warden</td><td>Entrance to the Mossgrave Cellars dungeon.</td></tr>
+            <tr><td>Innkeeper</td><td>Rest for 20 Souls: heal and set your respawn.</td></tr>
+            <tr><td>Dungeon Wardens</td><td>Each dungeon has a Warden at its entrance: hold your key and click it.</td></tr>
           </table></div>
         </section>
 
@@ -320,7 +319,7 @@
           <ul>
             <li><strong>Zones:</strong> green zones are safe, yellow zones are neutral. Outside them, other players can attack you.</li>
             <li><strong>Fast travel:</strong> walk near Sanctuaries and Teleport Gates to discover them, then open <code>/travel</code> (or <code>N</code>). Travel is free while you stand at a Sanctuary or Gate; from anywhere else it costs a <strong>Teleport Crystal</strong> (100 Gold at Old Fenn). Travel takes 3 seconds and is cancelled if you move or get hit. Some towns need level 16 or 31 before you can travel there.</li>
-            <li><strong>Inns:</strong> each of the seven towns has an Innkeeper. Resting costs 20 Souls, heals you, makes the inn your respawn point and gives <strong>Well Rested</strong> (+25% kill XP for 30 minutes).</li>
+            <li><strong>Inns:</strong> each of the seven towns has an Innkeeper. Resting costs 20 Souls, heals you and makes the inn your respawn point.</li>
             <li><code>/map</code> (or <code>M</code>) shows towns, gates, camps, boss lairs, your party and your quest targets. <code>/arcane rest</code> at a Sanctuary restores health and mana.</li>
           </ul>
         </section>
@@ -380,7 +379,7 @@
 
         <section class="wiki-sec" id="dungeon">
           <h2>Mossgrave Cellars</h2>
-          <p>RuneBlock's first dungeon: four combat rooms and a boss, balanced for level 8, for <strong>1 to 4 players at level 3 or higher</strong>, with a 20-minute limit.</p>
+          <p>RuneBlock's first dungeon: a chain of rooms and a boss, monsters level 3 to 8, for <strong>1 to 4 players at level 3 or higher</strong>, with a 20-minute limit. Seven more dungeons wait in the later regions, each with its own Key Guardian: <code>/dungeon list</code> shows them all.</p>
           <h3>Getting a key</h3>
           <p>Hunt the <strong>Grave-Warden Herald</strong>, a level 6 Key Guardian. It can appear among wild monsters anywhere in the Cyrandel region (the more you hunt there, the likelier), and one patrols east of Cyrandel while players are nearby. Deal at least 10% of its damage, or be in a party with someone who did, to get a <strong>Mossgrave Cellars Key</strong>, plus some Gold.</p>
           <h3>Entering</h3>
@@ -391,7 +390,7 @@
             <li>Mounts, ender pearls, chorus fruit and totems are blocked inside.</li>
           </ul>
           <h3>Rewards</h3>
-          <p>Every member gets 120 Souls, 600 XP and grave sinew. Your first clear adds 200 Souls and an armour casket. There is also a 25% chance of a weapon casket and a <strong>35% chance of a key back</strong>.</p>
+          <p>Every member gets 120 Souls, 600 XP and grave sinew. Your first clear adds 200 Souls and an armour casket. There is also a 25% chance of a weapon casket and a small chance of a Dragon Egg. Keys only come from Key Guardians.</p>
         </section>
 
         <section class="wiki-sec" id="mounts">
@@ -402,7 +401,7 @@
             <li>A mount or pet at its level cap can <strong>ascend</strong> one rarity for Souls and Gold.</li>
             <li><code>/pets</code> and <code>/pet</code> manage pets. <code>/wardrobe</code> changes the look of your gear, pets and mounts.</li>
             <li>Mounts can't enter dungeons or raids.</li>
-            <li>Closed beta testers receive the <strong>Firstlight Lanternling</strong> pet and <strong>Firstlight Lynx</strong> mount from December 5.</li>
+            <li>Closed beta testers received the <strong>Firstlight Lanternling</strong> pet and <strong>Firstlight Lynx</strong> mount at launch.</li>
           </ul>
         </section>
 
@@ -441,9 +440,7 @@
         <section class="wiki-sec" id="faq">
           <h2>FAQ &amp; problems</h2>
           <h3>"RuneBlock needs the RuneBlock GUI client mod"</h3>
-          <p>You joined without the client, or with an old one. Install <a href="https://github.com/ASIACRAFT-DEV/runeblock-client/releases/latest" target="_blank" rel="noopener">0.3.2 or newer</a> and remove older asc-mmo-gui jars.</p>
-          <h3>"RuneBlock opens on December 5!"</h3>
-          <p>RuneBlock is whitelisted until launch. Come back on December 5.</p>
+          <p>Your client mod is too old. Install <a href="https://github.com/ASIACRAFT-DEV/runeblock-client/releases/latest" target="_blank" rel="noopener">0.3.2 or newer</a> and remove older asc-mmo-gui jars.</p>
           <h3>"This server requires you to connect with Velocity"</h3>
           <p>You used an old direct IP. Connect to <code>play.cobbleasia.net</code> and pick RuneBlock in the lobby.</p>
           <h3>The menus look like plain chests or the resource pack failed</h3>
@@ -466,7 +463,7 @@
     <p class="footer-dim">Not affiliated with Mojang or Microsoft.</p>
   </footer>
 
-  <script src="rb-data.js?v=202612011200"></script>
+  <script src="rb-data.js?v=202612070643"></script>
   <script src="app.js?v=202611181737"></script>
 </body>
 </html>

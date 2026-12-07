@@ -66,7 +66,7 @@
           <li><a href="#hunting">Camps, elites &amp; rares</a></li>
           <li><a href="#story">Story &amp; quests</a></li>
           <li><a href="#bosses">World bosses</a></li>
-          <li><a href="#dungeon">Mossgrave Cellars</a></li>
+          <li><a href="#dungeon">Dungeons</a></li>
           <li><a href="#mounts">Mounts &amp; pets</a></li>
           <li><a href="#social">Party, trade &amp; bank</a></li>
           <li><a href="#settings">Settings</a></li>
@@ -153,6 +153,7 @@
             <li>Subclasses are branches of your skill tree, not a separate pick. They open at level 20, and you can invest in more than one.</li>
             <li>A weapon made for another class hits like an empty hand. Only Archers can shoot bows and crossbows.</li>
             <li><strong>Class changes are off for now.</strong> A <strong>Tome of Rebirth</strong> (5,000 Gold at Old Fenn's General Store) resets your skill tree and stat points and gives back everything you spent, but your class stays.</li>
+            <li><strong>Up to 3 characters</strong> per account: <code>/characters</code> (or <code>/chars</code>) creates a new one, switches, renames or deletes. A new character starts fresh with the tutorial.</li>
           </ul>
         </section>
 
@@ -194,6 +195,7 @@
           <ul>
             <li><strong>Skill keys:</strong> <code>R</code>, <code>Z</code>, <code>V</code> and <code>Left Alt</code> for the ultimate.</li>
             <li><strong>Mouse combos</strong> (hold your weapon): <code>R-L-R</code>, <code>R-R-R</code>, <code>R-L-L</code>, ultimate <code>R-R-L</code>. Archers with a bow use <code>L-R-L</code>, <code>L-L-L</code>, <code>L-R-R</code>, ultimate <code>L-L-R</code>, because right-click shoots. Combos are off by default: turn them on with <code>/skillkeys mouse on</code>.</li>
+            <li><strong>Auto-attack:</strong> <code>/autoattack</code> hits the monster in your crosshair whenever your weapon is ready (melee, wands, staffs and grimoires, not bows). <code>/autoattack off</code> stops it.</li>
             <li><strong>Beams:</strong> Mages and Priests attack with a left-click beam from wands, staffs, grimoires and sceptres. A Priest's three beams also heal a party member they pass through.</li>
           </ul>
           <h3>Rules worth knowing</h3>
@@ -228,7 +230,7 @@
         <section class="wiki-sec" id="gear">
           <h2>Gear &amp; caskets</h2>
           <h3>Rune Caskets</h3>
-          <p>Hostile monsters in the open world drop sealed <strong>Rune Caskets</strong>. The casket goes straight into the bag of the top damage dealer. Its level is close to the monster's level, and stronger monsters drop rarer caskets more often. Monsters 8 or more levels below you drop none.</p>
+          <p>Hostile monsters in the open world drop sealed <strong>Rune Caskets</strong>. The casket goes straight into the bag of the top damage dealer. Its level is close to the monster's level but never more than 3 levels above yours, and stronger monsters drop rarer caskets more often. Monsters 8 or more levels below you drop none.</p>
           <p>Caskets are sealed: take them to the <strong>Item Revealer</strong> by the smiths' row in Cyrandel. Opening one costs Gold, more for higher levels and rarer caskets. A weapon casket holds a weapon for your class.</p>
           <h3>Rarities</h3>
           <div class="wiki-scroll"><table class="wiki-table">
@@ -246,6 +248,9 @@
             <li>Gear you can't use gives nothing, and such a weapon hits like an empty hand.</li>
             <li>Each bonus stat rolls within a range. Great rolls earn ✦ stars (up to ✦✦✦ for a top roll). Hold <code>Shift</code> to see each roll's place from 0% to 100%.</li>
           </ul>
+          <h3>Forging</h3>
+          <p>The Blacksmith's <strong>Weapons</strong>, <strong>Armour</strong> and <strong>Accessories</strong> tabs forge Common to Epic gear from monster parts, metal and Souls. Smelt the metal from monster parts in the <strong>Smelt</strong> tab. Forged gear rolls its stats like a casket item. <code>/codex</code> → <strong>Recipes</strong> shows every recipe and the materials you already have. Legendary and Mythic gear still only come from caskets, dungeons and raids.</p>
+          <p>Spare monster drops sell for Gold at the Shopkeeper's General Store (<strong>Sell</strong> button). The <code>/bestiary</code> shows what every monster drops.</p>
           <h3>Melt, repair and accessories</h3>
           <ul>
             <li><strong>Melt:</strong> open Hob Marrin the Blacksmith's menu and press Melt. Drop in gear and sealed caskets, then confirm for Gold. Legendary and Mythic items need a second click. You can buy back your last 9 melted items until you log out.</li>
@@ -268,7 +273,7 @@
 
         <section class="wiki-sec" id="potions">
           <h2>Potions</h2>
-          <p>The <strong>Alchemist</strong> in Cyrandel sells potions for Gold. Left-click buys 1, right-click buys 5. All potions share one <strong>3-second cooldown</strong>, and you can carry 30 healing, 30 mana and 20 elixirs.</p>
+          <p>The <strong>Alchemist</strong> in Cyrandel sells potions for Gold. Left-click buys 1, right-click buys 5. All potions share one <strong>3-second cooldown</strong>, and you can carry 30 healing, 30 mana and 20 elixirs. Each potion holds <strong>3 sips</strong>, and up to 30 fit in one slot.</p>
           <div class="wiki-scroll"><table class="wiki-table">
             <tr><th>Potion</th><th>Gold</th><th>Effect</th><th>Level</th></tr>
             <tr><td>Minor Healing Draught</td><td>25</td><td>Heals 25% of max health</td><td>–</td></tr>
@@ -342,7 +347,7 @@
 
         <section class="wiki-sec" id="story">
           <h2>Story &amp; quests</h2>
-          <p>The main story has <strong>6 Acts and 61 quests</strong>. Act 1 starts by itself when you arrive in Cyrandel, and each Act starts the next when you finish it. Quest levels are recommendations, not locks.</p>
+          <p>The main story has <strong>6 Acts and 61 quests</strong>. Act 1 starts by itself when you arrive in Cyrandel, and each Act starts the next when you finish it. You can start a quest from <strong>3 levels below</strong> its level; the NPC tells you when to come back.</p>
           <div class="wiki-scroll"><table class="wiki-table">
             <tr><th>Act</th><th>Region</th><th>Levels</th><th>Quests</th><th>Starts with</th></tr>
             <tr><td>1</td><td>Cyrandel</td><td>1–10</td><td>12</td><td>Pell, west road outside the gate</td></tr>
@@ -354,6 +359,9 @@
           </table></div>
           <ul>
             <li>Your current quest shows on the right with an arrow pointing the way. <code>/track next</code> switches quests, <code>/track list</code> lists them, and <code>/track off</code> hides the tracker.</li>
+            <li><strong>Quest marks:</strong> a gold <strong>!</strong> floats over the NPC where your next quest starts, a green <strong>?</strong> over the one your current step sends you to.</li>
+            <li><code>/pin here</code> or <code>/pin &lt;x&gt; &lt;z&gt;</code> points your compass at a spot, <code>/pin party &lt;name&gt;</code> follows a party member, and <code>/pin clear</code> goes back to your quest.</li>
+            <li>Each Act hides a <strong>one-time chest</strong> somewhere its story takes you. It opens for you once you've finished that quest.</li>
             <li>Press <code>J</code> (or <code>/arcane journal</code>) for the Quest Journal, and <code>O</code> (or <code>/codex</code>) for the Adventurer's Codex.</li>
           </ul>
         </section>
@@ -378,19 +386,33 @@
         </section>
 
         <section class="wiki-sec" id="dungeon">
-          <h2>Mossgrave Cellars</h2>
-          <p>RuneBlock's first dungeon: a chain of rooms and a boss, monsters level 3 to 8, for <strong>1 to 4 players at level 3 or higher</strong>, with a 20-minute limit. Seven more dungeons wait in the later regions, each with its own Key Guardian: <code>/dungeon list</code> shows them all.</p>
+          <h2>Dungeons</h2>
+          <p>Eight dungeons, one for each region, for <strong>1 to 4 players</strong>. <code>/dungeon list</code> shows them all.</p>
+          <div class="wiki-scroll"><table class="wiki-table">
+            <tr><th>Dungeon</th><th>Region</th><th>From level</th><th>Monsters</th><th>Time</th><th>Boss</th></tr>
+            <tr><td>Mossgrave Cellars</td><td>Cyrandel</td><td>3</td><td>3–8</td><td>20 min</td><td>The Mossgrave Brood</td></tr>
+            <tr><td>Old Granary Mine</td><td>Briar Glen</td><td>12</td><td>11–15</td><td>25 min</td><td>Gloomstalker</td></tr>
+            <tr><td>Rootdeep Hollow</td><td>Elderwood</td><td>18</td><td>18–22</td><td>25 min</td><td>Silkmother</td></tr>
+            <tr><td>Redrock Bandit Canyon</td><td>Dusthaven</td><td>22</td><td>24–28</td><td>30 min</td><td>Skyrender</td></tr>
+            <tr><td>Rimehold Crypt</td><td>Frostfall</td><td>31</td><td>34–38</td><td>30 min</td><td>Rimehold Wyrmling</td></tr>
+            <tr><td>Drowned Grotto</td><td>Havenport</td><td>40</td><td>44–48</td><td>35 min</td><td>Tidecaller</td></tr>
+            <tr><td>Sunken Tomb</td><td>Saffron Oasis</td><td>49</td><td>54–58</td><td>35 min</td><td>Stonehide</td></tr>
+            <tr><td>Deep Forge</td><td>Stonehelm</td><td>58</td><td>64–68</td><td>40 min</td><td>the Forged Colossus</td></tr>
+          </table></div>
           <h3>Getting a key</h3>
-          <p>Hunt the <strong>Grave-Warden Herald</strong>, a level 6 Key Guardian. It can appear among wild monsters anywhere in the Cyrandel region (the more you hunt there, the likelier), and one patrols east of Cyrandel while players are nearby. Deal at least 10% of its damage, or be in a party with someone who did, to get a <strong>Mossgrave Cellars Key</strong>, plus some Gold.</p>
+          <p>Each dungeon has a <strong>Key Guardian</strong> roaming its region. Deal a real share of its damage, or be in a party with someone who did, to get that dungeon's key. For Mossgrave Cellars it is the <strong>Grave-Warden Herald</strong>, a level 6 Key Guardian that can appear among wild monsters anywhere in the Cyrandel region (the more you hunt there, the likelier), and one patrols east of Cyrandel while players are nearby. Keys only come from Key Guardians.</p>
           <h3>Entering</h3>
-          <p>Hold the key in your main hand and right-click the <strong>Mossgrave Warden</strong> in Cyrandel, or use <code>/dungeon start mossgrave_cellars</code>. Your party must be within 16 blocks and out of combat, and each member accepts the ready check with <code>/dungeon ready</code>.</p>
+          <p>Hold the key in your main hand and right-click the dungeon's <strong>Warden</strong> at its entrance, or use <code>/dungeon start &lt;dungeon&gt;</code>. Your party must be within 16 blocks and out of combat, and each member accepts the ready check with <code>/dungeon ready</code>.</p>
           <h3>Rules</h3>
           <ul>
             <li><strong>No resurrections.</strong> Alone, dying ends the run. In a party you become a ghost until a living member reaches the next checkpoint. If everyone falls, the run ends.</li>
             <li>Mounts, ender pearls, chorus fruit and totems are blocked inside.</li>
+            <li>The newer dungeons have a mini-boss and a final boss with phases and marked attacks: step out of the marked areas, hit a charging boss hard to <strong>stagger</strong> it, hit it from the front when you see <strong>COUNTER!</strong>, and break its weak part for extra damage.</li>
+            <li>Sometimes a run is <strong>Corrupted</strong>: monsters are 10 levels higher and the rewards are 1.5× bigger.</li>
+            <li>Dungeon monsters give XP and Gold. Each run ends with a damage summary: <code>/dungeon damage</code> during a run, <code>/dungeon top &lt;dungeon&gt;</code> for the best clears.</li>
           </ul>
           <h3>Rewards</h3>
-          <p>Every member gets 120 Souls, 600 XP and grave sinew. Your first clear adds 200 Souls and an armour casket. There is also a 25% chance of a weapon casket and a small chance of a Dragon Egg. Keys only come from Key Guardians.</p>
+          <p>The rewards wait in the vault behind the boss: Souls and XP, a bonus casket on your first clear, a chance at a weapon casket, and a small chance of a Dragon Egg. In Mossgrave Cellars every member gets 120 Souls, 600 XP and grave sinew, and the first clear adds 200 Souls and an armour casket.</p>
         </section>
 
         <section class="wiki-sec" id="mounts">
@@ -400,6 +422,8 @@
             <li>Your first mount comes with a <strong>Mount Whistle</strong>. Call your mount with the whistle or <code>/mount</code>.</li>
             <li>A mount or pet at its level cap can <strong>ascend</strong> one rarity for Souls and Gold.</li>
             <li><code>/pets</code> and <code>/pet</code> manage pets. <code>/wardrobe</code> changes the look of your gear, pets and mounts.</li>
+            <li><code>/mounts</code> (or <code>/stable</code>) lists your mounts, and <code>/ride</code> gets you on your active one.</li>
+            <li><strong>Dragons fly</strong>, whatever their rarity (not over towns or in combat). Get a <strong>Dragon Egg</strong> from the Stable Master (25,000 Gold + 5,000 Souls, from level 40), from world and dungeon bosses (rare), for finishing Act 4, or on the Player Market.</li>
             <li>Mounts can't enter dungeons or raids.</li>
             <li>Closed beta testers received the <strong>Firstlight Lanternling</strong> pet and <strong>Firstlight Lynx</strong> mount at launch.</li>
           </ul>
@@ -408,11 +432,13 @@
         <section class="wiki-sec" id="social">
           <h2>Party, trade &amp; bank</h2>
           <h3>Parties</h3>
-          <p>Parties hold up to 4 players. Commands start with <code>/arcane party</code>: <code>invite &lt;player&gt;</code>, <code>accept</code>, <code>leave</code>, <code>kick &lt;member&gt;</code>, <code>promote &lt;member&gt;</code>, <code>disband</code>. Only the leader can invite. <code>/pc &lt;message&gt;</code> talks to your party, and <code>Y</code> opens the party screen.</p>
+          <p>Parties hold up to 4 players. Commands start with <code>/party</code> (or <code>/arcane party</code>): <code>invite &lt;player&gt;</code>, <code>accept</code>, <code>leave</code>, <code>kick &lt;member&gt;</code>, <code>promote &lt;member&gt;</code>, <code>disband</code>. Only the leader can invite. <code>/pc &lt;message&gt;</code> talks to your party, and <code>Y</code> opens the party screen.</p>
           <h3>Party Finder</h3>
           <p>Post with <code>/lfp &lt;what&gt; [note]</code>, where <em>what</em> is <code>dungeon</code>, <code>worldboss</code>, <code>quest</code> or <code>any</code>. See listings with <code>/lfp list</code> and join with <code>/lfp join &lt;player&gt;</code>. A listing lasts 10 minutes.</p>
           <h3>Trading</h3>
           <p>Trades happen face to face <strong>in a town</strong>, within 8 blocks: <code>/trade &lt;player&gt;</code>, or sneak and right-click them. Add items and Gold, then both confirm. There is no fee. Items returned while you were away wait for <code>/trade claim</code>.</p>
+          <h3>Player Market</h3>
+          <p>Buy and sell with every player at a <strong>Market Broker</strong>. Hold a Mythic item and type <code>/market history</code> to see everyone who owned it before.</p>
           <h3>Royal Bank</h3>
           <p>Right-click the <strong>Banker</strong> in Cyrandel for your item vault: 9 slots free, then 18 (1,000 Gold), 27 (3,000), 36 (7,000) and 54 (15,000). It stores items, not Gold.</p>
         </section>

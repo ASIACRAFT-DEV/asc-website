@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T03:03:35.200Z",
+  "generatedAt": "2026-12-09T19:42:22.026Z",
   "count": 43,
   "mods": [
     {
@@ -215,7 +215,7 @@
     {
       "repo": "asc-worldtweaks",
       "name": "CobbleAsia World Tweaks",
-      "version": "1.45.0"
+      "version": "1.45.1"
     }
   ]
 }

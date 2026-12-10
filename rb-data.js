@@ -1287,6 +1287,12 @@ const GUIDE = [
 
 const NEWS = [
   {
+    "tag": "Announcement",
+    "title": "Open Beta closes December 13 · official release December 24",
+    "body": "A new map, a brand-new story, new monsters and bosses. Reach Act 5 and level 50 before the Open Beta closes for an exclusive Dragon Mount.",
+    "link": "runeblock.html#obt-closing"
+  },
+  {
     "tag": "Update",
     "title": "Auto-attack, compass pins and Corrupted runs",
     "body": "/autoattack swings for you, /pin points your compass anywhere, and some dungeon runs now come Corrupted: tougher monsters, bigger rewards.",

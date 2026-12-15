@@ -132,6 +132,11 @@ h1, h2, h3, .brand, .section-title, .fp-title, .stat-num, .step-num, .eyebrow, .
   text-shadow: 0 6px 0 rgba(0,0,0,0.35), 0 0 50px rgba(147, 220, 241, 0.25);
 }
 .hub-title-gold { color: var(--gold-soft); }
+/* Home H1 wraps the eyebrow + wordmark so the heading carries the search phrase;
+   the spans keep the look of the old <p class="hub-eyebrow"> + <h1 class="hub-title">. */
+.hub-h1 { margin: 0; font-weight: inherit; letter-spacing: normal; }
+.hub-h1 > .hub-eyebrow, .hub-h1 > .hub-title { display: block; }
+.hub-h1 > .hub-eyebrow { font-weight: 400; }
 .hub-tagline { color: rgba(255,255,255,0.72); font-size: clamp(16px, 2.3vw, 20px); margin: 22px auto 0; max-width: 540px; }
 .hub-join { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; margin-top: 36px; }
 .btn-lg { font-size: 17px; padding: 16px 34px; }

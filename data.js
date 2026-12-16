@@ -1462,6 +1462,9 @@ const COMMANDS = [
       { cmd: '/bal <player>', desc: 'Check anyone\'s balances — works on offline players, so you can check before you trust' },
       { cmd: '/playtime check <player>', desc: 'Anyone\'s active playtime (AFK stripped out) and account age — also works offline' },
       { cmd: '/marry <player>', desc: 'Propose to another player — /marry accept|deny|status, and /divorce' },
+      { cmd: '/bars', desc: 'Hide or show the bars at the top of your screen (Legend Hunt, mail, tutorial, Global Energy, raid, catch combo) — saved for next time' },
+      { cmd: '/tiers', desc: 'Link to the Legendaries by Tier list' },
+      { cmd: '/wheel', desc: '12 Days of Christmas prize wheel — the days, prizes, today\'s entrants and past winners' },
       { cmd: '/worldtweaks', desc: 'World tweaks & auth utilities' },
     ],
   },
@@ -1469,7 +1472,9 @@ const COMMANDS = [
     group: 'Land Claims',
     items: [
       { cmd: '/flan claim', desc: 'Enter claim mode — right-click two corners with a golden shovel' },
-      { cmd: '/flan trust <player>', desc: 'Let a friend build in your claim' },
+      { cmd: '/flan menu', desc: 'Claim menu — choose who can build in your claim (also /trust)' },
+      { cmd: '/unclaim', desc: 'Remove the claim you\'re standing in' },
+      { cmd: '/unclaimall', desc: 'Remove all your claims (type it twice to confirm)' },
       { cmd: '/flan list', desc: 'View all your claims (/flan menu for the GUI)' },
       { cmd: '/ascclaim balance', desc: 'See your earned & free claim blocks' },
       { cmd: '/ascclaim transfer <player> <amt>', desc: 'Send claim blocks to another player' },
@@ -1551,6 +1556,12 @@ const GUIDE = [
 //  SERVER NEWS (landing hub). Newest first. Link points to a feature page.
 // =====================================================================
 const NEWS = [
+  {
+    tag: 'Update',
+    title: 'Hide boss bars with /bars, the 12 Days of Christmas wheel, /tiers and raid heals for everyone',
+    body: 'Live now. Hide the bars at the top of your screen with <code>/bars</code>, look up legendary tiers with <code>/tiers</code>, watch the <strong>12 Days of Christmas</strong> winners drawn live (<code>/wheel</code>), and heal at any active raid with <code>/pokeheal</code>. Also: clear-weather votes last an hour, no more lost catches with a full PC, and summoned legendaries spawn in the open.',
+    link: 'patchnotes.html',
+  },
   {
     tag: 'Update',
     title: 'Blizzard Surge weekends, SolForge Rayquaza Mega X and Y, and a cheaper Battle Tower shop',
@@ -1660,6 +1671,25 @@ const NEWS = [
 //  newest first. `type` per change is one of: new | improved | fixed.
 // =====================================================================
 const PATCHNOTES = [
+  {
+    date: '2026-12-16',
+    tag: 'Update',
+    title: 'Hide boss bars with /bars, 12 Days of Christmas wheel, /tiers, raid heals for everyone, longer clear weather, and fixes',
+    changes: [
+      { type: 'new', text: '🙈 <strong>Hide the bars at the top of your screen with <code>/bars</code>.</strong> <code>/bars</code> lists them with a click to hide or show, or type <code>/bars hide &lt;bar&gt;</code> / <code>/bars show &lt;bar&gt;</code> with <code>hunt</code> (Legend Hunt timer), <code>mail</code>, <code>tutorial</code>, <code>energy</code> (Global Energy), <code>raid</code>, <code>combo</code> (catch combo) or <code>all</code>. Your choice is saved for next time. Dungeon, Area Zero and event bars always show. Thanks spygame08 and vj._.!' },
+      { type: 'new', text: '🎡 <strong>12 Days of Christmas prize wheel.</strong> Each day’s giveaway winner is drawn live in game: everyone online sees the wheel spin through the names and land on the winner. The prize is delivered automatically when the spin ends, or a few seconds after the winner next joins if they’re offline. <code>/wheel</code> shows the 12 days, each day’s prize once that day arrives, how many players are on today’s wheel and past winners.' },
+      { type: 'new', text: '📜 <strong><code>/tiers</code>: which tier is that legendary?</strong> <code>/tiers</code> gives you a clickable link to the Legendaries by Tier list. Thanks vj._.!' },
+      { type: 'improved', text: '💊 <strong>Everyone can <code>/pokeheal</code> at an active raid.</strong> Standing within an active raid’s join area (120 blocks for Safari rotation raids), any player can heal their party with <code>/pokeheal</code>, once every 20 seconds and not during a battle. Away from raids it stays the Seeker+ perk with its usual cooldowns, which now apply properly again. Non-donors may not see it in tab-complete, but typing it works. Thanks _lilcamo!' },
+      { type: 'improved', text: '⛅ <strong>Paid clear weather stays clear for an hour.</strong> A won clear-weather vote now lasts <strong>60 minutes</strong> (was 10), and when it ends the weather goes back to its normal cycle instead of jumping straight into a thunderstorm. Voted rain and thunderstorms end the same way. Thanks _lilcamo!' },
+      { type: 'improved', text: '🔗 <strong><code>/mail link</code> needs a Discord account at least 30 days old.</strong> Newer accounts are refused and the code stays valid to use later. Links you already have are not affected.' },
+      { type: 'fixed', text: '⚾ <strong>No more lost catches with a full party and full PC.</strong> A catch with nowhere to go used to be announced and then lost. Now the throw doesn’t catch it and you’re told to free a slot first.' },
+      { type: 'fixed', text: '🐉 <strong>Summoned legendaries spawn on open ground.</strong> Legendaries from vote parties, Global Energy, Paradox Energy, Legendary Cores and Wishing Stars could spawn inside a wall and suffocate once their protection ran out. They now spawn in the nearest open spot with ground under it.' },
+      { type: 'fixed', text: '⚔️ <strong>Raid battles no longer time out mid-fight.</strong> Some raid battles were ended with “Your battle timed out” while still running, and <code>/pokeheal</code> then refused you as still in battle. A battle that’s still running now gets 10 minutes before it’s treated as stuck.' },
+      { type: 'fixed', text: '🗼 <strong>Battle Tower: a downed Pokémon stays down.</strong> A Pokémon the run marked as downed could be healed outside the tower and fight again on the next floor. It now stays at 0 HP for the rest of the run unless you revive it in the shop.' },
+      { type: 'fixed', text: '🏡 <strong><code>/unclaim</code>, <code>/unclaimall</code>, <code>/trust</code> and <code>/untrust</code> work again.</strong> They showed “Unknown command”. <code>/unclaim</code> removes the claim you’re standing in, <code>/unclaimall</code> removes all of yours (type it twice to confirm), and <code>/trust</code> / <code>/untrust</code> open the claim menu, where you set who can build.' },
+      { type: 'fixed', text: '🪽 <strong>Wings of Dawn is listed as Lv.5 in the <code>/dungeon</code> shop</strong>, matching the item you get. It was labelled Lv.1.' },
+    ],
+  },
   {
     date: '2026-12-07',
     tag: 'Update',

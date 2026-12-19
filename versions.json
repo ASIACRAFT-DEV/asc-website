@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T11:14:33.254Z",
+  "generatedAt": "2026-12-19T16:16:31.888Z",
   "count": 43,
   "mods": [
     {
@@ -180,7 +180,7 @@
     {
       "repo": "asc-npcs",
       "name": "CobbleAsia NPCs",
-      "version": "2.15.0"
+      "version": "2.16.0"
     },
     {
       "repo": "asc-pokewiki",

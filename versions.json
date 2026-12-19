@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T21:26:25.030Z",
+  "generatedAt": "2026-12-19T03:09:06.659Z",
   "count": 43,
   "mods": [
     {
@@ -200,7 +200,7 @@
     {
       "repo": "asc-ranks",
       "name": "CobbleAsia Ranks",
-      "version": "1.52.0"
+      "version": "1.52.1"
     },
     {
       "repo": "asc-safari",

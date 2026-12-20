@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T02:52:48.308Z",
+  "generatedAt": "2026-12-20T16:31:45.947Z",
   "count": 43,
   "mods": [
     {
@@ -45,7 +45,7 @@
     {
       "repo": "asc-events",
       "name": "ASC Events",
-      "version": "1.7.0"
+      "version": "1.8.0"
     },
     {
       "repo": "asc-fishing",
@@ -150,7 +150,7 @@
     {
       "repo": "asc-essentials",
       "name": "CobbleAsia Essentials",
-      "version": "10.106.0"
+      "version": "10.107.0"
     },
     {
       "repo": "asc-forge",
@@ -180,7 +180,7 @@
     {
       "repo": "asc-npcs",
       "name": "CobbleAsia NPCs",
-      "version": "2.16.0"
+      "version": "2.16.1"
     },
     {
       "repo": "asc-pokewiki",
@@ -195,7 +195,7 @@
     {
       "repo": "asc-raidboss",
       "name": "CobbleAsia Raid Boss",
-      "version": "4.79.1"
+      "version": "4.80.0"
     },
     {
       "repo": "asc-ranks",

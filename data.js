@@ -1464,6 +1464,9 @@ const COMMANDS = [
       { cmd: '/marry <player>', desc: 'Propose to another player — /marry accept|deny|status, and /divorce' },
       { cmd: '/bars', desc: 'Hide or show the bars at the top of your screen (Legend Hunt, mail, tutorial, Global Energy, raid, catch combo) — saved for next time' },
       { cmd: '/tiers', desc: 'Link to the Legendaries by Tier list' },
+      { cmd: '/solstice', desc: 'Solstice Convergence (until Jan 1) — your daily tasks; also /solstice shop, seal, top and charters' },
+      { cmd: '/tempfly', desc: 'Free flight for everyone until February 1 — on/off; /tempfly time shows how long is left' },
+      { cmd: '/restart', desc: 'When the next server restart is (daily at 8:10 AM and 8:10 PM GMT+8)' },
       { cmd: '/wheel', desc: '12 Days of Christmas prize wheel — the days, prizes, today\'s entrants and past winners' },
       { cmd: '/worldtweaks', desc: 'World tweaks & auth utilities' },
     ],
@@ -1556,6 +1559,12 @@ const GUIDE = [
 //  SERVER NEWS (landing hub). Newest first. Link points to a feature page.
 // =====================================================================
 const NEWS = [
+  {
+    tag: 'Event',
+    title: 'The Solstice Convergence is on: corrupted Pokémon, Aurora Shards and the Solstice Seal',
+    body: 'Until <strong>Jan 1, 8:00 AM GMT+8</strong>: head to <code>/warp solstice</code>, do your daily tasks in <code>/solstice</code>, and spend your <strong>Aurora Shards</strong> on <strong>corrupted Pokémon</strong> in the Yule Shop. Also new: a restart countdown with <code>/restart</code>, free flight extended to <strong>February 1</strong>, hunt sizes that match the labels you see, and dropped keys and tokens that no longer vanish.',
+    link: 'patchnotes.html',
+  },
   {
     tag: 'Update',
     title: 'Hide boss bars with /bars, the 12 Days of Christmas wheel, /tiers and raid heals for everyone',
@@ -1672,6 +1681,23 @@ const NEWS = [
 // =====================================================================
 const PATCHNOTES = [
   {
+    date: '2026-12-21',
+    tag: 'Event',
+    title: 'Solstice Convergence, corrupted Pokémon in the Yule Shop, a restart countdown, free flight until February, and fixes',
+    changes: [
+      { type: 'new', text: '❄️ <strong>The Solstice Convergence is on (until Jan 1, 8:00 AM GMT+8).</strong> Go to the frozen event world with <code>/warp solstice</code> and open <code>/solstice</code> for your tasks: up to <strong>3 a day</strong>, paying <strong>18, 30 or 52 Aurora Shards</strong> by difficulty. Every shard you earn also fills the server’s <strong>Solstice Seal</strong> on its own, and spending shards doesn’t lower it. Each 20% of the Seal brings a raid boss, ending with Malachar at 100%. Look out for <strong>Santa’s Descent</strong> (8 gift chests, 60 minutes to find them) and for wild corrupted Pokémon, which you can battle but not catch. <code>/solstice seal</code>, <code>/solstice top</code> and <code>/solstice charters</code> show the Seal, the leaderboard and your bonus challenges (._callmeatom_.).' },
+      { type: 'new', text: '🛍️ <strong>Corrupted Pokémon in the Yule Shop.</strong> <code>/solstice shop</code> now sells <strong>Corrupted Xerneas</strong> and <strong>Corrupted Articuno</strong> for 1,300 Aurora Shards, and <strong>Corrupted Froslass, Mamoswine, Walrein, Weavile and Glalie</strong> for 800. Each is Lv. 70, once per player, and yours to keep. You need a free spot in your party or PC. Accept the server resource pack when you join to see their looks (._callmeatom_.).' },
+      { type: 'new', text: '⏰ <strong>Restart countdown.</strong> The server restarts every day at <strong>8:10 AM and 8:10 PM GMT+8</strong>. Chat now warns you 60, 30, 15, 10, 5 and 1 minutes before, with a countdown bar for the last 5 minutes. <code>/restart</code> tells you when the next one is.' },
+      { type: 'improved', text: '⚔️ <strong>Seal raids reward the top damage dealers.</strong> In the raids the Solstice Seal unlocks, the top 3 by damage get <strong>75 Aurora Shards and an Expedition Charter</strong>. Everyone else who earns a reward gets 15 shards and a 10% chance at a Charter. Other raids still give 15 shards and a 15% chance.' },
+      { type: 'improved', text: '🥊 <strong>Trainer battles in the <code>/pvp</code> queue count for Solstice PvP tasks.</strong> If nobody else is queued and you’re matched with a Trainer, a win now counts, once per Trainer per day. A loss ends your win streak (._callmeatom_.).' },
+      { type: 'improved', text: '🪽 <strong>Free flight runs until February 1, 12:00 AM GMT+8.</strong> It was due to end with December. <code>/tempfly</code> turns it on and off, and <code>/tempfly time</code> shows how long is left (_lilcamo).' },
+      { type: 'improved', text: '🎯 <strong>Hunt sizes match the size labels.</strong> <code>/hunt</code> and <code>/ghunt</code> now ask for <strong>Small or Tiny</strong>, <strong>Average</strong> or <strong>Big or bigger</strong>, the same words the modpack shows on a Pokémon. Before, the hunt used its own size cut-offs, which could disagree with the label. If you switched your labels to XS/S/M/L, S still counts as Small or Tiny (shimmy_sam).' },
+      { type: 'improved', text: '🏪 <strong>You can now own up to 20 chest shops</strong> (_lilcamo).' },
+      { type: 'fixed', text: '🎒 <strong>Dropped keys, tokens and splicers no longer vanish.</strong> Crate keys, IV boosts, Bottle Caps, Legendary Cores, splicers, Ranch Upgrades and other custom items stay on the ground until someone picks them up, so the entity clear and the 5-minute despawn no longer delete them. Normal items still disappear (shimmy_sam).' },
+      { type: 'fixed', text: '🤖 <strong>Trainer battles that freeze mid-fight should carry on by themselves.</strong> If a battle stops while your next Pokémon is coming in, give it about 20 seconds before you use <code>/endbattle</code>. From today’s restart (8:10 PM GMT+8, Dec 21) that should take about 8 seconds, and chat will tell you it’s being fixed. <strong>The Guardian’s Trial</strong> stays off the Solstice task list until his battles finish properly.' },
+    ],
+  },
+  {
     date: '2026-12-16',
     tag: 'Update',
     title: 'Hide boss bars with /bars, 12 Days of Christmas wheel, /tiers, raid heals for everyone, longer clear weather, and fixes',
@@ -1719,7 +1745,7 @@ const PATCHNOTES = [
       { type: 'new', text: '🎄 <strong>Yule bosses in Area Zero (Dec 1–31).</strong> From 12:00 AM GMT+8 on Dec 1, some Area Zero <strong>Alpha</strong> bosses arrive as a Christmas-skinned Snorlax, Stantler, Sylveon, Mimikyu, Lopunny or Gardevoir, with a server-wide announcement. The top damage dealer always gets a <strong>Nexus Key fragment</strong>, and every other player who dealt at least 5% of the damage has a 25% chance at one.' },
       { type: 'new', text: '🔑 <strong>Nexus Key fragments.</strong> Collect a <strong>Head</strong>, a <strong>Shaft</strong> and <strong>Teeth</strong>, then use <code>/nexuskey</code> (or right-click a fragment) to forge them into a full <strong>Nexus Key</strong>. <code>/nexuskey all</code> forges as many as you can. If a part is missing, it shows which ones you have and takes nothing. Fragments go to <code>/mail</code> if your inventory is full.' },
       { type: 'new', text: '🎯 <strong>Staff bounties in Area Zero (Dec 1–31).</strong> When a staff member walks into Area Zero, the whole server is told. Defeat them inside Area Zero for a chance at a <strong>Legendary Core</strong> or a <strong>Nexus Key fragment</strong>. Rewards have cooldowns per staff member and a daily limit per player.' },
-      { type: 'new', text: '🪽 <strong>Free flight for everyone (Dec 1–31).</strong> From 12:00 AM GMT+8 on Dec 1, <code>/tempfly</code> turns flight on and off for every player, and <code>/fly</code> works for everyone while the event is on. <code>/tempfly time</code> shows how long is left. It stays on through relogs and restarts, clan claims no longer take it away, and like any flight it’s off in the Warzone, dungeons, the Breakout arena and Area Zero’s no-fly zone. When the event ends you’re lowered gently with Slow Falling.' },
+      { type: 'new', text: '🪽 <strong>Free flight for everyone (from Dec 1, now extended to Feb 1).</strong> From 12:00 AM GMT+8 on Dec 1, <code>/tempfly</code> turns flight on and off for every player, and <code>/fly</code> works for everyone while the event is on. <code>/tempfly time</code> shows how long is left. It stays on through relogs and restarts, clan claims no longer take it away, and like any flight it’s off in the Warzone, dungeons, the Breakout arena and Area Zero’s no-fly zone. When the event ends you’re lowered gently with Slow Falling.' },
       { type: 'new', text: '📊 <strong><code>/activity</code>: when is everyone online?</strong> <code>/activity</code> (or <code>/peakhours</code>) shows the average number of players online over the last 14 days, in 2-hour blocks in GMT+8, with the busiest hours highlighted. If you log in at a quiet time (fewer than 5 online), you get a one-time note with the busiest hours.' },
       { type: 'fixed', text: '⚾ <strong>Poké Balls no longer vanish if you teleport mid-catch.</strong> Using <code>/spawn</code>, <code>/home</code> or flying away while a ball was still shaking deleted the ball and left the Pokémon free. A thrown ball now keeps its area loaded until the catch finishes, so the catch should complete even after you leave. Logging out or dying mid-catch still lets the Pokémon break free (diabloxn).' },
       { type: 'fixed', text: '🌋 <strong>Paradox Energy legendary spawns next to the right player.</strong> When the bar fills, the legendary now spawns next to the player whose kill or boss reward filled it, if they’re inside Area Zero. Before, it went to whoever joined the server earliest among recent contributors (shimmy_sam).' },

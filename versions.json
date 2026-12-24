@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T22:25:32.200Z",
+  "generatedAt": "2026-12-24T04:09:42.853Z",
   "count": 43,
   "mods": [
     {
@@ -45,7 +45,7 @@
     {
       "repo": "asc-events",
       "name": "ASC Events",
-      "version": "1.9.0"
+      "version": "1.9.1"
     },
     {
       "repo": "asc-fishing",
@@ -150,7 +150,7 @@
     {
       "repo": "asc-essentials",
       "name": "CobbleAsia Essentials",
-      "version": "10.111.0"
+      "version": "10.112.0"
     },
     {
       "repo": "asc-forge",

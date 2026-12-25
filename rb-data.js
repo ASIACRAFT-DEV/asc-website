@@ -405,7 +405,7 @@ const FEATURES = {
     "how": [
       {
         "title": "Know the regions",
-        "body": "Monster levels by region: Cyrandel 1–10, Briar Glen 8–18, Elderwood 12–25, Dusthaven 18–30, Frostfall 25–40, Havenport 35–50, Saffron Oasis 45–60, Stonehelm 55–70."
+        "body": "Monster levels by region: Cyrandel 1–10, Briar Glen 8–18, Elderwood 12–25, Dusthaven 18–30, Frostfall 25–40, Havenport 35–50, Verdant Oasis 45–60, Stonehelm 55–70."
       },
       {
         "title": "Read the zones",
@@ -1456,7 +1456,7 @@ const PATCHNOTES = [
     "changes": [
       {
         "type": "new",
-        "text": "<strong>One dungeon for every region after Cyrandel,</strong> for parties of 1 to 4: Old Granary Mine (Briar Glen), Rootdeep Hollow (Elderwood), Redrock Bandit Canyon (Dusthaven), Rimehold Crypt (Frostfall), Drowned Grotto (Havenport), Sunken Tomb (Saffron Oasis) and Deep Forge (Stonehelm). /dungeon list shows their levels."
+        "text": "<strong>One dungeon for every region after Cyrandel,</strong> for parties of 1 to 4: Old Granary Mine (Briar Glen), Rootdeep Hollow (Elderwood), Redrock Bandit Canyon (Dusthaven), Rimehold Crypt (Frostfall), Drowned Grotto (Havenport), Sunken Tomb (Verdant Oasis) and Deep Forge (Stonehelm). /dungeon list shows their levels."
       },
       {
         "type": "new",

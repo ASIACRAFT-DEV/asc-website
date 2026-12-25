@@ -1560,6 +1560,12 @@ const GUIDE = [
 // =====================================================================
 const NEWS = [
   {
+    tag: 'Update',
+    title: 'Crashing every time you join? Pack 2.3.2 fixes it',
+    body: 'If you have a <strong>Talonflame, Alolan Persian, Hisuian Typhlosion or Hisuian Zoroark</strong> in your party, the game could crash on every join. Client pack <strong>2.3.2</strong> fixes that. Already on 2.3.1? You only need to swap one file, and you can still join without it.',
+    link: 'patchnotes.html',
+  },
+  {
     tag: 'Event',
     title: 'The Solstice Convergence is on: corrupted Pokémon, Aurora Shards and the Solstice Seal',
     body: 'Until <strong>Jan 1, 8:00 AM GMT+8</strong>: head to <code>/warp solstice</code>, do your daily tasks in <code>/solstice</code>, and spend your <strong>Aurora Shards</strong> on <strong>corrupted Pokémon</strong> in the Yule Shop. Also new: a restart countdown with <code>/restart</code>, free flight extended to <strong>February 1</strong>, hunt sizes that match the labels you see, and dropped keys and tokens that no longer vanish.',
@@ -1680,6 +1686,17 @@ const NEWS = [
 //  newest first. `type` per change is one of: new | improved | fixed.
 // =====================================================================
 const PATCHNOTES = [
+  {
+    date: '2026-12-25',
+    tag: 'Client pack',
+    title: 'Client pack 2.3.2: fixes a crash when you join',
+    changes: [
+      { type: 'fixed', text: '🔧 <strong>The game should no longer crash when you join with certain Pokémon in your party.</strong> A Talonflame, Alolan Persian, Hisuian Typhlosion or Hisuian Zoroark could crash your game every time you joined, because one of our mods had an outdated model for them. Client pack 2.3.2 has the corrected models.' },
+      { type: 'fixed', text: '🦎 <strong>Mega Sceptile</strong> now uses its corrected model too.' },
+      { type: 'improved', text: '📦 <strong>Already on 2.3.1? Swap one file.</strong> Close the game, download <a href="https://github.com/ASIACRAFT-DEV/cobbleasia-modpack/releases/download/2.3.2/asc-clientui-1.27.0.jar" rel="noopener">asc-clientui-1.27.0.jar</a>, put it in your <code>mods</code> folder and delete <code>asc-clientui-1.26.0.jar</code>. On the CobbleAsia Installer, run it again instead. Nothing else changed, and you can still join on 2.3.1.' },
+      { type: 'improved', text: '⬇️ <strong>New install?</strong> Get 2.3.2 from <a href="https://modrinth.com/modpack/cobbleasia/version/2.3.2" rel="noopener">Modrinth</a>, the CobbleAsia Installer, or the Prism and manual zips on <a href="https://github.com/ASIACRAFT-DEV/cobbleasia-modpack/releases/tag/2.3.2" rel="noopener">GitHub</a>. The CurseForge app still installs 2.3.1 for now, so swap the one file afterwards.' },
+    ],
+  },
   {
     date: '2026-12-21',
     tag: 'Event',

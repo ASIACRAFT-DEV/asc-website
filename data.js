@@ -1351,6 +1351,7 @@ const COMMANDS = [
     group: 'Pokémon & Catching',
     items: [
       { cmd: '/hunt', desc: 'Personal Poké Hunt board (also /hunts, /pokehunt)' },
+      { cmd: '/hunt size', desc: 'Look at a Pokémon to see which hunt size it counts as — add 1-6 to check your party' },
       { cmd: '/ghunt', desc: 'Server-wide global hunt board' },
       { cmd: '/bingo', desc: 'Start or open your catch-bingo card' },
       { cmd: '/combo', desc: 'Catch-combo tracker for shiny chaining' },
@@ -1464,7 +1465,7 @@ const COMMANDS = [
       { cmd: '/marry <player>', desc: 'Propose to another player — /marry accept|deny|status, and /divorce' },
       { cmd: '/bars', desc: 'Hide or show the bars at the top of your screen (Legend Hunt, mail, tutorial, Global Energy, raid, catch combo) — saved for next time' },
       { cmd: '/tiers', desc: 'Link to the Legendaries by Tier list' },
-      { cmd: '/solstice', desc: 'Solstice Convergence (until Jan 1) — your daily tasks; also /solstice shop, seal, top and charters' },
+      { cmd: '/solstice', desc: 'Solstice Convergence (until Jan 1) — your daily tasks; also /solstice shop, seal, top, charters and abandon (set a task aside, once a day)' },
       { cmd: '/tempfly', desc: 'Free flight for everyone until February 1 — on/off; /tempfly time shows how long is left' },
       { cmd: '/restart', desc: 'When the next server restart is (daily at 8:10 AM and 8:10 PM GMT+8)' },
       { cmd: '/wheel', desc: '12 Days of Christmas prize wheel — the days, prizes, today\'s entrants and past winners' },
@@ -1559,6 +1560,12 @@ const GUIDE = [
 //  SERVER NEWS (landing hub). Newest first. Link points to a feature page.
 // =====================================================================
 const NEWS = [
+  {
+    tag: 'Update',
+    title: 'Swap out a Solstice task, lab Pokémon only you can catch, and clearer battle rules',
+    body: 'Stuck on a Solstice task? <code>/solstice abandon</code> sets one aside once a day. Pokémon you make in the lab are now <strong>yours alone for 10 minutes</strong>, <code>/hunt size</code> tells you which hunt size a Pokémon counts as, and all 17 Memories are in <code>/shop</code>.',
+    link: 'patchnotes.html',
+  },
   {
     tag: 'Update',
     title: 'Crashing every time you join? Pack 2.3.2 fixes it',
@@ -1686,6 +1693,25 @@ const NEWS = [
 //  newest first. `type` per change is one of: new | improved | fixed.
 // =====================================================================
 const PATCHNOTES = [
+  {
+    date: '2026-12-25',
+    tag: 'Update',
+    title: 'Swap out Solstice tasks, protected lab Pokémon, fusion rules in PvP, Memories in the shop, and battle fixes',
+    changes: [
+      { type: 'new', text: '❄️ <strong>Stuck on a Solstice task? Set it aside.</strong> <code>/solstice abandon</code> lists your open tasks and Charters. Setting a task aside keeps its progress, moves it to the end of your list and opens the next one. Tearing up a Charter deletes it. You can do this <strong>once a day</strong> (resets 8:00 AM GMT+8), and it pays no shards (._callmeatom_.).' },
+      { type: 'new', text: '🔍 <strong><code>/hunt size</code></strong>: look at a Pokémon and the server tells you whether it counts as Small or Tiny, Average, or Big or bigger. <code>/hunt size 1</code> to <code>/hunt size 6</code> checks your party. If the label on your screen says something different, hunts go by this one.' },
+      { type: 'new', text: '🛒 <strong>New in <code>/shop</code>:</strong> all 17 type <strong>Memories</strong> for 500,000 coins each (Form Change Items) and the <strong>Shell Helmet</strong> for 50,000 (Evolution Items).' },
+      { type: 'improved', text: '🧪 <strong>Pokémon you make in the lab are yours.</strong> For 10 minutes, only the maker can battle or catch a Paradox Pokémon, cloned Mewtwo or Aurelion Pokémon they made at <code>/warp laboratory</code>. Before, anyone nearby could take it (shimmy_sam).' },
+      { type: 'improved', text: '⚔️ <strong>No fusion Pokémon in OU and Ubers.</strong> <code>/pvp</code> challenges and ranked queue matches in those formats now refuse fusions such as Queen Gardevoir and Necgross, the same rule the Elite Four ladder has. AG still allows them (shimmy_sam).' },
+      { type: 'improved', text: '👑 <strong>Fairer rules for Elite Four and Champion seats.</strong> Turning down a challenge still starts a 24-hour clock on your seat, but now <strong>playing any defense stops it, win or lose</strong>. If you already played a defense in the last 24 hours, turning one down doesn’t start the clock at all. You also get a reminder when you join while your clock is running (shimmy_sam).' },
+      { type: 'improved', text: '🎟️ <strong>The Solstice Charter <em>A Perfect Legacy</em></strong> now asks you to complete an <strong>Insane or Master</strong> <code>/hunt</code>, instead of catching a Pokémon with 5 perfect IVs (._callmeatom_.).' },
+      { type: 'fixed', text: '🛡️ <strong><em>The Guardian’s Trial</em> is back</strong> on the Solstice task list, and players have finished it. If a Trainer battle freezes while a Pokémon is coming in, it should now carry on after about 8 seconds, so wait a moment before you use <code>/endbattle</code>.' },
+      { type: 'fixed', text: '💥 <strong>Battles no longer stop when a Pokémon Mega Evolves, Terastallizes or uses a Z-Move</strong> without its model showing. This hit some Guardian and raid battles.' },
+      { type: 'fixed', text: '🏅 <strong>Gyms tell you when a recent trade is the problem.</strong> Pokémon you got in a trade can’t be used in gym battles for 2 hours. The gym now names the Pokémon and the time left, instead of saying the trainer engine is busy (mangos0_0).' },
+      { type: 'fixed', text: '🫐 <strong><em>Berry Good Farmer</em></strong> no longer gets stuck on a berry you only handed in a few of. Only a full 30 of one kind counts toward the 7 (tuff1k).' },
+      { type: 'fixed', text: '🐸 <strong>Bond Greninja</strong> (from the Ash Cap) now gets Battle Bond if it had its Hidden Ability, instead of being stuck with Protean.' },
+    ],
+  },
   {
     date: '2026-12-25',
     tag: 'Client pack',

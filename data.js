@@ -1720,7 +1720,7 @@ const PATCHNOTES = [
       { type: 'fixed', text: '🔧 <strong>The game should no longer crash when you join with certain Pokémon in your party.</strong> A Talonflame, Alolan Persian, Hisuian Typhlosion or Hisuian Zoroark could crash your game every time you joined, because one of our mods had an outdated model for them. Client pack 2.3.2 has the corrected models.' },
       { type: 'fixed', text: '🦎 <strong>Mega Sceptile</strong> now uses its corrected model too.' },
       { type: 'improved', text: '📦 <strong>Already on 2.3.1? Swap one file.</strong> Close the game, download <a href="https://github.com/ASIACRAFT-DEV/cobbleasia-modpack/releases/download/2.3.2/asc-clientui-1.27.0.jar" rel="noopener">asc-clientui-1.27.0.jar</a>, put it in your <code>mods</code> folder and delete <code>asc-clientui-1.26.0.jar</code>. On the CobbleAsia Installer, run it again instead. Nothing else changed, and you can still join on 2.3.1.' },
-      { type: 'improved', text: '⬇️ <strong>New install?</strong> Get 2.3.2 from <a href="https://modrinth.com/modpack/cobbleasia/version/2.3.2" rel="noopener">Modrinth</a>, the CobbleAsia Installer, or the Prism and manual zips on <a href="https://github.com/ASIACRAFT-DEV/cobbleasia-modpack/releases/tag/2.3.2" rel="noopener">GitHub</a>. The CurseForge app still installs 2.3.1 for now, so swap the one file afterwards.' },
+      { type: 'improved', text: '⬇️ <strong>New install?</strong> Get 2.3.2 from <a href="https://modrinth.com/modpack/cobbleasia/version/2.3.2" rel="noopener">Modrinth</a>, the CurseForge app, the CobbleAsia Installer, or the Prism and manual zips on <a href="https://github.com/ASIACRAFT-DEV/cobbleasia-modpack/releases/tag/2.3.2" rel="noopener">GitHub</a>.' },
     ],
   },
   {

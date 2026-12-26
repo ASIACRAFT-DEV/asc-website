@@ -3,7 +3,7 @@
 //  load this file instead and share the Cobble Asia page scripts.
 //  To open voting on a list, paste its RuneBlock vote link into VOTE_SITES.
 //  Do not reuse Cobble Asia's links: those votes count for Cobble Asia.
-//  Game facts checked against the live OBT server on 2026-12-01.
+//  Game facts checked against the live release server on 2026-12-26.
 // =====================================================================
 const SERVER = {
   "name": "RuneBlock",
@@ -224,7 +224,7 @@ const FEATURES = {
     "category": "Gear",
     "featured": true,
     "blurb": "Monsters drop sealed caskets. The Item Revealer opens them; the Blacksmith melts what you don't need.",
-    "intro": "Gear comes from Rune Caskets that monsters drop in the open world. Each casket is sealed until the Item Revealer in Cyrandel opens it. Every piece has a level, rolled bonus stats and, for weapons, a class.",
+    "intro": "Gear comes from Rune Caskets that monsters drop in the open world. Each casket is sealed until an Item Revealer opens it. Every piece has a level, rolled bonus stats and, for weapons, a class.",
     "how": [
       {
         "title": "Find a casket",
@@ -232,7 +232,7 @@ const FEATURES = {
       },
       {
         "title": "Open it at the Item Revealer",
-        "body": "Bring sealed caskets to the Item Revealer by the smiths' row in Cyrandel. Opening one costs Gold: more for higher levels and rarer caskets."
+        "body": "Bring sealed caskets to the Item Revealer near the Cyrandel plaza, or in any other town with services. Opening one costs Gold: more for higher levels and rarer caskets."
       },
       {
         "title": "Check the requirements",
@@ -312,7 +312,7 @@ const FEATURES = {
     "how": [
       {
         "title": "Buy",
-        "body": "Talk to the Alchemist by the smiths' row in Cyrandel. Left-click buys one potion, right-click buys five."
+        "body": "Talk to the Alchemist near the Cyrandel plaza, or in any other town with services. Left-click buys one potion, right-click buys five."
       },
       {
         "title": "Drink",
@@ -328,7 +328,7 @@ const FEATURES = {
       "Healing: Minor Healing Draught (25 Gold, 25% health), Healing Draught (60, 45%, level 15), Mending Tonic (50, 50% over 10 s).",
       "Mana: Minor Mana Draught (25, 30%), Mana Draught (60, 60%, level 15).",
       "Elixirs (3 minutes): Might (+8% damage), Stoneskin (+8% defence), Precision (+5% crit) for 100 each; Ember Ward (+20% fire defence) for 80. Swiftness Draught (Speed I, 2 minutes) for 40.",
-      "Prices are still being balanced during the Open Beta."
+      "Prices are still being balanced."
     ]
   },
   "rb-story": {
@@ -338,32 +338,32 @@ const FEATURES = {
     "tag": "J · Journal",
     "category": "Adventure",
     "featured": true,
-    "blurb": "Six Acts and 61 main quests lead you from Cyrandel across Shinkara.",
-    "intro": "The main story is told in Acts, each set in its own region. It starts by itself when you leave the tutorial island, and each Act leads into the next.",
+    "blurb": "Six Acts and 66 main quests lead you from Cyrandel across Shinkara.",
+    "intro": "The main story is told in Acts, each set in its own region. It starts by itself when you leave the tutorial island, and each Act leads into the next. One Act opens per day, counted from the day your account first joined.",
     "how": [
       {
         "title": "Act 1 · Cyrandel (levels 1–10)",
-        "body": "Pell waits on the west road outside Cyrandel's gate. 12 quests."
+        "body": "Pell waits on the road outside Cyrandel's west gate. 14 quests."
       },
       {
         "title": "Act 2 · Briar Glen (10–16)",
-        "body": "Elder Wren in the farmland village. 10 quests."
+        "body": "Elder Wren in the village of Briar Glen. 12 quests."
       },
       {
         "title": "Act 3 · Elderwood (16–25)",
-        "body": "Tamsin Rook at the edge of the old forest. 10 quests."
+        "body": "Tamsin Rook at the edge of the old forest. 11 quests."
       },
       {
         "title": "Act 4 · Dusthaven (25–30)",
-        "body": "Captain Rusk at Tent-Ville. 9 quests."
+        "body": "Captain Rusk at the Dusthaven camp. 9 quests."
       },
       {
         "title": "Act 5 · Frostfall (30–40)",
-        "body": "Lodgekeeper Marta Sleet at the Ski Resort. 10 quests."
+        "body": "Lodgekeeper Marta Sleet in Frostfall village. 10 quests."
       },
       {
         "title": "Act 6 · Havenport (40–50)",
-        "body": "Harbourmaster Orla Brine at Port City. 10 quests."
+        "body": "Harbourmaster Orla Brine on the Havenport piers. 10 quests."
       }
     ],
     "commands": [
@@ -389,7 +389,9 @@ const FEATURES = {
       }
     ],
     "notes": [
-      "Quest levels are recommendations, not locks.",
+      "One Act opens per day for each account, at 8:00 AM (UTC+8). Your level cap follows: level 10 on day 1, 16 on day 2, 25 on day 3, 30 on day 4, 40 on day 5 and 70 from day 6.",
+      "You can start a quest from 3 levels below its level.",
+      "Cyrandel has 8 side quests and Havenport has 6.",
       "More Acts arrive with new regions."
     ]
   },
@@ -400,12 +402,16 @@ const FEATURES = {
     "tag": "/travel",
     "category": "Adventure",
     "featured": false,
-    "blurb": "Eight regions of rising danger, seven towns, inns and fast travel.",
-    "intro": "Shinkara is a hand-built world: you are always in adventure mode, with no building or claiming. Monsters get stronger the farther a region lies from Cyrandel.",
+    "blurb": "Eight regions, each with its own town, level range and music.",
+    "intro": "Shinkara is a hand-built world: you are always in adventure mode, with no building or claiming. Its eight regions sit close together, and each one opens at its own level.",
     "how": [
       {
         "title": "Know the regions",
         "body": "Monster levels by region: Cyrandel 1–10, Briar Glen 8–18, Elderwood 12–25, Dusthaven 18–30, Frostfall 25–40, Havenport 35–50, Verdant Oasis 45–60, Stonehelm 55–70."
+      },
+      {
+        "title": "Reach the level",
+        "body": "You can't walk or travel into a region below its opening level: Briar Glen 7, Elderwood 12, Dusthaven 18, Frostfall 25, Havenport 35, Verdant Oasis 45, Stonehelm 55."
       },
       {
         "title": "Read the zones",
@@ -413,11 +419,11 @@ const FEATURES = {
       },
       {
         "title": "Travel fast",
-        "body": "Walk near Sanctuaries and Teleport Gates to discover them. Travel is free from a Sanctuary or Gate; from anywhere else it costs a Teleport Crystal (100 Gold at the General Store). Some towns need level 16 or 31."
+        "body": "Walk near Sanctuaries and Teleport Gates to discover them. Travel is free from a Sanctuary or Gate; from anywhere else it costs a Teleport Crystal (100 Gold at the General Store)."
       },
       {
         "title": "Rest at inns",
-        "body": "Each of the seven towns has an Innkeeper. Resting costs 20 Souls, heals you and makes the inn your respawn point."
+        "body": "Every town except Elderwood has an Innkeeper. Resting costs 20 Souls, heals you and makes the inn your respawn point."
       },
       {
         "title": "Ride",
@@ -495,7 +501,7 @@ const FEATURES = {
     "how": [
       {
         "title": "Find them",
-        "body": "Hollow Stalker (near Westfield, Cyrandel region), Ashen Colossus and Frost Wyrm (Frostfall), Silent Commander (Stonehelm) and the Echo of Azkharoth (east of the Desert Oasis). /bosses shows each lair and whether the boss is awake."
+        "body": "Hollow Stalker (Elderwood), Ashen Colossus (Dusthaven), Frost Wyrm (Frostfall), Silent Commander (between Elderwood and Dusthaven) and the Echo of Azkharoth (Stonehelm). /bosses shows each lair and whether the boss is awake."
       },
       {
         "title": "Watch for the signs",
@@ -527,12 +533,12 @@ const FEATURES = {
     "tag": "/dungeon",
     "category": "Endgame",
     "featured": true,
-    "blurb": "Hunt the Grave-Warden Herald for a key, then clear four rooms and a boss with up to four players.",
+    "blurb": "Hunt the Grave-Warden Herald for a key, then clear its rooms and boss with up to four players.",
     "intro": "Mossgrave Cellars is RuneBlock's first dungeon: a chain of rooms and a boss, monsters level 3 to 8, for 1 to 4 players at level 3 or higher. Seven more dungeons wait in the later regions: /dungeon list shows them all.",
     "how": [
       {
         "title": "Hunt the Herald",
-        "body": "The Grave-Warden Herald, a level 6 Key Guardian, appears among wild monsters in the Cyrandel region and patrols east of the town. Deal at least 10% of its damage (or stay in a party with someone who did) for a Mossgrave Cellars Key."
+        "body": "The Grave-Warden Herald, a level 6 Key Guardian, appears among wild monsters in the Cyrandel region and patrols south-west of the city. Deal at least 10% of its damage (or stay in a party with someone who did) for a Mossgrave Cellars Key."
       },
       {
         "title": "Enter",
@@ -588,6 +594,10 @@ const FEATURES = {
     "intro": "Your stable holds your mounts and pets. Horses are sold for Gold, and rarer horses run faster.",
     "how": [
       {
+        "title": "Your free Shadow Horse",
+        "body": "Every account gets a Shadow Horse at the start of the tutorial, once."
+      },
+      {
         "title": "Buy a horse",
         "body": "Open /stable: Dusk 500, Ashen 1,500, Sable 4,000, Dreadsteed 15,000 and Nethersteed 40,000 Gold. Your first mount comes with a Mount Whistle."
       },
@@ -624,7 +634,7 @@ const FEATURES = {
     ],
     "notes": [
       "Mounts are blocked in dungeons and raids.",
-      "Closed beta testers received the Firstlight Lanternling pet and Firstlight Lynx mount at launch."
+      "Play with the RuneBlock client mod to get a Rune Golemling pet, once per account."
     ]
   },
   "rb-bank-and-trade": {
@@ -635,7 +645,7 @@ const FEATURES = {
     "category": "Social",
     "featured": false,
     "blurb": "Group up with the Party Finder, trade safely in towns and store items at the bank.",
-    "intro": "Parties of up to four share XP and fight without friendly fire. Trades are face to face in towns, and the Banker keeps a vault for your items.",
+    "intro": "Parties of up to four share XP and fight without friendly fire. Trades are face to face in towns, and a Banker keeps a vault for your items.",
     "how": [
       {
         "title": "Form a party",
@@ -651,7 +661,7 @@ const FEATURES = {
       },
       {
         "title": "Bank",
-        "body": "Right-click the Banker in Cyrandel for your vault: 9 slots free, upgradable to 54 for Gold."
+        "body": "Right-click a Banker (every town except Elderwood has one) for your vault: 9 slots free, upgradable to 54 for Gold. It replaces the Ender Chest."
       }
     ],
     "commands": [
@@ -790,7 +800,7 @@ const FEATURES = {
     "featured": false,
     "soon": true,
     "blurb": "A solo duel against your own reflection, locked until a later update.",
-    "intro": "The Trial of Reflection pits you against a mirror image of your own character. It is locked during the Open Beta and will be revealed in a later update.",
+    "intro": "The Trial of Reflection pits you against a mirror image of your own character. It is still locked and will be revealed in a later update.",
     "how": [],
     "commands": [],
     "notes": []
@@ -831,6 +841,10 @@ const COMMANDS = [
       {
         "cmd": "/changepassword <oldPassword> <newPassword>",
         "desc": "Change your password."
+      },
+      {
+        "cmd": "/client",
+        "desc": "What the free RuneBlock client adds, and where to get it."
       },
       {
         "cmd": "/guide",
@@ -945,6 +959,10 @@ const COMMANDS = [
       {
         "cmd": "/skillkeys mouse on|off",
         "desc": "Turn mouse combos on or off."
+      },
+      {
+        "cmd": "/autoattack hold",
+        "desc": "Attack while you hold the attack button. Needs the RuneBlock client 0.3.3 or newer."
       },
       {
         "cmd": "/autoattack [on|off]",
@@ -1218,13 +1236,13 @@ const COMMANDS = [
 
 const GUIDE = [
   {
-    "title": "Install the RuneBlock client",
-    "body": "Play with the free RuneBlock client mod, <b>0.3.2 or newer</b>: it adds the HUD, the menus and the skill keys. Without it you can still play with plain menus (an older version is refused). Download <code>RuneBlock-0.3.2.mrpack</code> from <a href=\"https://github.com/ASIACRAFT-DEV/runeblock-client/releases/latest\" target=\"_blank\" rel=\"noopener\">the releases page</a> and import it into the <b>Modrinth App</b> (Create instance → Import from file) or <b>Prism Launcher</b> (Add Instance → Import). It sets up Minecraft 1.21.11, Fabric and Fabric API for you.",
+    "title": "Install the RuneBlock client (optional)",
+    "body": "Plain Minecraft 1.21.11 works. For the best experience play with the free RuneBlock client mod: it adds the HUD, the menus, the full map, the skill keys and a pet gift (versions older than 0.3.2 are refused). Download the <code>.mrpack</code> file from <a href=\"https://github.com/ASIACRAFT-DEV/runeblock-client/releases/latest\" target=\"_blank\" rel=\"noopener\">the releases page</a> and import it into the <b>Modrinth App</b> (Create instance → Import from file) or <b>Prism Launcher</b> (Add Instance → Import). It sets up Minecraft 1.21.11, Fabric and Fabric API for you.",
     "cmds": []
   },
   {
     "title": "Connect and pick RuneBlock",
-    "body": "Add the server <code>play.cobbleasia.net</code>. It is the Cobble Asia network: pick <b>RuneBlock</b> in the lobby. The Open Beta has finished, so RuneBlock opens again at the official release.",
+    "body": "Add the server <code>play.cobbleasia.net</code>. It is the Cobble Asia network: pick <b>RuneBlock</b> in the lobby. RuneBlock opens on <b>December 27 at 8:10 AM (UTC+8)</b>.",
     "cmds": []
   },
   {
@@ -1242,7 +1260,7 @@ const GUIDE = [
   },
   {
     "title": "Finish the tutorial island",
-    "body": "Six short stops, about five minutes: the signpost, the <b>Awakening Shrine</b> where you choose <b>Warrior, Archer, Mage, Priest or Rogue</b>, the training yard (you get your class weapon), your first fight, the supplies (a set of <b>Ironbound armour</b>: put it on), and the portal, where the Adventurer's Handbook opens. Finishing gives <b>100 Gold</b>; skipping gives nothing. Choose your class carefully: class changes are off.",
+    "body": "Six short stops, about five minutes: the signpost, the <b>Awakening Shrine</b> where you choose <b>Warrior, Archer, Mage, Priest or Rogue</b>, the training yard (you get your class weapon), your first fight, the supplies (a set of <b>Ironbound armour</b>: put it on), and the portal, where the Adventurer's Handbook opens. You get a free <b>Shadow Horse</b> at the start, and finishing gives <b>100 Gold</b>. Choose your class carefully: class changes are off.",
     "cmds": [
       "/class",
       "/tutorial hint",
@@ -1251,7 +1269,7 @@ const GUIDE = [
   },
   {
     "title": "Start Act 1",
-    "body": "In Cyrandel the story starts by itself: <b>Pell</b> waits on the west road outside the gate. Follow the arrow and the quest panel. Press <b>J</b> for your Quest Journal.",
+    "body": "In Cyrandel the story starts by itself: <b>Pell</b> waits on the road outside the west gate. A new Act opens every day. Follow the arrow and the quest panel. Press <b>J</b> for your Quest Journal.",
     "cmds": [
       "/track next",
       "/arcane journal"
@@ -1269,7 +1287,7 @@ const GUIDE = [
   },
   {
     "title": "Open your first caskets",
-    "body": "Monsters drop sealed <b>Rune Caskets</b>. Take them to the <b>Item Revealer</b> by the smiths' row in Cyrandel. Melt what you don't need at <b>Hob Marrin</b> the Blacksmith for Gold, and buy potions from the <b>Alchemist</b>.",
+    "body": "Monsters drop sealed <b>Rune Caskets</b>. Take them to the <b>Item Revealer</b> near the Cyrandel plaza. Melt what you don't need at <b>Hob Marrin</b> the Blacksmith for Gold, and buy potions from the <b>Alchemist</b>.",
     "cmds": [
       "/accessories",
       "/itemlock"
@@ -1287,32 +1305,153 @@ const GUIDE = [
 
 const NEWS = [
   {
-    "tag": "Announcement",
-    "title": "Open Beta finished · official release coming soon",
-    "body": "The December 24 release is delayed, and the new date will be announced on Discord. Coming with it: a new map, a brand-new story, new monsters and bosses.",
-    "link": "runeblock.html#obt-closing"
+    "tag": "Release",
+    "title": "RuneBlock releases December 27, 8:10 AM (UTC+8)",
+    "body": "The official release brings a new world, the 6-Act story, rebuilt monsters, bosses and gear, and a free Shadow Horse for everyone.",
+    "link": "runeblock.html#release"
   },
   {
-    "tag": "Update",
-    "title": "Auto-attack, compass pins and Corrupted runs",
-    "body": "/autoattack swings for you, /pin points your compass anywhere, and some dungeon runs now come Corrupted: tougher monsters, bigger rewards.",
+    "tag": "World",
+    "title": "A brand-new map with eight regions",
+    "body": "A walled castle city, a jungle, a snowbound village, a temple town in the mountains: every region has its own town, levels and music.",
+    "link": "runeblock.html#world"
+  },
+  {
+    "tag": "Patch notes",
+    "title": "Everything that changed since the beta",
+    "body": "One Act a day, 5 new story quests, themed dungeons, 3D gear, new music, and play without any mods.",
     "link": "rb-patchnotes.html"
   },
   {
-    "tag": "Classes",
-    "title": "Mage and Priest reworked",
-    "body": "Mages pick Arcanist or Summoner, Priests pick Hierophant or Soulbinder. Every Mage and Priest got their Souls back to rebuild.",
-    "link": "rb-classes.html"
-  },
-  {
-    "tag": "Dungeons",
-    "title": "Eight dungeons, one for every region",
-    "body": "From Mossgrave Cellars to the Deep Forge: hunt the region's Key Guardian, then bring up to three friends.",
-    "link": "rb-patchnotes.html"
+    "tag": "Guide",
+    "title": "New here? Start with the wiki",
+    "body": "How to join, what to do in your first hour, classes, gear, dungeons and bosses, all in one place.",
+    "link": "rb-wiki.html"
   }
 ];
 
 const PATCHNOTES = [
+  {
+    "date": "2026-12-27",
+    "tag": "Official Release",
+    "title": "The official RuneBlock release",
+    "changes": [
+      {
+        "type": "new",
+        "text": "<strong>A new world.</strong> Neptar is gone. The new map has eight regions, each with its own town: Cyrandel, Briar Glen, Elderwood, Dusthaven, Frostfall, Havenport, Verdant Oasis (now a jungle) and Stonehelm. It is smaller than Neptar, so towns, camps and dungeons are closer together."
+      },
+      {
+        "type": "new",
+        "text": "<strong>A fresh start.</strong> Everyone begins with a new character. Your login from the beta still works."
+      },
+      {
+        "type": "new",
+        "text": "<strong>One Act a day.</strong> The story opens one Act per day, counted from the day your account first joins. Your level cap follows: 10 on day 1, 16 on day 2, 25 on day 3, 30 on day 4, 40 on day 5 and 70 from day 6. A new day starts at 8:00 AM (UTC+8)."
+      },
+      {
+        "type": "new",
+        "text": "<strong>5 new story quests</strong> in Acts 1 to 3 show you the skill tree, the bank and market, parties, character slots, dungeons and the Nightmare Temple."
+      },
+      {
+        "type": "new",
+        "text": "<strong>Regions open by level.</strong> You can't enter a region that is too strong for you: Briar Glen 7, Elderwood 12, Dusthaven 18, Frostfall 25, Havenport 35, Verdant Oasis 45, Stonehelm 55."
+      },
+      {
+        "type": "new",
+        "text": "<strong>No mods needed.</strong> Plain Minecraft 1.21.11 works from the tutorial on. The free RuneBlock client adds the HUD, the full map, hotkeys and a Rune Golemling pet as a gift: /client."
+      },
+      {
+        "type": "new",
+        "text": "<strong>Gifts.</strong> Every account gets a free Shadow Horse at the start of the tutorial. Open Beta players who reached Act 5 and level 50 get their dragon mount when they log in."
+      },
+      {
+        "type": "new",
+        "text": "<strong>New music.</strong> An orchestral theme for each of the eight regions, a main theme when you log in and a new track for the tutorial island."
+      },
+      {
+        "type": "improved",
+        "text": "<strong>All gear in 3D.</strong> 323 weapons, armour pieces and accessories have a new 3D model, and every armour set has a new look when you wear it."
+      },
+      {
+        "type": "improved",
+        "text": "<strong>Monsters, bosses and mounts rebuilt.</strong> New models for 71 monsters, the five dragons, the Dune Strider, the Frostmane Ram and most bosses, including the Nightmare Temple's."
+      },
+      {
+        "type": "improved",
+        "text": "<strong>Themed dungeons.</strong> Each of the eight dungeons has its own look: cobwebbed cellars, mine rails, roots, bandit banners, ice, glowing coral, sarcophagi and lava hearths."
+      },
+      {
+        "type": "improved",
+        "text": "<strong>Tutorial.</strong> The instructions match how you play, with or without the client. A knockout on the tutorial island costs you nothing."
+      },
+      {
+        "type": "improved",
+        "text": "<strong>Combat.</strong> Weapons hit only the target you strike: cleave and sword sweeps are gone. The Thicket Weaver no longer webs you; its hits slow you for 2 seconds."
+      },
+      {
+        "type": "improved",
+        "text": "<strong>World bosses have new lairs.</strong> /bosses shows where each one sleeps."
+      },
+      {
+        "type": "fixed",
+        "text": "<strong>Mounts.</strong> The Mount Whistle no longer plays a horn sound, mounts keep their head straight, and you can move items in your bag while riding."
+      },
+      {
+        "type": "improved",
+        "text": "<strong>Not in at release.</strong> Duels (/duel) are off until the new map has an arena, and Elderwood village has no shops or bank yet."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "tag": "Update",
+    "title": "Town services, Royal Bank, duels",
+    "changes": [
+      {
+        "type": "new",
+        "text": "<strong>Services in every town.</strong> Banker, Shopkeeper, Blacksmith, Armourer, Gemsmith, Item Revealer, Alchemist and Stable Master, not only in Cyrandel."
+      },
+      {
+        "type": "improved",
+        "text": "<strong>The Royal Bank replaces the Ender Chest.</strong> Your Ender Chest items move into your bank vault, and /ec points you to a Banker."
+      },
+      {
+        "type": "new",
+        "text": "<strong>Duels.</strong> /duel &lt;name&gt; challenges another player to a friendly 1v1. Nobody dies and nothing is lost."
+      },
+      {
+        "type": "fixed",
+        "text": "<strong>Fixes.</strong> Story bosses in Acts 3 to 6 fight at their full health."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "tag": "Update",
+    "title": "Deaths, shared pets, beam cooldown",
+    "changes": [
+      {
+        "type": "improved",
+        "text": "<strong>Dying.</strong> You respawn right away, and only you see that you died and how many Souls you lost. Falling in a dungeon, the Nightmare Temple or a raid costs no Souls."
+      },
+      {
+        "type": "improved",
+        "text": "<strong>Pets are shared</strong> by all characters on your account. Mounts stay with their character."
+      },
+      {
+        "type": "improved",
+        "text": "<strong>Beams have their own cooldown.</strong> An early click fires as soon as the beam is ready, and fast clicking doesn't slow it down."
+      },
+      {
+        "type": "new",
+        "text": "<strong>/autoattack hold.</strong> Hold your attack button and your weapon attacks whenever it's ready. Needs the RuneBlock client 0.3.3 or newer."
+      },
+      {
+        "type": "improved",
+        "text": "<strong>Changes.</strong> Key Guardians near a dungeon return every 30 minutes. The one-time Act chests and Act 4's Dragon Egg reward are gone for now."
+      }
+    ]
+  },
   {
     "date": "2026-12-07",
     "tag": "Update",

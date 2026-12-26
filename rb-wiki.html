@@ -10,8 +10,8 @@
   <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
   <link rel="icon" type="image/png" href="assets/runeblock/favicon-64.png" />
   <link rel="apple-touch-icon" href="assets/runeblock/emblem-256.png" />
-  <link rel="stylesheet" href="styles.css?v=202612261017" />
-  <link rel="stylesheet" href="rb-wiki.css?v=202612261017" />
+  <link rel="stylesheet" href="styles.css?v=202612262230" />
+  <link rel="stylesheet" href="rb-wiki.css?v=202612262230" />
 </head>
 <body class="rb-page">
   <header class="nav">
@@ -82,25 +82,25 @@
           <h2>What is RuneBlock?</h2>
           <p>RuneBlock is a fantasy MMORPG built inside Minecraft 1.21.11 by the Cobble Asia team. It is its own game, not a Cobblemon mode. You play in a fixed, hand-built world called <strong>Shinkara</strong>, always in adventure mode: there is no building or land claiming.</p>
           <p><strong>Your goal:</strong> pick a class, follow the story from Cyrandel across Shinkara act by act, level up, build your skill tree, collect better gear, and take on world bosses and dungeons with other players.</p>
-          <p>The RuneBlock <strong>Open Beta</strong> has finished and the official release is coming soon. This wiki describes the Open Beta, so expect changes to the map, story, monsters and balance.</p>
+          <p>RuneBlock is officially released on <strong>December 27, 8:10 AM (UTC+8)</strong>, on a brand-new map. Everyone starts with a new character; a login from the beta still works.</p>
         </section>
 
         <section class="wiki-sec" id="join">
           <h2>Joining</h2>
           <ol class="wiki-checklist">
-            <li><strong>Get the client.</strong> Play with the free RuneBlock client mod, <strong>version 0.3.2 or newer</strong>: it adds the HUD, the menus and the skill keys (without it you get plain menus). Download <code>RuneBlock-0.3.2.mrpack</code> from the <a href="https://github.com/ASIACRAFT-DEV/runeblock-client/releases/latest" target="_blank" rel="noopener">releases page</a>.</li>
+            <li><strong>Get the client (optional).</strong> Plain Minecraft 1.21.11 works, with plain menus. The free RuneBlock client mod adds the HUD, the menus, the full map, the skill keys and a <strong>Rune Golemling</strong> pet gift. Versions older than 0.3.2 are refused. Download the <code>.mrpack</code> from the <a href="https://github.com/ASIACRAFT-DEV/runeblock-client/releases/latest" target="_blank" rel="noopener">releases page</a>.</li>
             <li><strong>Import it.</strong> In the <strong>Modrinth App</strong>: Create instance → Import from file → pick the .mrpack. In <strong>Prism Launcher</strong>: Add Instance → Import → pick the .mrpack. It installs Minecraft 1.21.11, Fabric Loader and Fabric API for you.</li>
             <li><strong>Connect</strong> to <code>play.cobbleasia.net</code>. This is the Cobble Asia network: pick <strong>RuneBlock</strong> in the lobby.</li>
             <li><strong>Make an account.</strong> On your first visit, register a password of 5 to 30 characters: <code>/register &lt;password&gt; &lt;password&gt;</code>. Next time, <code>/login &lt;password&gt;</code>.</li>
             <li><strong>Accept the resource pack.</strong> It carries the menus, models and music. Declining it disconnects you.</li>
           </ol>
           <h3>Installing by hand</h3>
-          <p>Install Fabric Loader for Minecraft 1.21.11, then put <strong>Fabric API</strong> and <code>asc-mmo-gui-0.3.2.jar</code> (also on the releases page) in your <code>mods</code> folder. Remove any older asc-mmo-gui jar first. Java 21 is needed.</p>
+          <p>Install Fabric Loader for Minecraft 1.21.11, then put <strong>Fabric API</strong> and the <code>asc-mmo-gui</code> jar (also on the releases page) in your <code>mods</code> folder. Remove any older asc-mmo-gui jar first. Java 21 is needed.</p>
         </section>
 
         <section class="wiki-sec" id="tutorial">
           <h2>Tutorial island</h2>
-          <p>New characters start on a small island with six stops, about five minutes in total. Follow the arrow and the quest panel on the right.</p>
+          <p>New characters start on a small island with six stops, about five minutes in total. Follow the arrow and the quest panel on the right. Every account gets a free <strong>Shadow Horse</strong> at the start.</p>
           <ol>
             <li><strong>The signpost:</strong> learn to move. Sprinting costs mana.</li>
             <li><strong>The Awakening Shrine:</strong> right-click the crystal (or type <code>/class</code>) and choose Warrior, Archer, Mage, Priest or Rogue. <strong>Choose carefully: class changes are off.</strong></li>
@@ -115,10 +115,10 @@
         <section class="wiki-sec" id="first-hour">
           <h2>Your first hour</h2>
           <ol class="wiki-checklist">
-            <li><strong>Start Act 1.</strong> In Cyrandel the story starts by itself: talk to <strong>Pell</strong> on the west road outside the gate. Press <strong>J</strong> for your Quest Journal.</li>
+            <li><strong>Start Act 1.</strong> In Cyrandel the story starts by itself: talk to <strong>Pell</strong> on the road outside the west gate. Press <strong>J</strong> for your Quest Journal.</li>
             <li><strong>Spend your points.</strong> Each level gives 2 stat points (<code>/stats</code>) and a Skill Point (<code>/skilltree</code>). Nodes also cost Souls.</li>
             <li><strong>Keep some Souls on you.</strong> Dying with no Souls drops your whole inventory. See <a href="#souls">the death rule</a>.</li>
-            <li><strong>Open your caskets</strong> at the <strong>Item Revealer</strong> by the smiths' row in Cyrandel. Melt what you don't need at <strong>Hob Marrin</strong> for Gold.</li>
+            <li><strong>Open your caskets</strong> at the <strong>Item Revealer</strong> near the Cyrandel plaza. Melt what you don't need at <strong>Hob Marrin</strong> for Gold.</li>
             <li><strong>Buy a few potions</strong> from the <strong>Alchemist</strong> (Minor Healing Draught, 25 Gold).</li>
             <li><strong>Discover Sanctuaries</strong> as you walk, so you can travel back for free and respawn closer.</li>
             <li><strong>At level 3, get a dungeon key</strong> from the <strong>Grave-Warden Herald</strong> and clear <a href="#dungeon">Mossgrave Cellars</a> with friends. <code>/lfp dungeon</code> finds a group.</li>
@@ -161,7 +161,7 @@
         <section class="wiki-sec" id="levels">
           <h2>Levels &amp; stats</h2>
           <ul>
-            <li>The <strong>level cap is 70</strong> for now. It rises as new Acts and regions arrive.</li>
+            <li>The <strong>level cap is 70</strong> for now, and rises as new Acts and regions arrive. In your first days it follows the story: 10 on day 1, 16 on day 2, 25 on day 3, 30 on day 4, 40 on day 5 and 70 from day 6.</li>
             <li>You earn XP from kills and quests. Monsters more than <strong>8 levels below you</strong> give only a quarter of their XP and Souls and drop no caskets, so keep moving to harder areas.</li>
             <li>Each level gives <strong>2 stat points</strong>. One stat can hold up to 100.</li>
           </ul>
@@ -232,7 +232,7 @@
           <h2>Gear &amp; caskets</h2>
           <h3>Rune Caskets</h3>
           <p>Hostile monsters in the open world drop sealed <strong>Rune Caskets</strong>. The casket goes straight into the bag of the top damage dealer. Its level is close to the monster's level but never more than 3 levels above yours, and stronger monsters drop rarer caskets more often. Monsters 8 or more levels below you drop none.</p>
-          <p>Caskets are sealed: take them to the <strong>Item Revealer</strong> by the smiths' row in Cyrandel. Opening one costs Gold, more for higher levels and rarer caskets. A weapon casket holds a weapon for your class.</p>
+          <p>Caskets are sealed: take them to the <strong>Item Revealer</strong> near the Cyrandel plaza, or in any other town with services. Opening one costs Gold, more for higher levels and rarer caskets. A weapon casket holds a weapon for your class.</p>
           <h3>Rarities</h3>
           <div class="wiki-scroll"><table class="wiki-table">
             <tr><th>Rarity</th><th>Colour</th><th>Bonus stats</th><th>Gem slots</th><th>From level</th></tr>
@@ -288,12 +288,12 @@
             <tr><td>Ember Ward</td><td>80</td><td>+20% fire defence for 3 min</td><td>–</td></tr>
             <tr><td>Swiftness Draught</td><td>40</td><td>Speed I for 2 min</td><td>–</td></tr>
           </table></div>
-          <p>Prices may change during the Open Beta.</p>
+          <p>Prices are still being balanced.</p>
         </section>
 
         <section class="wiki-sec" id="cyrandel">
           <h2>Cyrandel's NPCs</h2>
-          <p>Cyrandel is the starting town. Most of what you need stands on the smiths' row.</p>
+          <p>Cyrandel is the starting town. Most of what you need stands around the plaza. Every other town except Elderwood has these services too: Banker, Shopkeeper, Blacksmith, Armourer, Gemsmith, Item Revealer, Alchemist, Stable Master and Innkeeper.</p>
           <div class="wiki-scroll"><table class="wiki-table">
             <tr><th>NPC</th><th>What they do</th></tr>
             <tr><td>Item Revealer</td><td>Opens sealed Rune Caskets for Gold.</td></tr>
@@ -310,22 +310,22 @@
 
         <section class="wiki-sec" id="world">
           <h2>Regions &amp; travel</h2>
-          <p>Monsters get stronger the farther you go from Cyrandel. Within a region, they are weakest near its town and strongest at its edge.</p>
+          <p>Shinkara has eight regions, each with a town of the same name. Within a region, monsters are weakest near its town and strongest at its edge. You can't walk or travel into a region <strong>below its opening level</strong>.</p>
           <div class="wiki-scroll"><table class="wiki-table">
-            <tr><th>Region</th><th>Town</th><th>Monster levels</th><th>Story</th></tr>
-            <tr><td>Cyrandel</td><td>Cyrandel</td><td>1–10</td><td>Act 1</td></tr>
-            <tr><td>Briar Glen</td><td>Rural Village</td><td>8–18</td><td>Act 2</td></tr>
-            <tr><td>Elderwood</td><td>(forest north of Cyrandel)</td><td>12–25</td><td>Act 3</td></tr>
-            <tr><td>Dusthaven</td><td>Tent-Ville</td><td>18–30</td><td>Act 4</td></tr>
-            <tr><td>Frostfall</td><td>Ski Resort</td><td>25–40</td><td>Act 5</td></tr>
-            <tr><td>Havenport</td><td>Port City</td><td>35–50</td><td>Act 6</td></tr>
-            <tr><td>Verdant Oasis</td><td>Desert Oasis</td><td>45–60</td><td>–</td></tr>
-            <tr><td>Stonehelm</td><td>Mountain Village</td><td>55–70</td><td>–</td></tr>
+            <tr><th>Region</th><th>Town</th><th>Monster levels</th><th>Opens at level</th><th>Story</th></tr>
+            <tr><td>Cyrandel</td><td>The walled castle city</td><td>1–10</td><td>–</td><td>Act 1</td></tr>
+            <tr><td>Briar Glen</td><td>Village with red roofs</td><td>8–18</td><td>7</td><td>Act 2</td></tr>
+            <tr><td>Elderwood</td><td>Forest village</td><td>12–25</td><td>12</td><td>Act 3</td></tr>
+            <tr><td>Dusthaven</td><td>Desert town and tent camp</td><td>18–30</td><td>18</td><td>Act 4</td></tr>
+            <tr><td>Frostfall</td><td>Snow village</td><td>25–40</td><td>25</td><td>Act 5</td></tr>
+            <tr><td>Havenport</td><td>Piers on the coast</td><td>35–50</td><td>35</td><td>Act 6</td></tr>
+            <tr><td>Verdant Oasis</td><td>Jungle village</td><td>45–60</td><td>45</td><td>–</td></tr>
+            <tr><td>Stonehelm</td><td>Temple town in the mountains</td><td>55–70</td><td>55</td><td>–</td></tr>
           </table></div>
           <ul>
             <li><strong>Zones:</strong> green zones are safe, yellow zones are neutral. Outside them, other players can attack you.</li>
-            <li><strong>Fast travel:</strong> walk near Sanctuaries and Teleport Gates to discover them, then open <code>/travel</code> (or <code>N</code>). Travel is free while you stand at a Sanctuary or Gate; from anywhere else it costs a <strong>Teleport Crystal</strong> (100 Gold at Old Fenn). Travel takes 3 seconds and is cancelled if you move or get hit. Some towns need level 16 or 31 before you can travel there.</li>
-            <li><strong>Inns:</strong> each of the seven towns has an Innkeeper. Resting costs 20 Souls, heals you and makes the inn your respawn point.</li>
+            <li><strong>Fast travel:</strong> walk near Sanctuaries and Teleport Gates to discover them, then open <code>/travel</code> (or <code>N</code>). Travel is free while you stand at a Sanctuary or Gate; from anywhere else it costs a <strong>Teleport Crystal</strong> (100 Gold at Old Fenn). Travel takes 3 seconds and is cancelled if you move or get hit.</li>
+            <li><strong>Inns:</strong> every town except Elderwood has an Innkeeper. Resting costs 20 Souls, heals you and makes the inn your respawn point.</li>
             <li><code>/map</code> (or <code>M</code>) shows towns, gates, camps, boss lairs, your party and your quest targets. <code>/arcane rest</code> at a Sanctuary restores health and mana.</li>
           </ul>
         </section>
@@ -348,18 +348,19 @@
 
         <section class="wiki-sec" id="story">
           <h2>Story &amp; quests</h2>
-          <p>The main story has <strong>6 Acts and 61 quests</strong>. Act 1 starts by itself when you arrive in Cyrandel, and each Act starts the next when you finish it. You can start a quest from <strong>3 levels below</strong> its level; the NPC tells you when to come back.</p>
+          <p>The main story has <strong>6 Acts and 66 quests</strong>. Act 1 starts by itself when you arrive in Cyrandel, and each Act starts the next when you finish it. <strong>One Act opens per day</strong>, counted from the day your account first joined; a new day starts at 8:00 AM (UTC+8). The quest tracker shows how long until the next one. You can start a quest from <strong>3 levels below</strong> its level; the NPC tells you when to come back.</p>
           <div class="wiki-scroll"><table class="wiki-table">
             <tr><th>Act</th><th>Region</th><th>Levels</th><th>Quests</th><th>Starts with</th></tr>
-            <tr><td>1</td><td>Cyrandel</td><td>1–10</td><td>12</td><td>Pell, west road outside the gate</td></tr>
-            <tr><td>2</td><td>Briar Glen</td><td>10–16</td><td>10</td><td>Elder Wren</td></tr>
-            <tr><td>3</td><td>Elderwood</td><td>16–25</td><td>10</td><td>Tamsin Rook</td></tr>
-            <tr><td>4</td><td>Dusthaven</td><td>25–30</td><td>9</td><td>Captain Rusk, Tent-Ville</td></tr>
-            <tr><td>5</td><td>Frostfall</td><td>30–40</td><td>10</td><td>Lodgekeeper Marta Sleet, Ski Resort</td></tr>
-            <tr><td>6</td><td>Havenport</td><td>40–50</td><td>10</td><td>Harbourmaster Orla Brine, Port City</td></tr>
+            <tr><td>1</td><td>Cyrandel</td><td>1–10</td><td>14</td><td>Pell, outside the west gate</td></tr>
+            <tr><td>2</td><td>Briar Glen</td><td>10–16</td><td>12</td><td>Elder Wren</td></tr>
+            <tr><td>3</td><td>Elderwood</td><td>16–25</td><td>11</td><td>Tamsin Rook</td></tr>
+            <tr><td>4</td><td>Dusthaven</td><td>25–30</td><td>9</td><td>Captain Rusk</td></tr>
+            <tr><td>5</td><td>Frostfall</td><td>30–40</td><td>10</td><td>Lodgekeeper Marta Sleet</td></tr>
+            <tr><td>6</td><td>Havenport</td><td>40–50</td><td>10</td><td>Harbourmaster Orla Brine</td></tr>
           </table></div>
           <ul>
             <li>Your current quest shows on the right with an arrow pointing the way. <code>/track next</code> switches quests, <code>/track list</code> lists them, and <code>/track off</code> hides the tracker.</li>
+            <li><strong>Side quests:</strong> Cyrandel has 8 and Havenport has 6.</li>
             <li><strong>Quest marks:</strong> a gold <strong>!</strong> floats over the NPC where your next quest starts, a green <strong>?</strong> over the one your current step sends you to.</li>
             <li><code>/pin here</code> or <code>/pin &lt;x&gt; &lt;z&gt;</code> points your compass at a spot, <code>/pin party &lt;name&gt;</code> follows a party member, and <code>/pin clear</code> goes back to your quest.</li>
             <li>Press <code>J</code> (or <code>/arcane journal</code>) for the Quest Journal, and <code>O</code> (or <code>/codex</code>) for the Adventurer's Codex.</li>
@@ -371,11 +372,11 @@
           <p>Five bosses guard lairs across Shinkara. Anyone can join the fight.</p>
           <div class="wiki-scroll"><table class="wiki-table">
             <tr><th>Boss</th><th>Where</th><th>Each helper gets</th></tr>
-            <tr><td>Hollow Stalker</td><td>Near Westfield, Cyrandel region</td><td>150 Souls, 100 Gold, a boss part</td></tr>
-            <tr><td>Ashen Colossus</td><td>Frostfall</td><td>400 Souls, 250 Gold, a boss part</td></tr>
-            <tr><td>Frost Wyrm</td><td>Frostpeaks, Frostfall</td><td>500 Souls, 300 Gold, a boss part</td></tr>
-            <tr><td>Silent Commander</td><td>Stonehelm</td><td>1,200 Souls, 600 Gold, a boss part</td></tr>
-            <tr><td>Echo of Azkharoth</td><td>East of the Desert Oasis</td><td>1,500 Souls, 800 Gold, a boss part</td></tr>
+            <tr><td>Hollow Stalker</td><td>Elderwood</td><td>150 Souls, 100 Gold, a boss part</td></tr>
+            <tr><td>Ashen Colossus</td><td>Dusthaven</td><td>400 Souls, 250 Gold, a boss part</td></tr>
+            <tr><td>Frost Wyrm</td><td>Frostfall</td><td>500 Souls, 300 Gold, a boss part</td></tr>
+            <tr><td>Silent Commander</td><td>Between Elderwood and Dusthaven</td><td>1,200 Souls, 600 Gold, a boss part</td></tr>
+            <tr><td>Echo of Azkharoth</td><td>Stonehelm</td><td>1,500 Souls, 800 Gold, a boss part</td></tr>
           </table></div>
           <ul>
             <li>A boss wakes <strong>45 to 75 minutes</strong> after its last fight, with no countdown. In the minute before, players near the lair get <strong>rain, rumbles and a distant horn</strong>.</li>
@@ -400,7 +401,7 @@
             <tr><td>Deep Forge</td><td>Stonehelm</td><td>58</td><td>64–68</td><td>40 min</td><td>the Forged Colossus</td></tr>
           </table></div>
           <h3>Getting a key</h3>
-          <p>Each dungeon has a <strong>Key Guardian</strong> roaming its region. Deal a real share of its damage, or be in a party with someone who did, to get that dungeon's key. For Mossgrave Cellars it is the <strong>Grave-Warden Herald</strong>, a level 6 Key Guardian that can appear among wild monsters anywhere in the Cyrandel region (the more you hunt there, the likelier), and one patrols east of Cyrandel while players are nearby. Keys only come from Key Guardians.</p>
+          <p>Each dungeon has a <strong>Key Guardian</strong> roaming its region. Deal a real share of its damage, or be in a party with someone who did, to get that dungeon's key. For Mossgrave Cellars it is the <strong>Grave-Warden Herald</strong>, a level 6 Key Guardian that can appear among wild monsters anywhere in the Cyrandel region (the more you hunt there, the likelier), and one patrols south-west of Cyrandel while players are nearby. Keys only come from Key Guardians.</p>
           <h3>Entering</h3>
           <p>Hold the key in your main hand and right-click the dungeon's <strong>Warden</strong> at its entrance, or use <code>/dungeon start &lt;dungeon&gt;</code>. Your party must be within 16 blocks and out of combat, and each member accepts the ready check with <code>/dungeon ready</code>.</p>
           <h3>Rules</h3>
@@ -436,7 +437,7 @@
             <li><code>/mounts</code> (or <code>/stable</code>) lists your mounts, and <code>/ride</code> gets you on your active one.</li>
             <li><strong>Dragons fly</strong>, whatever their rarity (not over towns or in combat). Get a <strong>Dragon Egg</strong> from the Stable Master (25,000 Gold + 5,000 Souls, from level 40), from world and dungeon bosses (rare), or on the Player Market.</li>
             <li>Mounts can't enter dungeons or raids.</li>
-            <li>Closed beta testers received the <strong>Firstlight Lanternling</strong> pet and <strong>Firstlight Lynx</strong> mount at launch.</li>
+            <li><strong>Free gifts:</strong> every account gets a Shadow Horse at the start of the tutorial, and a Rune Golemling pet for playing with the RuneBlock client.</li>
           </ul>
         </section>
 
@@ -451,7 +452,7 @@
           <h3>Player Market</h3>
           <p>Buy and sell with every player at a <strong>Market Broker</strong>. Hold a Mythic item and type <code>/market history</code> to see everyone who owned it before.</p>
           <h3>Royal Bank</h3>
-          <p>Right-click the <strong>Banker</strong> in Cyrandel for your item vault: 9 slots free, then 18 (1,000 Gold), 27 (3,000), 36 (7,000) and 54 (15,000). It stores items, not Gold.</p>
+          <p>Right-click a <strong>Banker</strong> for your item vault: 9 slots free, then 18 (1,000 Gold), 27 (3,000), 36 (7,000) and 54 (15,000). It stores items, not Gold, and replaces the Ender Chest.</p>
         </section>
 
         <section class="wiki-sec" id="settings">
@@ -459,7 +460,7 @@
           <ul>
             <li><code>/damagenumbers [on|off]</code>: floating damage numbers, coloured by element.</li>
             <li><code>/combatlog [all|party|enemies|off]</code>: what the battle log shows in chat.</li>
-            <li><code>/music [on|off]</code>: every town, region, boss and dungeon has its own music.</li>
+            <li><code>/music [on|off]</code>: every region has its own theme, and bosses, dungeons and fights have their own music.</li>
             <li><code>/skillkeys mouse on|off</code>: mouse combos.</li>
             <li><code>/tutorial replay</code>: walk the tutorial again, with no rewards.</li>
           </ul>
@@ -469,7 +470,9 @@
           <h2>Coming later</h2>
           <ul>
             <li><strong>Guardian Raids:</strong> Maelgor (level 79) and Azkharoth (level 95) open as the level cap rises.</li>
-            <li><strong>Trial of Reflection</strong> and Hell difficulty in the Nightmare Temple: locked during the Open Beta.</li>
+            <li><strong>Trial of Reflection</strong> and Hell difficulty in the Nightmare Temple: still locked.</li>
+            <li><strong>Duels</strong> (<code>/duel</code>): off until the new map has an arena.</li>
+            <li><strong>Elderwood village</strong> has no shops, bank or inn yet.</li>
             <li>More Acts and regions, which also raise the level cap.</li>
           </ul>
         </section>
@@ -488,7 +491,7 @@
           <p>Not for now. A Tome of Rebirth resets your skill tree and stats but keeps your class.</p>
           <h3>Where do I report a bug or ask a question?</h3>
           <p>On our <a class="js-discord" href="#">Discord</a>. Ask our Game Master, Ett, about how the game works.</p>
-          <p class="wiki-updated">Checked against the live server on December 1, 2026. Numbers may change during the Open Beta. See the <a href="rb-patchnotes.html">patch notes</a> for what's new and the <a href="rb-commands.html">command list</a> for every command.</p>
+          <p class="wiki-updated">Checked against the live server on December 26, 2026. Numbers may still change. See the <a href="rb-patchnotes.html">patch notes</a> for what's new and the <a href="rb-commands.html">command list</a> for every command.</p>
         </section>
 
       </div>
@@ -500,7 +503,7 @@
     <p class="footer-dim">Not affiliated with Mojang or Microsoft.</p>
   </footer>
 
-  <script src="rb-data.js?v=202612261017"></script>
-  <script src="app.js?v=202612261017"></script>
+  <script src="rb-data.js?v=202612262230"></script>
+  <script src="app.js?v=202612262230"></script>
 </body>
 </html>

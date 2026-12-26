@@ -10,7 +10,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
   <link rel="icon" type="image/png" href="assets/runeblock/favicon-64.png" />
   <link rel="apple-touch-icon" href="assets/runeblock/emblem-256.png" />
-  <link rel="stylesheet" href="styles.css?v=202612261017" />
+  <link rel="stylesheet" href="styles.css?v=202612262230" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -56,7 +56,7 @@
           "name": "Do I need mods to play?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No, but the free RuneBlock client mod (Fabric, 1.21.11) is recommended: it adds the HUD, the menus and the skill keys. Without it you play with plain menus. Get it from the releases page."
+            "text": "No, but the free RuneBlock client mod (Fabric, 1.21.11) is recommended: it adds the HUD, the menus, the full map and the skill keys. Plain Minecraft 1.21.11 works too, with plain menus. Get it from the releases page."
           }
         },
         {
@@ -113,7 +113,7 @@
     <section class="hub-hero on-dark">
       <div class="hub-hero-bg"></div>
       <div class="hub-hero-inner">
-        <p class="hub-eyebrow">Open Beta finished · official release coming soon · Minecraft 1.21.11</p>
+        <p class="hub-eyebrow">Official release · December 27, 8:10 AM (UTC+8) · Minecraft 1.21.11</p>
         <h1 class="hub-title"><img class="rb-hero-logo" src="assets/runeblock/logo-stacked.png" alt="RuneBlock" width="268" height="248" /></h1>
         <p class="hub-tagline">A fantasy MMORPG built inside Minecraft. Pick a class, shape your skill tree, follow the story across Shinkara, and take on dungeons and world bosses.</p>
         <div class="hub-join">
@@ -122,7 +122,7 @@
         </div>
         <div class="hub-meta">
           <span class="hub-status"><span class="dot" id="status-dot"></span><span id="player-count">checking status…</span></span>
-          <span class="hub-ip"><span class="ip-label">IP</span> <code>play.cobbleasia.net</code> · RuneBlock opens in the lobby at release</span>
+          <span class="hub-ip"><span class="ip-label">IP</span> <code>play.cobbleasia.net</code> · pick RuneBlock in the lobby</span>
         </div>
       </div>
     </section>
@@ -135,33 +135,65 @@
       <div class="news-grid reveal" id="news-grid"><!-- injected by app.js --></div>
     </section>
 
-    <section id="obt-closing" class="section join" style="padding-top: 20px;">
+    <section id="release" class="section join" style="padding-top: 20px;">
       <div class="join-card on-dark reveal" style="text-align: left;">
-        <h2>🐉 Open Beta finished, official release coming soon</h2>
-        <p>The Open Beta is over. Thank you to everyone who played, reported bugs and shared suggestions: we're using your feedback to prepare the official release.</p>
-        <p><strong>Where things stand</strong></p>
+        <h2>🎉 Official release: December 27, 8:10 AM (UTC+8)</h2>
+        <p>Thank you to everyone who played the beta, reported bugs and told us what to fix. Here is what the release brings:</p>
         <ul style="margin: 8px 0 0 20px; color: rgba(255,255,255,0.72); line-height: 1.7;">
-          <li>🔴 <strong>Open Beta:</strong> finished</li>
-          <li>🎉 <strong>Official release:</strong> delayed from December 24. We'll announce the new date on Discord.</li>
+          <li>🗺️ <strong>A new world</strong> with eight regions, and a fresh start for everyone</li>
+          <li>📖 <strong>A story in 6 Acts</strong> and 66 quests. One Act opens per day, counted from the day you first join</li>
+          <li>🐉 <strong>Rebuilt models</strong> for gear, dragons, bosses and 71 monsters</li>
+          <li>🎵 <strong>Orchestral music</strong> for every region</li>
+          <li>🐎 <strong>A free Shadow Horse</strong> for every account</li>
+          <li>🧩 <strong>No mods needed:</strong> plain Minecraft 1.21.11 works, and the free client adds the HUD, the full map, hotkeys and a pet gift</li>
         </ul>
-        <p><strong>What's coming</strong></p>
-        <ul style="margin: 8px 0 0 20px; color: rgba(255,255,255,0.72); line-height: 1.7;">
-          <li>📖 A brand-new story for the official release</li>
-          <li>🗺️ A new map: Neptar is replaced by an entirely new world, so Closed and Open Beta players alike start fresh</li>
-          <li>🐉 New monsters, bosses and encounters</li>
-          <li>⚔️ New builds, combat refinements and balancing</li>
-          <li>🌱 A better start for new players</li>
-          <li>🎵 Improved music, atmosphere and world-building</li>
-          <li>🐛 Your suggestions reviewed and reported bugs fixed</li>
-        </ul>
-        <p>The core gameplay loop stays, but expect major changes to builds, monsters, bosses, the map and the story.</p>
-        <p><strong>🐉 Open Beta tester reward:</strong> an exclusive Dragon Mount at the official release for players who took part in the Open Beta and reached at least <strong>Act 5</strong> and <strong>level 50</strong> before it closed.</p>
-        <p><strong>📋 Haven't given your feedback yet?</strong> Our player survey takes about 2 minutes, and every answer helps us decide what to improve first.</p>
+        <p style="margin-top: 14px;"><strong>Played the beta?</strong> Your login still works, but every character starts over. Open Beta players who reached Act 5 and level 50 get their dragon mount when they log in.</p>
         <div class="cta-row center">
-          <a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSfSMcVD8XdWRL3GWHff-4QnJrA0brQ7Ngxki0zFvjeOMa52Xg/viewform" target="_blank" rel="noopener">Take the survey</a>
-          <a class="btn btn-ghost js-discord" href="#">Get the release date on Discord</a>
+          <a class="btn btn-primary" href="rb-tutorial.html">How to join</a>
+          <a class="btn btn-ghost" href="rb-patchnotes.html">Read the release notes</a>
         </div>
-        <p style="margin-top: 18px;">A new world, a brand-new story, new monsters and bosses: see you at release! ⚔️🐉<br />— RuneBlock Development Team</p>
+      </div>
+    </section>
+
+    <section id="world" class="section" style="padding-top: 20px;">
+      <div class="section-head reveal">
+        <span class="section-tag">The new world</span>
+        <h2 class="section-title">Eight regions of Shinkara</h2>
+        <p class="section-sub">Each region has its own town, monster levels and music.</p>
+      </div>
+      <div class="rb-world-grid reveal">
+        <figure class="rb-world">
+          <img src="assets/runeblock/world/cyrandel.jpg" alt="Cyrandel on the new RuneBlock map" width="960" height="540" loading="lazy" />
+          <figcaption><strong>Cyrandel</strong> <span>Level 1–10</span><p>The walled castle city where every story starts.</p></figcaption>
+        </figure>
+        <figure class="rb-world">
+          <img src="assets/runeblock/world/briar-glen.jpg" alt="Briar Glen on the new RuneBlock map" width="960" height="540" loading="lazy" />
+          <figcaption><strong>Briar Glen</strong> <span>Level 8–18</span><p>Red roofs above a river in the deep woods.</p></figcaption>
+        </figure>
+        <figure class="rb-world">
+          <img src="assets/runeblock/world/elderwood.jpg" alt="Elderwood on the new RuneBlock map" width="960" height="540" loading="lazy" />
+          <figcaption><strong>Elderwood</strong> <span>Level 12–25</span><p>A forest village among the old spruces.</p></figcaption>
+        </figure>
+        <figure class="rb-world">
+          <img src="assets/runeblock/world/dusthaven.jpg" alt="Dusthaven on the new RuneBlock map" width="960" height="540" loading="lazy" />
+          <figcaption><strong>Dusthaven</strong> <span>Level 18–30</span><p>A desert town and its tent camp.</p></figcaption>
+        </figure>
+        <figure class="rb-world">
+          <img src="assets/runeblock/world/frostfall.jpg" alt="Frostfall on the new RuneBlock map" width="960" height="540" loading="lazy" />
+          <figcaption><strong>Frostfall</strong> <span>Level 25–40</span><p>A small village deep in the snow.</p></figcaption>
+        </figure>
+        <figure class="rb-world">
+          <img src="assets/runeblock/world/havenport.jpg" alt="Havenport on the new RuneBlock map" width="960" height="540" loading="lazy" />
+          <figcaption><strong>Havenport</strong> <span>Level 35–50</span><p>Piers and islands along the coast.</p></figcaption>
+        </figure>
+        <figure class="rb-world">
+          <img src="assets/runeblock/world/verdant-oasis.jpg" alt="Verdant Oasis on the new RuneBlock map" width="960" height="540" loading="lazy" />
+          <figcaption><strong>Verdant Oasis</strong> <span>Level 45–60</span><p>A jungle that swallowed its temple.</p></figcaption>
+        </figure>
+        <figure class="rb-world">
+          <img src="assets/runeblock/world/stonehelm.jpg" alt="Stonehelm on the new RuneBlock map" width="960" height="540" loading="lazy" />
+          <figcaption><strong>Stonehelm</strong> <span>Level 55–70</span><p>White temples high in the mountains.</p></figcaption>
+        </figure>
       </div>
     </section>
 
@@ -225,7 +257,7 @@
             <span class="faq-q">Do I need mods to play?</span>
             <span class="faq-ic" aria-hidden="true">+</span>
           </summary>
-          <div class="faq-a">No, but the free RuneBlock client mod (Fabric, 1.21.11) is recommended: it adds the HUD, the menus and the skill keys. Without it you play with plain menus. Get it from the <a href="https://github.com/ASIACRAFT-DEV/runeblock-client/releases/latest" target="_blank" rel="noopener">releases page</a>.</div>
+          <div class="faq-a">No, but the free RuneBlock client mod (Fabric, 1.21.11) is recommended: it adds the HUD, the menus, the full map and the skill keys. Plain Minecraft 1.21.11 works too, with plain menus. Get it from the <a href="https://github.com/ASIACRAFT-DEV/runeblock-client/releases/latest" target="_blank" rel="noopener">releases page</a>.</div>
         </details>
         <details class="faq-item">
           <summary>
@@ -254,7 +286,7 @@
     <section id="join" class="section join">
       <div class="join-card on-dark reveal">
         <h2>Ready to play?</h2>
-        <p>Minecraft 1.21.11 · Fabric. Get the <strong>free RuneBlock client (0.3.2 or newer)</strong> for the HUD, menus and skill keys. Install it, connect, then pick <strong>RuneBlock</strong> in the lobby:</p>
+        <p>Minecraft 1.21.11, no mods needed. The <strong>free RuneBlock client</strong> adds the HUD, menus, full map and skill keys. Connect, then pick <strong>RuneBlock</strong> in the lobby:</p>
         <div class="ip-chip ip-chip-lg">
           <span class="ip-label">IP</span>
           <code>play.cobbleasia.net</code>
@@ -274,7 +306,7 @@
     <p class="footer-dim">Not affiliated with Mojang or Microsoft.</p>
   </footer>
 
-  <script src="rb-data.js?v=202612261017"></script>
-  <script src="app.js?v=202612261017"></script>
+  <script src="rb-data.js?v=202612262230"></script>
+  <script src="app.js?v=202612262230"></script>
 </body>
 </html>

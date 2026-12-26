@@ -1468,7 +1468,7 @@ const COMMANDS = [
       { cmd: '/solstice', desc: 'Solstice Convergence (until Jan 1) — your daily tasks; also /solstice shop, seal, top, charters and abandon (set a task aside, once a day)' },
       { cmd: '/tempfly', desc: 'Free flight for everyone until February 1 — on/off; /tempfly time shows how long is left' },
       { cmd: '/restart', desc: 'When the next server restart is (daily at 8:10 AM and 8:10 PM GMT+8)' },
-      { cmd: '/wheel', desc: '12 Days of Christmas prize wheel — the days, prizes, today\'s entrants and past winners' },
+      { cmd: '/wheel', desc: '12 Days of Christmas prize wheel (finished December 25) — the prizes and winners' },
       { cmd: '/worldtweaks', desc: 'World tweaks & auth utilities' },
     ],
   },
@@ -1560,6 +1560,12 @@ const GUIDE = [
 //  SERVER NEWS (landing hub). Newest first. Link points to a feature page.
 // =====================================================================
 const NEWS = [
+  {
+    tag: 'Event',
+    title: 'The Solstice Seal is halfway, and Blizzard Surge is on this weekend',
+    body: 'The server has passed <strong>50%</strong> of the <strong>Solstice Seal</strong>; the Solstice runs until <strong>Jan 1, 8:00 AM GMT+8</strong>. <strong>Blizzard Surge</strong> doubles Global Energy until <strong>Monday, December 28, 12:00 AM GMT+8</strong>, then again from <strong>December 31</strong> to <strong>January 2, 12:00 AM GMT+8</strong>. The 12 Days of Christmas wheel is finished: congratulations to all the winners!',
+    link: 'patchnotes.html',
+  },
   {
     tag: 'Update',
     title: 'Swap out a Solstice task, lab Pokémon only you can catch, and clearer battle rules',

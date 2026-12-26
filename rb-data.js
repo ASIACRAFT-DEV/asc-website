@@ -1224,7 +1224,7 @@ const GUIDE = [
   },
   {
     "title": "Connect and pick RuneBlock",
-    "body": "Add the server <code>play.cobbleasia.net</code>. It is the Cobble Asia network: pick <b>RuneBlock</b> in the lobby. RuneBlock is open to everyone.",
+    "body": "Add the server <code>play.cobbleasia.net</code>. It is the Cobble Asia network: pick <b>RuneBlock</b> in the lobby. The Open Beta has finished, so RuneBlock opens again at the official release.",
     "cmds": []
   },
   {
@@ -1288,8 +1288,8 @@ const GUIDE = [
 const NEWS = [
   {
     "tag": "Announcement",
-    "title": "Open Beta closes December 13 · official release December 24",
-    "body": "A new map, a brand-new story, new monsters and bosses. Reach Act 5 and level 50 before the Open Beta closes for an exclusive Dragon Mount.",
+    "title": "Open Beta finished · official release coming soon",
+    "body": "The December 24 release is delayed, and the new date will be announced on Discord. Coming with it: a new map, a brand-new story, new monsters and bosses.",
     "link": "runeblock.html#obt-closing"
   },
   {

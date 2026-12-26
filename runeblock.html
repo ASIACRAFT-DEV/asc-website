@@ -10,7 +10,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
   <link rel="icon" type="image/png" href="assets/runeblock/favicon-64.png" />
   <link rel="apple-touch-icon" href="assets/runeblock/emblem-256.png" />
-  <link rel="stylesheet" href="styles.css?v=202612262233" />
+  <link rel="stylesheet" href="styles.css?v=202612270139" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -123,6 +123,18 @@
         <div class="hub-meta">
           <span class="hub-status"><span class="dot" id="status-dot"></span><span id="player-count">checking status…</span></span>
           <span class="hub-ip"><span class="ip-label">IP</span> <code>play.cobbleasia.net</code> · pick RuneBlock in the lobby</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="trailer" class="section" style="padding-bottom: 0;">
+      <div class="guide-video rb-trailer" style="margin-bottom: 0;">
+        <div class="gv-head">Official release trailer</div>
+        <div class="gv-frame">
+          <button type="button" class="rb-trailer-play" data-video="rJ4birqOFEs" aria-label="Play the RuneBlock official release trailer">
+            <img src="https://i.ytimg.com/vi/rJ4birqOFEs/maxresdefault.jpg" alt="" width="1280" height="720" />
+            <span aria-hidden="true">▶</span>
+          </button>
         </div>
       </div>
     </section>
@@ -306,8 +318,22 @@
     <p class="footer-dim">Not affiliated with Mojang or Microsoft.</p>
   </footer>
 
-  <script src="rb-data.js?v=202612262233"></script>
-  <script src="app.js?v=202612262233"></script>
-  <script src="rb-music.js?v=202612262233"></script>
+  <script src="rb-data.js?v=202612270139"></script>
+  <script src="app.js?v=202612270139"></script>
+  <script>
+    // Trailer: YouTube loads only after the click, and the theme music stops for it.
+    document.querySelector('.rb-trailer-play').addEventListener('click', function () {
+      document.dispatchEvent(new Event('rb-video'));
+      const f = document.createElement('iframe');
+      f.src = 'https://www.youtube-nocookie.com/embed/' + this.dataset.video + '?autoplay=1&rel=0';
+      f.title = 'RuneBlock official release trailer';
+      f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+      f.referrerPolicy = 'strict-origin-when-cross-origin';
+      f.allowFullscreen = true;
+      this.replaceWith(f);
+      f.focus();
+    });
+  </script>
+  <script src="rb-music.js?v=202612270139"></script>
 </body>
 </html>

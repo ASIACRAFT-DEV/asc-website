@@ -20,6 +20,7 @@
   const pref = read(local, PREF);
   let wanted = pref ? pref === 'on' : !saveData;
   let audio = null, fade = 0;
+  let video = false; // the trailer is playing: stay quiet until the visitor asks for music again
 
   const btn = document.createElement('button');
   btn.type = 'button';
@@ -51,6 +52,7 @@
     clearInterval(fade);
     audio.volume = 0;
     return audio.play().then(() => {
+      if (video) { stop(); return; }
       disarm();
       clearInterval(fade); // pointerup and click can both get here
       fade = setInterval(() => {
@@ -68,7 +70,8 @@
   // First click, tap or key press on the page (the button handles its own).
   const FIRST = ['pointerup', 'click', 'keydown'];
   function onFirst(e) {
-    if (btn.contains(e.target) || !wanted) return;
+    if (btn.contains(e.target) || !wanted || video) return;
+    if (e.target.closest && e.target.closest('.rb-trailer')) return;
     start().catch(() => {});
   }
   function arm() { FIRST.forEach((t) => document.addEventListener(t, onFirst, { passive: true })); }
@@ -76,14 +79,16 @@
 
   btn.addEventListener('click', () => {
     wanted = !(audio && !audio.paused);
+    video = false;
     write(local, PREF, wanted ? 'on' : 'off');
     if (wanted) start().catch(() => {}); else { disarm(); stop(); }
   });
 
   document.addEventListener('visibilitychange', () => {
     if (!audio) return;
-    if (document.hidden) stop(); else if (wanted) start().catch(() => {});
+    if (document.hidden) stop(); else if (wanted && !video) start().catch(() => {});
   });
+  document.addEventListener('rb-video', () => { video = true; disarm(); stop(); });
   window.addEventListener('pagehide', () => { if (audio) write(session, POS, String(audio.currentTime)); });
 
   draw();

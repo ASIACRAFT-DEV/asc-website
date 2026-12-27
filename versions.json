@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T21:13:48.782Z",
+  "generatedAt": "2026-12-27T03:29:36.445Z",
   "count": 43,
   "mods": [
     {
@@ -95,7 +95,7 @@
     {
       "repo": "asc-tutorial",
       "name": "ASC Tutorial",
-      "version": "4.6.5"
+      "version": "4.7.0"
     },
     {
       "repo": "asc-voting",
@@ -215,7 +215,7 @@
     {
       "repo": "asc-worldtweaks",
       "name": "CobbleAsia World Tweaks",
-      "version": "1.45.1"
+      "version": "1.46.0"
     }
   ]
 }

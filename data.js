@@ -767,7 +767,7 @@ const FEATURES = {
       {
         title: 'Claim at the Job NPC',
         body:
-          'Paychecks can’t be claimed remotely — visit that job’s NPC to accept quests, track progress and collect your pay. No AFK salary, no automation.',
+          'Paychecks can’t be claimed remotely — visit that job’s NPC to accept quests, track progress and collect your pay. Don’t want a quest you accepted? Drop it there with the Drop a quest button. No AFK salary, no automation.',
       },
       {
         title: 'Climb three tiers',
@@ -1204,9 +1204,15 @@ const FEATURES = {
         body:
           'Pay a flat 100,000 coins and /keyspin (alias /lucky) for an animated case-roll reel: 45% Vote Key, 22.5% Legacy Key, 22.5% Origin Key, with a 10% bust as the house edge. Win a Legacy or Origin key and it announces server-wide. Claim one free spin every 24h with /keyspin free.',
       },
+      {
+        title: 'Legendary Lottery — a draw every 2 hours',
+        body:
+          'Buy one ticket per draw with /lottery legend buy for 500,000 coins and stay online. One online ticket holder is drawn and has a 50% chance that a Tier 1 or 2 legendary (Lv 65–80) appears next to them; only they can battle or catch it for 10 minutes. With fewer than 4 tickets, everyone gets their coins back. If you can’t receive it where you are, use /lottery legend claim later.',
+      },
     ],
     commands: [
       { cmd: '/casino', desc: 'Open the casino hub (all five games)' },
+      { cmd: '/lottery legend', desc: 'Legendary Lottery — 500,000 coins a ticket, a draw every 2 hours (add buy, claim or history)' },
       { cmd: '/coinflip <amount> <player>', desc: 'Challenge a player to a coinflip (alias /cf)' },
       { cmd: '/dice <high|low> <amount>', desc: 'Bet high or low on a d100 roll' },
       { cmd: '/bj <bet>', desc: 'Play blackjack against the dealer (hit / stand / double)' },
@@ -1415,6 +1421,7 @@ const COMMANDS = [
       { cmd: '/fish wormhole', desc: 'Current or next Mystery Wormhole — biome, featured legend, odds' },
       { cmd: '/fish top', desc: 'Fishing leaderboards (value, biggest, count)' },
       { cmd: '/casino', desc: 'Casino hub' },
+      { cmd: '/lottery legend', desc: 'Legendary Lottery — a draw every 2 hours for a Tier 1 or 2 legendary (add buy, claim or history)' },
       { cmd: '/coinflip <amount> <player>', desc: 'PvP coinflip wager (alias /cf)' },
       { cmd: '/dice <high|low> <amount>', desc: 'Bet high or low on a d100 roll' },
       { cmd: '/bj <bet>', desc: 'Blackjack against the dealer' },
@@ -1464,8 +1471,9 @@ const COMMANDS = [
       { cmd: '/playtime check <player>', desc: 'Anyone\'s active playtime (AFK stripped out) and account age — also works offline' },
       { cmd: '/marry <player>', desc: 'Propose to another player — /marry accept|deny|status, and /divorce' },
       { cmd: '/bars', desc: 'Hide or show the bars at the top of your screen (Legend Hunt, mail, tutorial, Global Energy, raid, catch combo) — saved for next time' },
+      { cmd: '/bars hide raidchat', desc: 'Hide the repeating raid lines in chat (next raid, time and HP) — /bars show raidchat brings them back' },
       { cmd: '/tiers', desc: 'Link to the Legendaries by Tier list' },
-      { cmd: '/solstice', desc: 'Solstice Convergence (until Jan 1) — your daily tasks; also /solstice shop, seal, top, charters and abandon (set a task aside, once a day)' },
+      { cmd: '/solstice', desc: 'Solstice Convergence (until Jan 1) — your daily tasks; also /solstice info (event guide), shop, seal, top, charters and abandon (set a task aside, once a day)' },
       { cmd: '/tempfly', desc: 'Free flight for everyone until February 1 — on/off; /tempfly time shows how long is left' },
       { cmd: '/restart', desc: 'When the next server restart is (daily at 8:10 AM and 8:10 PM GMT+8)' },
       { cmd: '/wheel', desc: '12 Days of Christmas prize wheel (finished December 25) — the prizes and winners' },
@@ -1561,9 +1569,15 @@ const GUIDE = [
 // =====================================================================
 const NEWS = [
   {
+    tag: 'Update',
+    title: 'The Legendary Lottery opens, and job quests can be dropped',
+    body: 'From the server restart on <strong>December 29, 8:11 AM GMT+8</strong>: buy a ticket with <code>/lottery legend</code> for a chance at a Tier 1 or 2 legendary every <strong>2 hours</strong>, drop a job quest you don’t want, and hide the repeating raid lines in chat. Size hunts now also go by the <strong>letter on your screen</strong>.',
+    link: 'patchnotes.html',
+  },
+  {
     tag: 'Event',
-    title: 'The Solstice Seal is halfway, and Blizzard Surge is on this weekend',
-    body: 'The server has passed <strong>50%</strong> of the <strong>Solstice Seal</strong>; the Solstice runs until <strong>Jan 1, 8:00 AM GMT+8</strong>. <strong>Blizzard Surge</strong> doubles Global Energy until <strong>Monday, December 28, 12:00 AM GMT+8</strong>, then again from <strong>December 31</strong> to <strong>January 2, 12:00 AM GMT+8</strong>. The 12 Days of Christmas wheel is finished: congratulations to all the winners!',
+    title: 'The Solstice Seal is past 60%, and Blizzard Surge returns December 31',
+    body: 'The <strong>Solstice</strong> runs until <strong>January 1, 8:00 AM GMT+8</strong>, so spend your Aurora Shards in <code>/solstice shop</code> before then. New to it? <code>/solstice info</code> explains the whole event. <strong>Blizzard Surge</strong> doubles Global Energy again from <strong>December 31</strong> until <strong>January 2, 12:00 AM GMT+8</strong>.',
     link: 'patchnotes.html',
   },
   {
@@ -1699,6 +1713,26 @@ const NEWS = [
 //  newest first. `type` per change is one of: new | improved | fixed.
 // =====================================================================
 const PATCHNOTES = [
+  {
+    date: '2026-12-29',
+    tag: 'Update',
+    title: 'The Legendary Lottery, job quests you can drop, event prizes that stay yours, and size hunts by letter',
+    changes: [
+      { type: 'new', text: '⏰ <strong>When:</strong> items marked <strong>(after restart)</strong> start with the server restart on <strong>December 29, 8:11 AM GMT+8</strong>. Everything else already works.' },
+      { type: 'new', text: '🎟️ <strong>Legendary Lottery (after restart).</strong> There’s a draw every <strong>2 hours</strong>. Buy a ticket with <code>/lottery legend buy</code> for <strong>500,000 coins</strong>, one per player per draw. One ticket holder who is <strong>online</strong> is drawn, and has a <strong>50% chance</strong> that a Tier 1 or 2 legendary (Lv 65–80) appears next to them. For 10 minutes, only the winner can battle or catch it. With <strong>fewer than 4 tickets</strong>, everyone gets their coins back; otherwise the coins are gone, win or lose (vj).' },
+      { type: 'new', text: '🎁 <strong>Won the lottery at a bad moment?</strong> If you’re at spawn, in Area Zero, the Warzone, a dungeon or a battle, your prize waits until you use <code>/lottery legend claim</code>. <code>/lottery legend history</code> shows past draws. The daily <code>/lottery</code> hasn’t changed.' },
+      { type: 'new', text: '🗑️ <strong>Drop a job quest you don’t want (after restart).</strong> The quest board at a job’s NPC has a <strong>Drop a quest</strong> button: click it, then click the quest twice. You lose its progress and anything you already handed in, and your daily quest limit stays the same. Finished quests can’t be dropped, only claimed (fgp55).' },
+      { type: 'new', text: '🔕 <strong>Hide raid chat (after restart).</strong> <code>/bars hide raidchat</code> hides the “next raid in” and time/HP lines for you. You still see when a raid boss appears and when it’s beaten. <code>/bars show raidchat</code> brings the lines back (shimmy_sam).' },
+      { type: 'new', text: '❄️ <strong><code>/solstice info</code></strong> explains the whole Solstice event: tasks, Charters, Santa, the Whispering Woods, the Seal and the shop (._callmeatom_.).' },
+      { type: 'improved', text: '🔒 <strong>Event prizes belong to whoever got them (after restart).</strong> Legendary Cores and SolForge, Arctis and Nexus keys from giveaways, the advent calendar and events now say “Bound to” and your name, and only you can use them. <strong>Don’t buy a bound one from another player: it won’t work for you.</strong> Copies you earn or buy yourself are still tradeable, and so is everything you already have. Keys and Cores from the Yule Shop count as event prizes (shimmy_sam).' },
+      { type: 'improved', text: '📖 <strong>Clearer spawns in <code>/pwiki</code> (after restart).</strong> Biomes are now listed under their rarity, each in its own colour, so you can see where a Pokémon is common and where it’s rare (shimmy_sam).' },
+      { type: 'improved', text: '🌌 <strong>Arceus no longer spawns in the wild in the End (after restart).</strong> You can still get it from Legendary Cores and Global Energy.' },
+      { type: 'improved', text: '🧹 <strong>Less clutter on the ground.</strong> Dropped Elemental Essences and Pokémon eggs disappear after a while again, and dropped Poké Balls are removed by the regular item clear, except Master Balls and Ancient Origin Balls. Pick up what you want to keep.' },
+      { type: 'fixed', text: '📏 <strong>Size hunts now go by the letter on your screen.</strong> <strong>XS and S</strong> count as Small or Tiny, and <strong>L and XL</strong> count as Big or bigger. Everything that counted before still counts, and <code>/hunt size</code> shows the letter too (samhopkins, ana0.o).' },
+      { type: 'fixed', text: '🧪 <strong>The Restoration Tank no longer eats special items.</strong> It now refuses Legendary Cores, crate keys and other custom items instead of using them up (shimmy_sam, thegamerocker).' },
+      { type: 'fixed', text: '👋 <strong>New players:</strong> the tutorial now waits until you’ve used <code>/register</code> or <code>/login</code>, and tells you which one you need.' },
+    ],
+  },
   {
     date: '2026-12-25',
     tag: 'Update',

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T21:42:03.906Z",
+  "generatedAt": "2026-12-28T03:55:57.566Z",
   "count": 43,
   "mods": [
     {
@@ -150,7 +150,7 @@
     {
       "repo": "asc-essentials",
       "name": "CobbleAsia Essentials",
-      "version": "10.114.0"
+      "version": "10.115.0"
     },
     {
       "repo": "asc-forge",

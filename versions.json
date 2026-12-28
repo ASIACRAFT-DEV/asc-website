@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T03:55:57.566Z",
+  "generatedAt": "2026-12-28T15:08:05.032Z",
   "count": 43,
   "mods": [
     {
@@ -45,7 +45,7 @@
     {
       "repo": "asc-events",
       "name": "ASC Events",
-      "version": "1.9.1"
+      "version": "1.10.0"
     },
     {
       "repo": "asc-fishing",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T15:08:05.032Z",
+  "generatedAt": "2026-12-29T01:22:35.064Z",
   "count": 43,
   "mods": [
     {
@@ -45,7 +45,7 @@
     {
       "repo": "asc-events",
       "name": "ASC Events",
-      "version": "1.10.0"
+      "version": "1.11.0"
     },
     {
       "repo": "asc-fishing",
@@ -60,7 +60,7 @@
     {
       "repo": "asc-jobs",
       "name": "ASC Jobs",
-      "version": "2.24.0"
+      "version": "2.25.0"
     },
     {
       "repo": "asc-legendspawns",
@@ -140,7 +140,7 @@
     {
       "repo": "asc-crates",
       "name": "CobbleAsia Crates",
-      "version": "2.94.0"
+      "version": "2.95.0"
     },
     {
       "repo": "asc-dungeons",
@@ -150,7 +150,7 @@
     {
       "repo": "asc-essentials",
       "name": "CobbleAsia Essentials",
-      "version": "10.115.0"
+      "version": "10.116.0"
     },
     {
       "repo": "asc-forge",
@@ -185,7 +185,7 @@
     {
       "repo": "asc-pokewiki",
       "name": "CobbleAsia PokéWiki",
-      "version": "1.22.3"
+      "version": "1.23.0"
     },
     {
       "repo": "asc-pvp",
@@ -195,7 +195,7 @@
     {
       "repo": "asc-raidboss",
       "name": "CobbleAsia Raid Boss",
-      "version": "4.80.0"
+      "version": "4.81.0"
     },
     {
       "repo": "asc-ranks",

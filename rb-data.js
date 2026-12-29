@@ -407,11 +407,11 @@ const FEATURES = {
     "how": [
       {
         "title": "Know the regions",
-        "body": "Monster levels by region: Cyrandel 1–10, Briar Glen 8–18, Elderwood 12–25, Dusthaven 18–30, Frostfall 25–40, Havenport 35–50, Verdant Oasis 45–60, Stonehelm 55–70."
+        "body": "Monster levels by region: Cyrandel 1–10, Briar Glen 8–18, Elderwood 12–25, Dusthaven 18–30, Frostfall 25–40, Havenport 35–50, Verdant Oasis 45–60, Stonehelm 50–65."
       },
       {
         "title": "Reach the level",
-        "body": "You can't walk or travel into a region below its opening level: Briar Glen 7, Elderwood 12, Dusthaven 18, Frostfall 25, Havenport 35, Verdant Oasis 45, Stonehelm 55."
+        "body": "You can't walk or travel into a region below its opening level: Briar Glen 7, Elderwood 12, Dusthaven 18, Frostfall 25, Havenport 35, Verdant Oasis 45, Stonehelm 47."
       },
       {
         "title": "Read the zones",

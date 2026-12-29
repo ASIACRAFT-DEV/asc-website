@@ -1332,6 +1332,33 @@ const NEWS = [
 
 const PATCHNOTES = [
   {
+    "date": "2026-12-30",
+    "tag": "Update",
+    "title": "Pinned minimap and daily power ranking",
+    "changes": [
+      {
+        "type": "new",
+        "text": "<strong>From the next restart.</strong> Everything in this update arrives with the next server restart, normally 8:10 AM (UTC+8) on December 30."
+      },
+      {
+        "type": "new",
+        "text": "<strong>Pinned minimap.</strong> Version 0.3.4 of our GUI mod shows a minimap under your quest list, with towns, gates, camps, world bosses, your party and your quest target. Press I to pin or unpin it, and [ and ] to zoom. The update is optional: get it on CurseForge under RuneBlock GUI, or from <a href=\"https://github.com/ASIACRAFT-DEV/runeblock-client/releases/tag/v0.3.4\">our GitHub</a>."
+      },
+      {
+        "type": "improved",
+        "text": "<strong>Map arrow.</strong> The arrow that shows you on the map is easier to read."
+      },
+      {
+        "type": "new",
+        "text": "<strong>Daily Power Ranking.</strong> When you log in, you see yesterday's top 3 players by Power. The first ranking shows from 8:00 AM (UTC+8) on December 31. First place wins 1,000 Gold and 5 Ember Cores, second 600 and 3, third 400 and 2."
+      },
+      {
+        "type": "improved",
+        "text": "<strong>Ember Cores from dungeons.</strong> Every clear gives Ember Cores: Redrock Bandit Canyon 1, Rimehold Crypt 2, Drowned Grotto 3."
+      }
+    ]
+  },
+  {
     "date": "2026-12-29",
     "tag": "Update",
     "title": "A faster start and hired heroes",

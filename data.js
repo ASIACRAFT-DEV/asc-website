@@ -1336,7 +1336,7 @@ const COMMANDS = [
     items: [
       { cmd: '/register <password>', desc: 'Register your account on first join (offline-mode auth)' },
       { cmd: '/login <password>', desc: 'Log in when you join' },
-      { cmd: '/quest', desc: 'Your Starter Questline — nine steps that walk you through the server (alias /starter)' },
+      { cmd: '/quest', desc: 'Your Starter Questline — 15 short quests that walk you through the server (alias /starter)' },
       { cmd: '/spawn', desc: 'Teleport to Dragonforstborn, the Season 2 spawn city' },
       { cmd: '/hub', desc: 'Teleport to the old lobby hub' },
       { cmd: '/sethome <name>', desc: 'Set a home you can teleport back to' },
@@ -1523,7 +1523,7 @@ const GUIDE = [
   {
     title: 'Follow the Starter Questline',
     body:
-      'Season 2 starts you on a nine-step questline that teaches the server by making you play it — craft a Poké Ball, catch something, spend your first <b>Orb</b> on the Starter Banner for a guaranteed Pikachu, claim some land, take a job, collect a paycheck and buy something. Open it any time with <code>/quest</code>. It never blocks you from doing anything else, so veterans can blitz it.',
+      'Season 2 starts you on 15 short quests that teach the server by making you play it: pick a starter, catch your first Pokémon, take a job, claim some land (at least <b>10×10</b> blocks), set a home, collect your first paycheck and spend your first <b>Orb</b> on the Starter Banner. Open it any time with <code>/quest</code>. It never blocks you from doing anything else, so veterans can blitz it.',
     cmds: ['/quest'],
   },
   {
@@ -1568,6 +1568,12 @@ const GUIDE = [
 //  SERVER NEWS (landing hub). Newest first. Link points to a feature page.
 // =====================================================================
 const NEWS = [
+  {
+    tag: 'Update',
+    title: 'An easier start for new players',
+    body: 'From the server restart on <strong>December 29, 8:11 PM GMT+8</strong>: the tutorial helps you <strong>catch your first Pokémon</strong> right after your starter, shows the size of your land while you claim it, and every job has a short <strong>First Job</strong> quest that pays 50,000 coins.',
+    link: 'patchnotes.html',
+  },
   {
     tag: 'Update',
     title: 'The Legendary Lottery opens, and job quests can be dropped',
@@ -1713,6 +1719,18 @@ const NEWS = [
 //  newest first. `type` per change is one of: new | improved | fixed.
 // =====================================================================
 const PATCHNOTES = [
+  {
+    date: '2026-12-29',
+    tag: 'Update',
+    title: 'An easier start for new players: a first catch, clearer claiming and a short First Job',
+    changes: [
+      { type: 'new', text: '⏰ <strong>When:</strong> all of this starts with the server restart on <strong>December 29, 8:11 PM GMT+8</strong>.' },
+      { type: 'new', text: '🔴 <strong>Catch your first Pokémon.</strong> Right after you pick your starter, the guide gives you <strong>5 Poké Balls</strong> and a wild Pokémon appears near you. Any catch counts. If you haven’t caught one after 5 minutes, the tutorial moves on.' },
+      { type: 'new', text: '💼 <strong>First Job quests.</strong> Every job has one short quest at the top of its board, such as breaking 12 logs or catching 2 Pokémon. It pays <strong>50,000 coins</strong>. You get one per account, and only if you’ve never been paid for a job quest.' },
+      { type: 'improved', text: '🏡 <strong>Claiming land is easier to follow.</strong> The claim quest now lists each step. While you pick the second corner, the line above your hotbar shows the size and whether it’s too small, too big or fits. A claim needs at least <strong>10×10</strong> blocks, and your first 500 claim blocks cover about <strong>22×22</strong>.' },
+      { type: 'improved', text: '📜 <strong>Already in the tutorial?</strong> You stay on the quest you were on. The tutorial now has 15 quests.' },
+    ],
+  },
   {
     date: '2026-12-29',
     tag: 'Update',

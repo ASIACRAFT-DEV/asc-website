@@ -1207,7 +1207,7 @@ const FEATURES = {
       {
         title: 'Legendary Lottery — a draw every 2 hours',
         body:
-          'Buy one ticket per draw with /lottery legend buy for 500,000 coins and stay online. One online ticket holder is drawn and has a 50% chance that a Tier 1 or 2 legendary (Lv 65–80) appears next to them; only they can battle or catch it for 10 minutes. With fewer than 4 tickets, everyone gets their coins back. If you can’t receive it where you are, use /lottery legend claim later.',
+          'Buy one ticket per draw with /lottery legend buy for 500,000 coins and stay online. One online ticket holder is drawn and has a 50% chance that a Tier 1 or 2 legendary (Lv 65–80) appears next to them; only they can battle or catch it for 10 minutes. With fewer than 4 tickets, or if no ticket holder is online, all tickets stay in for the next draw. If you can’t receive it where you are, use /lottery legend claim later.',
       },
     ],
     commands: [

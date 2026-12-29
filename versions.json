@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T14:14:50.695Z",
+  "generatedAt": "2026-12-29T22:56:54.732Z",
   "count": 43,
   "mods": [
     {
@@ -130,7 +130,7 @@
     {
       "repo": "asc-clientui",
       "name": "CobbleAsia Client UI",
-      "version": "1.27.0"
+      "version": "1.28.0"
     },
     {
       "repo": "asc-cosmetics",
@@ -150,7 +150,7 @@
     {
       "repo": "asc-essentials",
       "name": "CobbleAsia Essentials",
-      "version": "10.119.0"
+      "version": "10.120.0"
     },
     {
       "repo": "asc-forge",

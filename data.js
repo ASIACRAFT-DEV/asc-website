@@ -1570,6 +1570,12 @@ const GUIDE = [
 const NEWS = [
   {
     tag: 'Update',
+    title: 'The Tutorial NPC keeps your progress',
+    body: 'From the server restart on <strong>December 30, 8:11 AM GMT+8</strong>, clicking the TUTORIAL NPC shows the quest you’re on instead of sending you back to quest 1. Also new: Legendary Cores show the <strong>real chance</strong> of each Pokémon.',
+    link: 'patchnotes.html',
+  },
+  {
+    tag: 'Update',
     title: 'An easier start for new players',
     body: 'From the server restart on <strong>December 29, 8:11 PM GMT+8</strong>: the tutorial helps you <strong>catch your first Pokémon</strong> right after your starter, shows the size of your land while you claim it, and every job has a short <strong>First Job</strong> quest that pays 50,000 coins.',
     link: 'patchnotes.html',
@@ -1719,6 +1725,16 @@ const NEWS = [
 //  newest first. `type` per change is one of: new | improved | fixed.
 // =====================================================================
 const PATCHNOTES = [
+  {
+    date: '2026-12-29',
+    tag: 'Update',
+    title: 'The Tutorial NPC keeps your progress, and Legendary Cores show their real chances',
+    changes: [
+      { type: 'fixed', text: '📜 <strong>The TUTORIAL NPC no longer restarts your tutorial.</strong> Clicking it at spawn in the middle of the tutorial put you back on quest 1. From the server restart on <strong>December 30, 8:11 AM GMT+8</strong>, it shows the quest you’re on and you keep your progress. <strong>Until then, please don’t click it while you’re doing the tutorial.</strong> <code>/quest</code> shows your quests at any time.' },
+      { type: 'new', text: '🎲 <strong>Legendary Cores show their real chances.</strong> The Core screen now shows how likely each Pokémon is if you pick its tier where you’re standing. The odds themselves haven’t changed. Already live.' },
+      { type: 'improved', text: '🎟️ <strong>Legendary Lottery tickets stay in.</strong> If a draw has fewer than 4 tickets, or no ticket holder is online, your ticket counts for the next draw instead of being refunded. You still need to be online to win. Already live (vj).' },
+    ],
+  },
   {
     date: '2026-12-29',
     tag: 'Update',

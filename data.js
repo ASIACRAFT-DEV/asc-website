@@ -1726,6 +1726,20 @@ const NEWS = [
 // =====================================================================
 const PATCHNOTES = [
   {
+    date: '2026-12-30',
+    tag: 'Update',
+    title: 'Pack 2.3.3: Slots, Roulette and Baccarat get animated tables',
+    changes: [
+      { type: 'new', text: '⏰ <strong>When:</strong> the tables start with the server restart on <strong>December 30, 8:11 AM GMT+8</strong>. You can update to 2.3.3 before that; until the restart you still see the chest menus.' },
+      { type: 'new', text: '🎰 <strong>Slots.</strong> The reels roll, winning lines light up, free spins get their own show, and the pay table is right next to the reels. The space bar spins.' },
+      { type: 'new', text: '🎡 <strong>Roulette.</strong> A spinning wheel with a ball, and you put your chips on the table. Left-click adds a chip, right-click takes one off, shift-click clears the spot.' },
+      { type: 'new', text: '🃏 <strong>Baccarat.</strong> Cards are dealt and flipped one by one.' },
+      { type: 'improved', text: '⚖️ <strong>The odds, payouts and limits are the same as before.</strong> If you close the table in the middle of a round, you still get what you won.' },
+      { type: 'improved', text: '📦 <strong>How to update to 2.3.3:</strong> close your launcher and run the <strong>CobbleAsia Installer</strong> again, or get the new pack from <strong>Modrinth</strong> or the manual download on <strong>GitHub</strong>. The <strong>CurseForge</strong> pack is waiting for approval, so the app may still show 2.3.2 for now. You can still join on 2.3.2, with the chest menus.' },
+      { type: 'fixed', text: '✨ <strong>No more false “slipped away” messages.</strong> A summoned Legendary with a hyphen or a space in its name, like Chien-Pao, could be announced as gone after someone had already caught it. Fixed after the same restart (n.gatare).' },
+    ],
+  },
+  {
     date: '2026-12-29',
     tag: 'Update',
     title: 'The Tutorial NPC keeps your progress, and Legendary Cores show their real chances',

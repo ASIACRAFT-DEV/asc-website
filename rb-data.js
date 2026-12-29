@@ -1334,7 +1334,7 @@ const PATCHNOTES = [
   {
     "date": "2026-12-29",
     "tag": "Update",
-    "title": "Catch up faster",
+    "title": "A faster start and hired heroes",
     "changes": [
       {
         "type": "improved",
@@ -1342,7 +1342,110 @@ const PATCHNOTES = [
       },
       {
         "type": "improved",
-        "text": "<strong>Joined on December 28?</strong> You move up too. XP saved at your old level cap is paid out when you log in."
+        "text": "<strong>Already playing?</strong> If you joined on December 28, you move up too, and XP saved at your old level cap is paid out when you log in. If you started on December 27, your days stay the same."
+      },
+      {
+        "type": "new",
+        "text": "<strong>A boss in your first quest.</strong> Beat the Briar-Back Matriarch on the road outside Cyrandel and take a weapon made for your class."
+      },
+      {
+        "type": "new",
+        "text": "<strong>Hired heroes.</strong> Type /dungeon hire before you enter the Mossgrave Cellars. Bram holds the monsters and Ilse heals. They fight at half a player's strength and take no loot. Your first hire each day is free, then each hero costs 60 Gold per run."
+      },
+      {
+        "type": "new",
+        "text": "<strong>Party bonus.</strong> Every other real player in your dungeon party gives you +10% Souls and XP for the clear."
+      },
+      {
+        "type": "improved",
+        "text": "<strong>Shorter Act 1 quests.</strong> Fewer steps that only open a menu, less walking back to Pell, and new fights on the way."
+      },
+      {
+        "type": "improved",
+        "text": "<strong>First Mossgrave run.</strong> If you lose your very first run, you're back at the entrance with full health and a free key."
+      },
+      {
+        "type": "improved",
+        "text": "<strong>Steel armour from level 3.</strong> The Steel Visor, Steelguard, Steel Legguards and Steelwalkers can be worn two levels earlier, with the same stats."
+      },
+      {
+        "type": "new",
+        "text": "<strong>Timers and your next goal.</strong> Timed effects show in the top left with the time they have left. A line under your quest tracker names your next big goal."
+      },
+      {
+        "type": "improved",
+        "text": "<strong>Tutorial.</strong> Every stop moves on by itself after a short while, so you can't get stuck."
+      },
+      {
+        "type": "fixed",
+        "text": "<strong>Fixes.</strong> Archers see their skill combos the way they click them with a bow. Right-clicking an NPC no longer puts on the armour you are holding. NPC talks name the right keys."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "tag": "Update",
+    "title": "Opening weekend",
+    "changes": [
+      {
+        "type": "new",
+        "text": "<strong>Waypoint Crystals.</strong> Every town's travel gate has a big crystal. Step under it to travel. It stays grey until you walk up to it for the first time."
+      },
+      {
+        "type": "new",
+        "text": "<strong>NPC talk window.</strong> Talks open in their own window with the NPC's portrait. Right-click to go on or pick the marked answer, use the mouse wheel to move the mark, or press a number key."
+      },
+      {
+        "type": "new",
+        "text": "<strong>Create your character.</strong> New characters pick a name, one of five races, a look and a class, and arrive next to Pell."
+      },
+      {
+        "type": "new",
+        "text": "<strong>Daily and weekly quests.</strong> Elder Wren opens them early in Act 2. /dailies shows 3 a day and 3 a week."
+      },
+      {
+        "type": "new",
+        "text": "<strong>Your first pet.</strong> Edda Pike gives you a Pet Egg in Act 2. Finishing all three weekly quests gives you another."
+      },
+      {
+        "type": "new",
+        "text": "<strong>Town Collection and titles.</strong> Every town has a tool and a hat to earn, looks only. /collection shows all 16, and /titles shows the titles you earned."
+      },
+      {
+        "type": "improved",
+        "text": "<strong>Dungeons.</strong> All 8 dungeons have a new layout and new kinds of rooms, and a Rest Shrine before every boss. Keys work from anywhere in your bag."
+      },
+      {
+        "type": "new",
+        "text": "<strong>Find a party.</strong> Walk up to a dungeon Warden and click [Find a party] in the chat, or type /lfp dungeon."
+      },
+      {
+        "type": "improved",
+        "text": "<strong>No more lost items.</strong> When your bag is full, quest rewards, forged gear and rare monster drops wait in /mail."
+      },
+      {
+        "type": "new",
+        "text": "<strong>/settings and /uses.</strong> /settings puts music, damage numbers, auto-attack, skill keys and more on one page. /uses shows what a Blacksmith makes from the material you hold."
+      },
+      {
+        "type": "improved",
+        "text": "<strong>New menus.</strong> The Blacksmith, Mount Stable, Market, Gemsmith, Item Revealer, Alchemist, Mail, Trade, Daily Quests and Pets have a new look. Every button is where it was. The Codex has a Dungeons page."
+      },
+      {
+        "type": "improved",
+        "text": "<strong>Tougher monsters.</strong> Monsters from Elderwood onwards have more health. World bosses have levels from 20 to 70 and more health. Azkharoth has a new model in both of her forms."
+      },
+      {
+        "type": "new",
+        "text": "<strong>Gear.</strong> Monsters drop Accessory Caskets, the Blacksmith can forge Legendary gear with materials from world bosses, and four dungeons drop their own named gear. Rune Dice, which reroll a piece of gear, come from the harder dungeons and the two strongest world bosses."
+      },
+      {
+        "type": "improved",
+        "text": "<strong>Balance.</strong> Health Regen now counts per 4 seconds: a little faster on gear, slower in the skill tree."
+      },
+      {
+        "type": "fixed",
+        "text": "<strong>Fixes.</strong> Textures that fail to download are tried again, also from a second address. Slow connections get 90 seconds instead of 30. The runaway foals in Act 1 are really there now. Crops can't be trampled any more."
       }
     ]
   },

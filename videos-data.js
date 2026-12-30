@@ -1,5 +1,6 @@
 // Written by scripts/sync-videos.mjs from youtube.com/@cobbleasia. Do not edit by hand.
 const VIDEOS = [
+  {"id":"NmE_suMfc0M","title":"Everybody takes it easy... I grind ladder | Cobblemon","date":"2026-12-30","short":true,"game":"cobblemon"},
   {"id":"O3hKRUuotBM","title":"My pet is killing the boss. I'm typing. | RuneBlock Minecraft MMO","date":"2026-12-30","short":true,"game":"runeblock"},
   {"id":"ew5RoU0LL7g","title":"One Friend Wants PvP, The Other Wants MONEY!","date":"2026-12-29","short":true,"game":"cobblemon"},
   {"id":"jRkD-SopZMM","title":"I died alone in this dungeon. So I hired a tank and a healer.","date":"2026-12-29","short":true,"game":"runeblock"},

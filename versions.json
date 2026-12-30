@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T22:56:54.732Z",
+  "generatedAt": "2026-12-30T04:12:07.247Z",
   "count": 43,
   "mods": [
     {
@@ -55,7 +55,7 @@
     {
       "repo": "asc-gyms",
       "name": "ASC Gyms",
-      "version": "2.35.7"
+      "version": "2.35.8"
     },
     {
       "repo": "asc-jobs",

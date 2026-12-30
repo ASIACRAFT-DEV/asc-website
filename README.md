@@ -14,6 +14,8 @@ build step, `scripts/build-static.mjs`, for search engines and link previews (se
 | `data.js` | **All content lives here** — `FEATURES` (per-feature pages), `MODS`, `SERVER` (ip/discord). |
 | `app.js` | Shared behaviour: Discord links, copy buttons, scroll reveal, landing render. |
 | `feature.js` | Renders the feature detail page from `data.js`. |
+| `videos.html` / `rb-videos.html` | Every video from youtube.com/@cobbleasia, own game first; drawn by `videos.js`. |
+| `videos-data.js` | The video list. Written by `scripts/sync-videos.mjs` (every 6 hours with the version sync), not by hand. |
 | `styles.css` | SolForge "Season of the First Sun" theme. |
 | `.nojekyll` | Tells Pages to serve files as-is (skip Jekyll). |
 | `.github/workflows/deploy.yml` | Auto-deploy to Pages. |

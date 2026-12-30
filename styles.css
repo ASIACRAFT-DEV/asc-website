@@ -716,7 +716,7 @@ a.credit-row:hover .credit-link { color: var(--gold-deep); }
 }
 
 /* tablet / phone: collapse nav into a hamburger dropdown */
-@media (max-width: 760px) {
+@media (max-width: 980px) {
   .nav-toggle { display: flex; }
   .nav-inner { position: relative; }
   .nav-links {
@@ -727,7 +727,7 @@ a.credit-row:hover .credit-link { color: var(--gold-deep); }
     padding: 6px 0; max-height: 0; overflow: hidden;
     opacity: 0; pointer-events: none; transition: max-height .25s ease, opacity .2s ease;
   }
-  .nav-links.open { max-height: 80vh; opacity: 1; pointer-events: auto; }
+  .nav-links.open { max-height: 80vh; overflow-y: auto; opacity: 1; pointer-events: auto; }
   .nav-links a { padding: 14px 24px; font-size: 16px; border-bottom: 1px solid var(--line); }
   .nav-links a:last-child { border-bottom: 0; }
   .nav-cta { margin: 10px 24px 8px; text-align: center; border-radius: 8px; }
@@ -910,7 +910,7 @@ a.credit-row:hover .credit-link { color: var(--gold-deep); }
 /* =====================================================================
    RuneBlock: the same components as Cobble Asia in violet and gold.
    ===================================================================== */
-@media (min-width: 761px) { .nav-links { gap: clamp(10px, 1.4vw, 22px); } .nav-links a { font-size: 14px; } }
+@media (min-width: 981px) { .nav-links { gap: clamp(10px, 1.4vw, 22px); } .nav-links a { font-size: 14px; } }
 .nav-links a.nav-rb { color: var(--gold-deep); }
 .vote-soon-note { max-width: 620px; margin: 0 auto 26px; color: var(--ink-2); font-size: 15px; text-align: center; }
 .vote-card-soon { cursor: default; opacity: .72; }
@@ -1015,3 +1015,25 @@ a.credit-row:hover .credit-link { color: var(--gold-deep); }
 @keyframes rb-music-beat { 50% { transform: translateY(-3px); } }
 @media (prefers-reduced-motion: reduce) { .rb-music.on > span:first-child { animation: none; } }
 @media print { .rb-music { display: none; } }
+
+/* Videos (videos.js): pages and the row on both home pages */
+.vid-game + .vid-game { margin-top: 72px; padding-top: 56px; border-top: 1px solid var(--line); }
+.vid-head { color: var(--ink); font-size: clamp(26px, 3.4vw, 36px); margin-bottom: 24px; }
+.vid-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px 18px; max-width: var(--maxw); margin: 0 auto; }
+.vid-grid-long { grid-template-columns: minmax(0, 1fr); max-width: none; margin-bottom: 36px; }
+.vid-frame { position: relative; aspect-ratio: 16 / 9; overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius); background: #000; }
+.vid-short .vid-frame { aspect-ratio: 9 / 16; }
+.vid-frame iframe, .vid-play { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.vid-play { padding: 0; background: #000; cursor: pointer; }
+.vid-play img { display: block; width: 100%; height: 100%; object-fit: cover; transition: opacity .2s; }
+.vid-play:hover img { opacity: .85; }
+.vid-play:focus-visible { outline: 3px solid var(--gold-deep); outline-offset: -3px; }
+.vid-play span {
+  position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 58px; height: 58px; border-radius: 50%;
+  display: grid; place-items: center; padding-left: 4px; font-size: 22px; color: #fff; background: rgba(0, 0, 0, .65); border: 2px solid rgba(255, 255, 255, .8);
+}
+.vid h3 { margin-top: 12px; font-family: var(--font-body); font-size: 16px; font-weight: 700; line-height: 1.35; overflow-wrap: anywhere; }
+.vid h3 a { color: var(--ink); text-decoration: none; }
+.vid h3 a:hover { color: var(--gold-deep); text-decoration: underline; }
+.vid p { margin-top: 4px; color: var(--ink-3); font-size: 14px; }
+@media (max-width: 860px) { .vid-grid:not(.vid-grid-long) { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 14px; } }

@@ -40,17 +40,22 @@ jobs:
           GH_TOKEN: ${{ secrets.MODS_READ_TOKEN }}
         run: node scripts/sync-versions.mjs
 
+      # New uploads on the YouTube channel. Leaves the file alone if YouTube does not answer.
+      - name: Update the video list
+        continue-on-error: true
+        run: node scripts/sync-videos.mjs
+
       - name: Commit if changed
         id: commit
         run: |
-          if git diff --quiet -- versions.json; then
-            echo "No version changes."
+          if git diff --quiet -- versions.json videos-data.js; then
+            echo "No version or video changes."
             echo "changed=false" >> "$GITHUB_OUTPUT"
           else
             git config user.name "asc-version-bot"
             git config user.email "github-actions[bot]@users.noreply.github.com"
-            git add versions.json
-            git commit -m "chore: sync live mod versions"
+            git add versions.json videos-data.js
+            git commit -m "chore: sync live mod versions and videos"
             git push
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi

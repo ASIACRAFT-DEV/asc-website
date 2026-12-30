@@ -10,7 +10,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
   <link rel="icon" type="image/png" href="assets/runeblock/favicon-64.png" />
   <link rel="apple-touch-icon" href="assets/runeblock/emblem-256.png" />
-  <link rel="stylesheet" href="styles.css?v=202612301035" />
+  <link rel="stylesheet" href="styles.css?v=202612302310" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -100,6 +100,7 @@
         <a href="rb-commands.html">Commands</a>
         <a href="rb-team.html">Team</a>
         <a href="rb-tutorial.html">Tutorial</a>
+        <a href="rb-videos.html">Videos</a>
         <a href="rb-patchnotes.html">Patch Notes</a>
         <a href="rb-vote.html">Vote</a>
         <a href="rb-rules.html">Rules</a>
@@ -206,6 +207,19 @@
           <img src="assets/runeblock/world/stonehelm.jpg" alt="Stonehelm on the new RuneBlock map" width="960" height="540" loading="lazy" />
           <figcaption><strong>Stonehelm</strong> <span>Level 50–65</span><p>White temples high in the mountains.</p></figcaption>
         </figure>
+      </div>
+    </section>
+
+    <!-- VIDEOS -->
+    <section id="videos" class="section" style="padding-top: 20px;">
+      <div class="section-head reveal">
+        <span class="section-tag">Videos</span>
+        <h2 class="section-title">Fresh from our channel</h2>
+      </div>
+      <div class="vid-grid reveal" id="video-preview" data-game="runeblock"><!-- injected by videos.js --></div>
+      <div class="cta-row center" style="margin-top: 32px;">
+        <a class="btn btn-ghost" href="rb-videos.html">Watch all videos →</a>
+        <a class="btn btn-ghost" href="https://www.youtube.com/@cobbleasia" target="_blank" rel="noopener">Subscribe on YouTube</a>
       </div>
     </section>
 
@@ -318,8 +332,10 @@
     <p class="footer-dim">Not affiliated with Mojang or Microsoft.</p>
   </footer>
 
-  <script src="rb-data.js?v=202612301035"></script>
-  <script src="app.js?v=202612301035"></script>
+  <script src="rb-data.js?v=202612302310"></script>
+  <script src="videos-data.js?v=202612302310"></script>
+  <script src="videos.js?v=202612302310"></script>
+  <script src="app.js?v=202612302310"></script>
   <script>
     // Trailer: YouTube loads only after the click, and the theme music stops for it.
     document.querySelector('.rb-trailer-play').addEventListener('click', function () {
@@ -334,6 +350,6 @@
       f.focus();
     });
   </script>
-  <script src="rb-music.js?v=202612301035"></script>
+  <script src="rb-music.js?v=202612302310"></script>
 </body>
 </html>

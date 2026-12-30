@@ -339,7 +339,7 @@ const FEATURES = {
     "category": "Adventure",
     "featured": true,
     "blurb": "Six Acts and 66 main quests lead you from Cyrandel across Shinkara.",
-    "intro": "The main story is told in Acts, each set in its own region. It starts by itself when you leave the tutorial island, and each Act leads into the next. Acts 1 to 3 are open from your first day, then one more Act opens every day.",
+    "intro": "The main story is told in Acts, each set in its own region. It starts by itself when you leave the tutorial island, and each Act leads into the next. Acts 1 to 4 are open from your first day, then one more Act opens every day.",
     "how": [
       {
         "title": "Act 1 · Cyrandel (levels 1–10)",
@@ -389,7 +389,7 @@ const FEATURES = {
       }
     ],
     "notes": [
-      "Acts 1 to 3 are open from your first day. After that, one more Act opens every day at 8:00 AM (UTC+8). Your level cap follows: level 25 on day 1, 30 on day 2, 40 on day 3 and 70 from day 4.",
+      "Acts 1 to 4 are open from your first day. After that, one more Act opens every day at 8:00 AM (UTC+8). Your level cap follows: level 30 on day 1, 40 on day 2 and 70 from day 3.",
       "You can start a quest from 3 levels below its level.",
       "Cyrandel has 8 side quests and Havenport has 6.",
       "More Acts arrive with new regions."
@@ -1269,7 +1269,7 @@ const GUIDE = [
   },
   {
     "title": "Start Act 1",
-    "body": "In Cyrandel the story starts by itself: <b>Pell</b> waits on the road outside the west gate. Acts 1 to 3 are open on your first day, and a new Act opens every day after that. Follow the arrow and the quest panel. Press <b>J</b> for your Quest Journal.",
+    "body": "In Cyrandel the story starts by itself: <b>Pell</b> waits on the road outside the west gate. Acts 1 to 4 are open on your first day, and a new Act opens every day after that. Follow the arrow and the quest panel. Press <b>J</b> for your Quest Journal.",
     "cmds": [
       "/track next",
       "/arcane journal"

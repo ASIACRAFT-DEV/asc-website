@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T23:06:10.536Z",
+  "generatedAt": "2026-12-31T04:22:52.641Z",
   "count": 43,
   "mods": [
     {
@@ -80,7 +80,7 @@
     {
       "repo": "asc-contracts",
       "name": "ASC Realm Contracts",
-      "version": "0.1.0"
+      "version": "1.0.0"
     },
     {
       "repo": "asc-survey",
@@ -120,7 +120,7 @@
     {
       "repo": "asc-breeding",
       "name": "CobbleAsia Breeding",
-      "version": "1.35.0"
+      "version": "1.36.0"
     },
     {
       "repo": "asc-chestshop",
@@ -150,7 +150,7 @@
     {
       "repo": "asc-essentials",
       "name": "CobbleAsia Essentials",
-      "version": "10.121.0"
+      "version": "10.122.0"
     },
     {
       "repo": "asc-forge",
@@ -195,7 +195,7 @@
     {
       "repo": "asc-raidboss",
       "name": "CobbleAsia Raid Boss",
-      "version": "4.81.0"
+      "version": "4.82.0"
     },
     {
       "repo": "asc-ranks",
@@ -205,7 +205,7 @@
     {
       "repo": "asc-safari",
       "name": "CobbleAsia Safari",
-      "version": "3.22.1"
+      "version": "3.23.0"
     },
     {
       "repo": "asc-transform",

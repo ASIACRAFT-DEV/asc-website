@@ -98,6 +98,19 @@
       </div>
     </section>
 
+    <!-- OFFICIAL TRAILER -->
+    <section id="trailer" class="section" style="padding-bottom: 0;">
+      <div class="guide-video rb-trailer" style="margin-bottom: 0;">
+        <div class="gv-head">Official trailer</div>
+        <div class="gv-frame">
+          <button type="button" class="rb-trailer-play" data-video="9E9lDTbz4mU" aria-label="Play the CobbleAsia official trailer">
+            <img src="assets/cobbleasia-trailer.jpg" alt="" width="1280" height="720" />
+            <span aria-hidden="true">▶</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
     <!-- SERVER NEWS -->
     <section id="news" class="section">
       <div class="section-head reveal">
@@ -241,5 +254,18 @@
   <script src="videos-data.js?v=202612302310"></script>
   <script src="videos.js?v=202612302310"></script>
   <script src="app.js?v=202612302310"></script>
+  <script>
+    // Trailer: YouTube loads only after the click.
+    document.querySelector('.rb-trailer-play').addEventListener('click', function () {
+      const f = document.createElement('iframe');
+      f.src = 'https://www.youtube-nocookie.com/embed/' + this.dataset.video + '?autoplay=1&rel=0';
+      f.title = 'CobbleAsia official trailer';
+      f.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+      f.referrerPolicy = 'strict-origin-when-cross-origin';
+      f.allowFullscreen = true;
+      this.replaceWith(f);
+      f.focus();
+    });
+  </script>
 </body>
 </html>

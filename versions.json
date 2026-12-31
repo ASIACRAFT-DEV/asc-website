@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T04:22:52.641Z",
+  "generatedAt": "2026-12-31T13:40:47.414Z",
   "count": 43,
   "mods": [
     {
@@ -130,7 +130,7 @@
     {
       "repo": "asc-clientui",
       "name": "CobbleAsia Client UI",
-      "version": "1.28.0"
+      "version": "1.29.0"
     },
     {
       "repo": "asc-cosmetics",
@@ -150,7 +150,7 @@
     {
       "repo": "asc-essentials",
       "name": "CobbleAsia Essentials",
-      "version": "10.122.0"
+      "version": "10.123.0"
     },
     {
       "repo": "asc-forge",
@@ -190,7 +190,7 @@
     {
       "repo": "asc-pvp",
       "name": "CobbleAsia PvP",
-      "version": "2.84.0"
+      "version": "2.85.0"
     },
     {
       "repo": "asc-raidboss",

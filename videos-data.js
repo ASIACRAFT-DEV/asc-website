@@ -1,5 +1,6 @@
 // Written by scripts/sync-videos.mjs from youtube.com/@cobbleasia. Do not edit by hand.
 const VIDEOS = [
+  {"id":"9E9lDTbz4mU","title":"CobbleAsia Official Trailer | Cobblemon Server (Minecraft Java 1.21.1)","date":"2026-12-31","short":false,"game":"cobblemon"},
   {"id":"vZZHRrBWi5Q","title":"Nobody has beaten this boss. | RuneBlock Minecraft MMO","date":"2026-12-31","short":true,"game":"runeblock"},
   {"id":"NmE_suMfc0M","title":"Everybody takes it easy... I grind ladder | Cobblemon","date":"2026-12-30","short":true,"game":"cobblemon"},
   {"id":"O3hKRUuotBM","title":"My pet is killing the boss. I'm typing. | RuneBlock Minecraft MMO","date":"2026-12-30","short":true,"game":"runeblock"},

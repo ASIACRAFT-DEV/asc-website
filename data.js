@@ -1748,6 +1748,7 @@ const PATCHNOTES = [
       { type: 'new', text: '🔎 <strong>Good to know.</strong> Each Pokémon unlocks a spot for <strong>one player only</strong>, so before you trade for one, ask the owner to put it in their party and type <code>/collection show</code> with your name. Pokémon you’ve already traded away don’t count, and a Pokémon inside a fusion counts once you unfuse it.' },
       { type: 'improved', text: '📚 <strong><code>/pwiki</code> explains abilities.</strong> Every ability now has a sentence about what it does, Hidden Abilities too (shimmy_sam).' },
       { type: 'improved', text: '🛒 <strong>Search the shop right away.</strong> Type <code>/shop</code> and what you’re looking for, like <code>/shop log</code> (shimmy_sam).' },
+      { type: 'improved', text: '🎟️ <strong>Battle Pass: a Shiny Legendary Spin every 10 prestiges.</strong> You still get one at level 100. After that, it’s one every <strong>10 prestiges</strong> instead of every prestige. <strong>Spins you’ve already earned stay.</strong> The count starts from the prestige you had at the restart on January 1, 8:11 PM GMT+8, and <code>/bp</code> shows when your next one comes.' },
       { type: 'fixed', text: '🧹 <strong>Sorting mods can’t buy by accident.</strong> In the chest version of the shop, the sort button of an inventory mod could buy a lot of items at once. Now the shop cancels the trade and tells you why.' },
     ],
   },

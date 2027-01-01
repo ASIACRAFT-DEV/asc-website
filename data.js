@@ -1570,6 +1570,12 @@ const GUIDE = [
 const NEWS = [
   {
     tag: 'Update',
+    title: 'Poker, and battles at a set level',
+    body: 'Live now: Texas Hold’em against the dealer with <code>/casino poker</code>, player battles at the level you pick, and <code>/pwiki</code> pages for Megas and regional forms. Solstice is over, but the Yule Shop stays open until <strong>January 4, 8:00 AM GMT+8</strong>.',
+    link: 'patchnotes.html',
+  },
+  {
+    tag: 'Update',
     title: 'The Tutorial NPC keeps your progress',
     body: 'From the server restart on <strong>December 30, 8:11 AM GMT+8</strong>, clicking the TUTORIAL NPC shows the quest you’re on instead of sending you back to quest 1. Also new: Legendary Cores show the <strong>real chance</strong> of each Pokémon.',
     link: 'patchnotes.html',
@@ -1725,6 +1731,24 @@ const NEWS = [
 //  newest first. `type` per change is one of: new | improved | fixed.
 // =====================================================================
 const PATCHNOTES = [
+  {
+    date: '2027-01-01',
+    tag: 'Update',
+    title: 'Poker, battles at a set level, /pwiki pages for every form, and a Wishing Star screen',
+    changes: [
+      { type: 'new', text: '⏰ <strong>Everything here is live now.</strong> Happy New Year!' },
+      { type: 'new', text: '♠️ <strong>Poker at the casino.</strong> Play Texas Hold’em against the dealer with <code>/casino poker</code> or from the <code>/casino</code> menu. Place an ante of up to <strong>1,500,000 coins</strong> and look at your 2 cards and the first 3 on the board. Then fold and lose the ante, or call for twice the ante. Strong hands pay extra on the ante, up to <strong>100:1</strong> for a royal flush. If you leave in the middle of a hand, it waits for you. Bets count toward the same weekly limit as Roulette and Baccarat.' },
+      { type: 'new', text: '⚔️ <strong>Battles at a set level.</strong> When you challenge a player with <strong>R</strong>, the level you pick now works, in singles and doubles. Both teams fight as healed copies at that level, and your real Pokémon stay as they are. Fused Pokémon can’t join these battles (unavalible_.).' },
+      { type: 'new', text: '📖 <strong><code>/pwiki</code> has pages for forms.</strong> Regional forms, Megas and other forms with their own types, stats or abilities each have a page: <code>/pwiki swampert mega</code>, <code>/pwiki slowking galar</code>. Spawns are still listed per species (thunderwarlord, shimmy_sam).' },
+      { type: 'improved', text: '🌠 <strong>The Wishing Star opens a screen.</strong> It shows every Legendary that can appear where you’re standing, and its chance within its tier. What a wish costs and gives hasn’t changed.' },
+      { type: 'improved', text: '🏆 <strong>Ranked season rewards wait for you.</strong> If you’re offline when a ranked season ends, you get your reward the next time you join. Before, only players who were online got one.' },
+      { type: 'fixed', text: '🎰 <strong>Casino crash on pack 2.3.3.</strong> Clicking the X on a casino table could crash your game. On 2.3.3 you now get the chest menus instead, which are safe. For the animated tables, update to <a href="https://github.com/ASIACRAFT-DEV/cobbleasia-modpack/releases/tag/2.3.4" rel="noopener"><strong>pack 2.3.4 on GitHub</strong></a>. Already on 2.3.3? You only need to swap one file; the steps are on that page.' },
+      { type: 'fixed', text: '🏅 <strong>Gym battles wait for your first move.</strong> A gym battle could be cancelled after 15 seconds while you were still choosing.' },
+      { type: 'fixed', text: '🔔 <strong>Mega Chimecho’s stone.</strong> Beating Mega Chimecho in the Safari should now give you its mega stone. It was announced but never arrived (haxcer).' },
+      { type: 'fixed', text: '🧹 <strong>Small things.</strong> NPC names no longer show up when you press Tab in chat, and the old signs that had piled up at some warps are gone.' },
+      { type: 'improved', text: '❄️ <strong>Solstice has ended. Thank you for playing!</strong> The Yule Shop stays open until <strong>January 4, 8:00 AM GMT+8</strong>, so spend your Aurora Shards with <code>/solstice shop</code> before then.' },
+    ],
+  },
   {
     date: '2026-12-30',
     tag: 'Update',

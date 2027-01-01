@@ -12,6 +12,5 @@ const VIDEOS = [
   {"id":"rJ4birqOFEs","title":"RuneBlock | Official Release Trailer (Minecraft MMORPG)","date":"2026-12-26","short":false,"game":"runeblock"},
   {"id":"zJTP4I186Y4","title":"CRYTHIAN GARCHOMP MOGS","date":"2026-09-17","short":true,"game":"cobblemon"},
   {"id":"bORhVOdJbM0","title":"Cobble Asia Season 2 is finally here! play.cobbleasia.net","date":"2026-08-31","short":true,"game":"cobblemon"},
-  {"id":"urCQ49ZVhdE","title":"Its a Bird! Its a Plane! Its-","date":"2026-05-05","short":true,"game":"cobblemon"},
-  {"id":"YaPrLEa-zuM","title":"CobbleAsia Official Trailer","date":"2026-05-04","short":false,"game":"cobblemon"}
+  {"id":"urCQ49ZVhdE","title":"Its a Bird! Its a Plane! Its-","date":"2026-05-05","short":true,"game":"cobblemon"}
 ];

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T04:40:45.517Z",
+  "generatedAt": "2027-01-01T14:11:42.375Z",
   "count": 43,
   "mods": [
     {
@@ -35,7 +35,7 @@
     {
       "repo": "asc-dexquest",
       "name": "ASC Dex Quests",
-      "version": "1.10.0"
+      "version": "1.10.1"
     },
     {
       "repo": "asc-discord",
@@ -115,7 +115,7 @@
     {
       "repo": "asc-battlepass",
       "name": "CobbleAsia BattlePass",
-      "version": "2.31.0"
+      "version": "2.32.0"
     },
     {
       "repo": "asc-breeding",
@@ -150,7 +150,7 @@
     {
       "repo": "asc-essentials",
       "name": "CobbleAsia Essentials",
-      "version": "10.123.0"
+      "version": "10.126.0"
     },
     {
       "repo": "asc-forge",
@@ -185,7 +185,7 @@
     {
       "repo": "asc-pokewiki",
       "name": "CobbleAsia PokéWiki",
-      "version": "1.24.0"
+      "version": "1.25.0"
     },
     {
       "repo": "asc-pvp",

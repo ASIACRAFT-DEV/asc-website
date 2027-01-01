@@ -3,7 +3,7 @@
 //  load this file instead and share the Cobble Asia page scripts.
 //  To open voting on a list, paste its RuneBlock vote link into VOTE_SITES.
 //  Do not reuse Cobble Asia's links: those votes count for Cobble Asia.
-//  Game facts checked against the live release server on 2026-12-26.
+//  Game facts checked against the live release server on 2027-01-01.
 // =====================================================================
 const SERVER = {
   "name": "RuneBlock",
@@ -78,12 +78,12 @@ const FEATURES = {
     "tag": "/skilltree",
     "category": "Character",
     "featured": true,
-    "blurb": "Level up to 70, spend stat points, and buy skills with Skill Points and Souls.",
+    "blurb": "Level up to 80, spend stat points, and buy skills with Skill Points and Souls.",
     "intro": "Every level gives you stat points and Skill Points. Stat points make you stronger in one direction; Skill Points and Souls buy the skills, upgrades, ultimates and passives in your class skill tree.",
     "how": [
       {
         "title": "Level up",
-        "body": "Kill monsters and finish quests for XP. The level cap is 70 for now and rises as new Acts and regions arrive. Monsters more than 8 levels below you give only a quarter of their XP and Souls."
+        "body": "Kill monsters and finish quests for XP. The level cap is 80, and it opens step by step in your first days. Monsters more than 8 levels below you give only a quarter of their XP and Souls."
       },
       {
         "title": "Spend stat points",
@@ -91,7 +91,7 @@ const FEATURES = {
       },
       {
         "title": "Earn Skill Points",
-        "body": "You get 1 Skill Point per level up to 50, then 1 every 2 levels: 60 at level 70. A whole tree costs more than that, so pick your path."
+        "body": "You get 1 Skill Point per level up to 50, then 1 every 2 levels: 65 at level 80. A whole tree costs more than that, so pick your path."
       },
       {
         "title": "Buy nodes",
@@ -338,7 +338,7 @@ const FEATURES = {
     "tag": "J · Journal",
     "category": "Adventure",
     "featured": true,
-    "blurb": "Six Acts and 66 main quests lead you from Cyrandel across Shinkara.",
+    "blurb": "Eight Acts and 94 main quests lead you from Cyrandel across Shinkara.",
     "intro": "The main story is told in Acts, each set in its own region. It starts by itself when you leave the tutorial island, and each Act leads into the next. Acts 1 to 4 are open from your first day, then one more Act opens every day.",
     "how": [
       {
@@ -347,7 +347,7 @@ const FEATURES = {
       },
       {
         "title": "Act 2 · Briar Glen (10–16)",
-        "body": "Elder Wren in the village of Briar Glen. 12 quests."
+        "body": "Elder Wren in the village of Briar Glen. 15 quests."
       },
       {
         "title": "Act 3 · Elderwood (16–25)",
@@ -355,7 +355,7 @@ const FEATURES = {
       },
       {
         "title": "Act 4 · Dusthaven (25–30)",
-        "body": "Captain Rusk at the Dusthaven camp. 9 quests."
+        "body": "Captain Rusk at the Dusthaven camp. 10 quests."
       },
       {
         "title": "Act 5 · Frostfall (30–40)",
@@ -364,6 +364,14 @@ const FEATURES = {
       {
         "title": "Act 6 · Havenport (40–50)",
         "body": "Harbourmaster Orla Brine on the Havenport piers. 10 quests."
+      },
+      {
+        "title": "Act 7 · Cinderreach (50–65)",
+        "body": "Kilnmaster Dorrik Vael in Stonehelm. 12 quests."
+      },
+      {
+        "title": "Act 8 · Stonereach (65–80)",
+        "body": "Cairnmaster Hesk Tolland in the jungle of Verdant Oasis. 12 quests, from level 62."
       }
     ],
     "commands": [
@@ -389,10 +397,55 @@ const FEATURES = {
       }
     ],
     "notes": [
-      "Acts 1 to 4 are open from your first day. After that, one more Act opens every day at 8:00 AM (UTC+8). Your level cap follows: level 30 on day 1, 40 on day 2 and 70 from day 3.",
+      "Acts 1 to 4 are open from your first day. After that, one more Act opens every day at 8:00 AM (UTC+8). Your level cap follows: level 30 on day 1, 40 on day 2, 70 on days 3 and 4, and 80 from day 5.",
+      "The first players reach Act 8 on January 3.",
       "You can start a quest from 3 levels below its level.",
-      "Cyrandel has 8 side quests and Havenport has 6.",
-      "More Acts arrive with new regions."
+      "There are 20 side quests: 8 in Cyrandel, 2 in Briar Glen, 1 in Elderwood, 1 in Dusthaven and 8 in Havenport."
+    ]
+  },
+  "rb-dailies": {
+    "name": "Task Boards & Daily Quests",
+    "short": "Daily Quests",
+    "accent": "amber",
+    "tag": "/tasks",
+    "category": "Adventure",
+    "featured": false,
+    "blurb": "Pick up quick tasks on the roads, and earn Wish Tokens with daily and weekly quests.",
+    "intro": "Two Task Boards stand on the roads of every area, with new tasks every day. Daily and weekly quests open during Act 2.",
+    "how": [
+      {
+        "title": "Find a Task Board",
+        "body": "Type /find task board and follow the golden line. The boards are for players from level 5."
+      },
+      {
+        "title": "Pick a task",
+        "body": "Right-click the board and choose from three tasks. Each asks for monsters of that area and pays XP, Gold and Souls as soon as you're done. You can have three tasks at once, and party members nearby share the kills."
+      },
+      {
+        "title": "Open your daily quests",
+        "body": "The quest Wren's List in Act 2 opens daily and weekly quests: hunt monsters, clear dungeons, play with a friend or fight with your pet out. Party quests are optional."
+      },
+      {
+        "title": "Earn Wish Tokens",
+        "body": "Finish all 3 daily quests for a Wish Token, and all 3 weekly quests for 3 more. Spend them at the Wishing Well in Dusthaven, which opens in Act 4. Every wish is a weapon or armour look you don't own yet."
+      }
+    ],
+    "commands": [
+      {
+        "cmd": "/tasks",
+        "desc": "See your tasks."
+      },
+      {
+        "cmd": "/dailies",
+        "desc": "See your daily and weekly quests."
+      },
+      {
+        "cmd": "/find task board",
+        "desc": "Follow a golden line to the nearest board."
+      }
+    ],
+    "notes": [
+      "Wish Tokens can't be bought."
     ]
   },
   "rb-neptar": {
@@ -414,8 +467,8 @@ const FEATURES = {
         "body": "You can't walk or travel into a region below its opening level: Briar Glen 7, Elderwood 12, Dusthaven 18, Frostfall 25, Havenport 35, Verdant Oasis 45, Stonehelm 47."
       },
       {
-        "title": "Read the zones",
-        "body": "Green zones are safe and yellow zones are neutral. Outside them, other players can attack you."
+        "title": "No PvP in the wild",
+        "body": "Players can't hurt each other. Want a fight? Stand near a player and type /duel and their name. If they accept, only you two can fight. Nobody loses anything."
       },
       {
         "title": "Travel fast",
@@ -464,7 +517,7 @@ const FEATURES = {
     "category": "Combat",
     "featured": false,
     "blurb": "Monster packs, camp elites and rare monsters that drop better caskets.",
-    "intro": "Monsters roam in packs around players and gather in 24 camps with fixed level ranges. Elites guard the camps, and the longer you hunt, the likelier a rare monster appears.",
+    "intro": "Monsters roam in packs around players and gather in 28 camps with fixed level ranges. Elites guard the camps, and the longer you hunt, the likelier a rare monster appears.",
     "how": [
       {
         "title": "Find a camp",
@@ -501,7 +554,7 @@ const FEATURES = {
     "how": [
       {
         "title": "Find them",
-        "body": "Hollow Stalker (Elderwood), Ashen Colossus (Dusthaven), Frost Wyrm (Frostfall), Silent Commander (between Elderwood and Dusthaven) and the Echo of Azkharoth (Stonehelm). /bosses shows each lair and whether the boss is awake."
+        "body": "Hollow Stalker (Elderwood), Ashen Colossus (Dusthaven), Frost Wyrm (Frostfall), Silent Commander (Stonehelm) and the Echo of Azkharoth (Stonehelm). They are level 20, 28, 38, 60 and 70. /bosses shows each lair and whether the boss is awake."
       },
       {
         "title": "Watch for the signs",
@@ -534,7 +587,7 @@ const FEATURES = {
     "category": "Endgame",
     "featured": true,
     "blurb": "Hunt the Grave-Warden Herald for a key, then clear its rooms and boss with up to four players.",
-    "intro": "Mossgrave Cellars is RuneBlock's first dungeon: a chain of rooms and a boss, monsters level 3 to 8, for 1 to 4 players at level 3 or higher. Seven more dungeons wait in the later regions: /dungeon list shows them all.",
+    "intro": "Mossgrave Cellars is RuneBlock's first dungeon: a chain of rooms and a boss, monsters level 3 to 8, for 1 to 4 players at level 3 or higher. Eight more dungeons wait in the later regions: /dungeon list shows them all.",
     "how": [
       {
         "title": "Hunt the Herald",
@@ -542,7 +595,11 @@ const FEATURES = {
       },
       {
         "title": "Enter",
-        "body": "Hold the key in your main hand and right-click the Mossgrave Warden in Cyrandel, or use /dungeon start mossgrave_cellars. Your party must be within 16 blocks."
+        "body": "With the key in your bag, right-click the Mossgrave Warden in Cyrandel, or use /dungeon start mossgrave_cellars. Your party must be within 16 blocks."
+      },
+      {
+        "title": "Bring help",
+        "body": "No party? Type /dungeon hire before you enter. Bram holds the monsters and Ilse heals, at half a player's strength and without taking loot. Your first hire each day is free, then each hero costs 60 Gold per run. Hired heroes only join in Mossgrave Cellars."
       },
       {
         "title": "Survive",
@@ -560,7 +617,11 @@ const FEATURES = {
       },
       {
         "cmd": "/dungeon start &lt;dungeon&gt;",
-        "desc": "Start a run with the key in your hand."
+        "desc": "Start a run with a key from your bag."
+      },
+      {
+        "cmd": "/dungeon hire",
+        "desc": "Hire Bram and Ilse for Mossgrave Cellars."
       },
       {
         "cmd": "/dungeon ready",
@@ -711,11 +772,11 @@ const FEATURES = {
     "featured": false,
     "soon": true,
     "blurb": "Maelgor and Azkharoth wait for parties of the highest levels.",
-    "intro": "Guardian Raids pit a party of 1 to 4 against a colossal Guardian. Two remain: The Drowned Deep (Maelgor, level 79) and Worldbreaker (Azkharoth, level 95). Both need more than today's level cap of 70, so they open as the cap rises.",
+    "intro": "Guardian Raids pit a party of 1 to 4 against a colossal Guardian. Two remain: The Drowned Deep (Maelgor, level 79) and Worldbreaker (Azkharoth, level 95). You can reach level 79 once Act 8 is open to you. Worldbreaker is above today's level cap of 80.",
     "how": [
       {
-        "title": "Coming with higher levels",
-        "body": "Watch the patch notes: the raids open when the level cap reaches them."
+        "title": "Reach the level",
+        "body": "The Drowned Deep opens at level 79 and is also part of the Act 8 story. Worldbreaker opens when the level cap reaches 95."
       }
     ],
     "commands": [],
@@ -815,6 +876,7 @@ const FEATURE_ORDER = [
   "rb-gear",
   "rb-gems",
   "rb-alchemy",
+  "rb-dailies",
   "rb-neptar",
   "rb-wild-hunts",
   "rb-world-bosses",
@@ -999,7 +1061,23 @@ const COMMANDS = [
       },
       {
         "cmd": "/news",
-        "desc": "The latest patch notes as a book."
+        "desc": "The latest patch notes."
+      },
+      {
+        "cmd": "/tasks",
+        "desc": "Your Task Board tasks and how far you are."
+      },
+      {
+        "cmd": "/dailies",
+        "desc": "Your daily and weekly quests (from the quest Wren's List in Act 2)."
+      },
+      {
+        "cmd": "/find <what>",
+        "desc": "Follow a golden line to the nearest shop, dungeon, Task Board or monster material, e.g. /find blacksmith. /find shows the list."
+      },
+      {
+        "cmd": "/spawn",
+        "desc": "Go back to Cyrandel for free, every 30 minutes. Not in a fight or a dungeon."
       },
       {
         "cmd": "/travel",
@@ -1032,6 +1110,14 @@ const COMMANDS = [
       {
         "cmd": "/zone",
         "desc": "See the nearest town and nearby camps."
+      },
+      {
+        "cmd": "/rankings",
+        "desc": "Today's top 10 by Power and your place. /rankings yesterday shows the winners."
+      },
+      {
+        "cmd": "/activity",
+        "desc": "How many players are online through the day."
       },
       {
         "cmd": "/bosses",
@@ -1069,7 +1155,11 @@ const COMMANDS = [
       },
       {
         "cmd": "/dungeon start <dungeon>",
-        "desc": "Start a run with the key in your main hand."
+        "desc": "Start a run with a key from your bag."
+      },
+      {
+        "cmd": "/dungeon hire",
+        "desc": "Hire Bram and Ilse for Mossgrave Cellars."
       },
       {
         "cmd": "/dungeon ready",
@@ -1153,6 +1243,18 @@ const COMMANDS = [
         "desc": "Remove your listing."
       },
       {
+        "cmd": "/duel <player>",
+        "desc": "Ask a player near you for a friendly duel. /duel accept, /duel decline and /duel toggle answer requests."
+      },
+      {
+        "cmd": "/viewplayer <player>",
+        "desc": "See a player's class, level, power, gear, pet and mount. In a town you can also right-click them."
+      },
+      {
+        "cmd": "/mail",
+        "desc": "Your mailbox: gifts, and items that didn't fit in your bag."
+      },
+      {
         "cmd": "/trade <player>",
         "desc": "Ask a nearby player to trade (in a town)."
       },
@@ -1215,6 +1317,10 @@ const COMMANDS = [
     "group": "Settings",
     "items": [
       {
+        "cmd": "/settings",
+        "desc": "All settings in one place."
+      },
+      {
         "cmd": "/damagenumbers [on|off]",
         "desc": "Show or hide damage numbers."
       },
@@ -1242,7 +1348,7 @@ const GUIDE = [
   },
   {
     "title": "Connect and pick RuneBlock",
-    "body": "Add the server <code>play.cobbleasia.net</code>. It is the Cobble Asia network: pick <b>RuneBlock</b> in the lobby. RuneBlock opens on <b>December 27 at 8:10 AM (UTC+8)</b>.",
+    "body": "Add the server <code>play.cobbleasia.net</code>. It is the Cobble Asia network: pick <b>RuneBlock</b> in the lobby. RuneBlock has been open since December 27.",
     "cmds": []
   },
   {
@@ -1305,10 +1411,10 @@ const GUIDE = [
 
 const NEWS = [
   {
-    "tag": "Release",
-    "title": "RuneBlock releases December 27, 8:10 AM (UTC+8)",
-    "body": "The official release brings a new world, the 6-Act story, rebuilt monsters, bosses and gear, and a free Shadow Horse for everyone.",
-    "link": "runeblock.html#release"
+    "tag": "Patch notes",
+    "title": "January 1: Act 8, Task Boards and welcome gifts",
+    "body": "A new Act in the jungle, quick tasks on every road, seven gifts for new players, and a golden line to whatever you're looking for.",
+    "link": "rb-patchnotes.html"
   },
   {
     "tag": "World",
@@ -1317,10 +1423,10 @@ const NEWS = [
     "link": "runeblock.html#world"
   },
   {
-    "tag": "Patch notes",
-    "title": "Everything that changed since the beta",
-    "body": "One Act a day, 5 new story quests, themed dungeons, 3D gear, new music, and play without any mods.",
-    "link": "rb-patchnotes.html"
+    "tag": "Release",
+    "title": "RuneBlock is open",
+    "body": "Released on December 27 with a new world, a fresh start for everyone and a free Shadow Horse for every account.",
+    "link": "runeblock.html#release"
   },
   {
     "tag": "Guide",
@@ -1332,14 +1438,100 @@ const NEWS = [
 
 const PATCHNOTES = [
   {
+    "date": "2027-01-01",
+    "tag": "Major Update",
+    "title": "Act 8, Task Boards and welcome gifts",
+    "changes": [
+      {
+        "type": "new",
+        "text": "<strong>Act 8: Stonereach.</strong> Twelve new quests in the jungle of Verdant Oasis, from level 62, with a new dungeon (the Hall of Entries, from level 73) and four new monster camps for levels 60 to 79. Act 8 opens the day after your Act 7. The first players get in on January 3 at 8:00 AM (UTC+8). Your level cap goes up to 80 on the same day."
+      },
+      {
+        "type": "new",
+        "text": "<strong>Task Boards.</strong> Two boards stand on the roads of every area, for players from level 5. Right-click one and pick from three tasks. Each pays XP, Gold and Souls as soon as you're done, and new tasks come every day. /tasks shows yours."
+      },
+      {
+        "type": "new",
+        "text": "<strong>Seven welcome gifts.</strong> New to RuneBlock? Finish your first quest and a gift waits in /mail. Log in on another day for the next one. The second one is a Pet Egg, and a missed day costs you nothing."
+      },
+      {
+        "type": "new",
+        "text": "<strong>Bram helps with your first dungeon.</strong> He waits beside the Mossgrave Warden. Talk to him and he fights at your side for free until you clear Mossgrave Cellars for the first time."
+      },
+      {
+        "type": "new",
+        "text": "<strong>Find anything.</strong> Type /find blacksmith, /find raider sigil or /find task board and a golden line leads you to the nearest one. It works for every shop, dungeon, monster material and Task Board."
+      },
+      {
+        "type": "new",
+        "text": "<strong>Meet other players.</strong> Right-click a player in town to see their class, level, power, gear, pet and mount, and to invite, trade, duel or whisper. Elsewhere, use /viewplayer and their name."
+      },
+      {
+        "type": "new",
+        "text": "<strong>Three side quests by the sea and in the desert.</strong> Pip Dunmore (from level 24), Harbourmaster Orla Brine (from level 40) and Ferryman Pomfret Vane (from level 41) have work for you. The rewards are looks for /wardrobe."
+      },
+      {
+        "type": "new",
+        "text": "<strong>Daily and weekly quests for parties and pets.</strong> Clear dungeons with a friend, or fight with your pet out. Party quests are optional."
+      },
+      {
+        "type": "improved",
+        "text": "<strong>Act 4 for everyone.</strong> New players start with Acts 1 to 4 open and can reach level 30 on their first day."
+      },
+      {
+        "type": "improved",
+        "text": "<strong>An easier Act 1.</strong> Your first fight starts right where the tutorial ends. Every Burrow Risen, Gutter Rat, Shambler and Thicket Weaver counts for the quests that ask for them. If you get stuck in one of the first quests, a reminder and the golden line help you on."
+      },
+      {
+        "type": "improved",
+        "text": "<strong>Living towns.</strong> Townsfolk walk around in all seven towns. Click one for a chat."
+      },
+      {
+        "type": "improved",
+        "text": "<strong>See your XP.</strong> Every kill shows its XP over the monster. You can turn it off in /settings. /activity shows when most players are online."
+      },
+      {
+        "type": "improved",
+        "text": "<strong>Shops, dungeons and boards on your map.</strong> Version 0.3.6 of our GUI mod shows them on the map and the minimap. Click one on the map to pin it. The update is optional: search for RuneBlock GUI on CurseForge."
+      },
+      {
+        "type": "fixed",
+        "text": "<strong>Fixes.</strong> Turning pages at the Blacksmith no longer disconnects you. Into the Old Granary in Act 2 opens at level 10. Quests with several spots lead you from one to the next. Story bosses no longer show as level 1. The name of the monster that killed you no longer stays in the air. Townsfolk near you no longer lower your chance to meet a rare monster."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "tag": "Update",
+    "title": "Act 7, side quests and /spawn",
+    "changes": [
+      {
+        "type": "new",
+        "text": "<strong>Act 7: Cinderreach.</strong> 12 new quests and three new bosses at Stonehelm, for levels 50 to 65. Act 7 opens the day after your Act 6. You can enter Stonehelm from level 47."
+      },
+      {
+        "type": "new",
+        "text": "<strong>The Scarecrow's Wardrobe.</strong> Tobias Oake in Briar Glen says his scarecrows dress too well. Collect all four pieces and wear the look with /wardrobe (from level 9)."
+      },
+      {
+        "type": "new",
+        "text": "<strong>Facing the Harvest and Letters for the Roots.</strong> Elder Wren knows an old rhyme about the scarecrows (from level 10), and a baker in the Mangrove village has four letters to deliver (from level 15)."
+      },
+      {
+        "type": "new",
+        "text": "<strong>Lost? Type /spawn.</strong> It takes you to Cyrandel for free, every 30 minutes. Not in a fight or in a dungeon."
+      },
+      {
+        "type": "fixed",
+        "text": "<strong>Fixes.</strong> Pressing Cancel on the register screen no longer leaves you stuck without an account. You have 2 minutes to log in instead of 1. The map no longer shows when a world boss wakes up. Riding into a region that's too high for you puts you down just before the border."
+      }
+    ]
+  },
+  {
     "date": "2026-12-30",
     "tag": "Update",
     "title": "Pinned minimap and daily power ranking",
     "changes": [
-      {
-        "type": "new",
-        "text": "<strong>From the next restart.</strong> Everything in this update arrives with the next server restart, normally 8:10 AM (UTC+8) on December 30."
-      },
       {
         "type": "new",
         "text": "<strong>Pinned minimap.</strong> Version 0.3.4 of our GUI mod shows a minimap under your quest list, with towns, gates, camps, world bosses, your party and your quest target. Press I to pin or unpin it, and [ and ] to zoom. The update is optional: get it on CurseForge under RuneBlock GUI, or from <a href=\"https://github.com/ASIACRAFT-DEV/runeblock-client/releases/tag/v0.3.4\">our GitHub</a>."
@@ -1350,11 +1542,50 @@ const PATCHNOTES = [
       },
       {
         "type": "new",
-        "text": "<strong>Daily Power Ranking.</strong> When you log in, you see yesterday's top 3 players by Power. The first ranking shows from 8:00 AM (UTC+8) on December 31. First place wins 1,000 Gold and 5 Ember Cores, second 600 and 3, third 400 and 2."
+        "text": "<strong>Daily Power Ranking.</strong> When you log in, you see yesterday's top 3 players by Power. First place wins 1,000 Gold and 5 Ember Cores, second 600 and 3, third 400 and 2."
       },
       {
         "type": "improved",
         "text": "<strong>Ember Cores from dungeons.</strong> Every clear gives Ember Cores: Redrock Bandit Canyon 1, Rimehold Crypt 2, Drowned Grotto 3."
+      }
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "tag": "Update",
+    "title": "Duels, the Wishing Well and monster weaknesses",
+    "changes": [
+      {
+        "type": "new",
+        "text": "<strong>Dungeon rooms.</strong> Every run draws its own rooms: caves, round halls, chapels, collapsed ruins and winding tunnels. Your first clear of a dungeon is never a corrupted run."
+      },
+      {
+        "type": "improved",
+        "text": "<strong>No more PvP in the wild.</strong> Players can't hurt each other, so you can fight bosses side by side."
+      },
+      {
+        "type": "new",
+        "text": "<strong>Duels anywhere.</strong> Stand near a player and type /duel and their name. If they accept, only you two can fight, right there. You lose nothing."
+      },
+      {
+        "type": "new",
+        "text": "<strong>The Wishing Well.</strong> A short quest in Act 4 opens the well in Dusthaven and gives you a free wish: a weapon or armour look you don't own yet. Daily and weekly quests give more Wish Tokens."
+      },
+      {
+        "type": "new",
+        "text": "<strong>Monster weaknesses.</strong> Monsters from level 15 up have an element. The plate over their head shows what they resist and what they're weak to."
+      },
+      {
+        "type": "new",
+        "text": "<strong>News with pictures.</strong> /news is now a screen with pictures, no mods needed."
+      },
+      {
+        "type": "improved",
+        "text": "<strong>Combat.</strong> A Mage's wand attack hits up to 2 monsters in a line, a staff attack up to 3. Monsters from level 20 up are harder to knock back."
+      },
+      {
+        "type": "fixed",
+        "text": "<strong>Fixes.</strong> The Ashen Colossus: its circles stop moving one second before they hit. Skeleton bosses no longer run away from pets. Key Guardians only appear under open sky. Dungeon keys that don't fit in your bag wait in /mail."
       }
     ]
   },

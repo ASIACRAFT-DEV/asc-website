@@ -28,8 +28,8 @@ const FEATURES = {
     "intro": "Every adventurer follows one of five classes: Warrior, Archer, Mage, Priest or Rogue. Your class sets your weapons, your skills and your role in a party. Its subclasses (two or three per class) are branches of your skill tree, so your build grows from the branches you invest in.",
     "how": [
       {
-        "title": "Pick your class on the tutorial island",
-        "body": "At the Awakening Shrine, right-click the crystal or type /class and choose. If you skipped the tutorial, use /class choose &lt;class&gt;."
+        "title": "Pick your class when you create your character",
+        "body": "The class screen opens when you first join. If you skip it, you start as a Warrior and can change once for free before level 5 with /tutorial class &lt;class&gt;."
       },
       {
         "title": "Know your role",
@@ -1366,9 +1366,9 @@ const GUIDE = [
   },
   {
     "title": "Finish the tutorial island",
-    "body": "Six short stops, about five minutes: the signpost, the <b>Awakening Shrine</b> where you choose <b>Warrior, Archer, Mage, Priest or Rogue</b>, the training yard (you get your class weapon), your first fight, the supplies (a set of <b>Ironbound armour</b>: put it on), and the portal, where the Adventurer's Handbook opens. You get a free <b>Shadow Horse</b> at the start, and finishing gives <b>100 Gold</b>. Choose your class carefully: class changes are off.",
+    "body": "Four short stops. You land right in your <b>first fight</b> with your class weapon in hand, then try your <b>first skill</b>, take a set of <b>Ironbound armour</b> (put it on), and step through the <b>portal</b>, where the Adventurer's Handbook opens. You get a free <b>Shadow Horse</b> at the start, and finishing gives <b>100 Gold</b>. You choose your class when you create your character. Skipped it? You start as a <b>Warrior</b> and can change once for free before level 5.",
     "cmds": [
-      "/class",
+      "/tutorial class <class>",
       "/tutorial hint",
       "/guide"
     ]
@@ -1437,6 +1437,25 @@ const NEWS = [
 ];
 
 const PATCHNOTES = [
+  {
+    "date": "2027-01-01",
+    "tag": "Update",
+    "title": "The tutorial starts with a fight",
+    "changes": [
+      {
+        "type": "improved",
+        "text": "<strong>Fight first.</strong> New characters land right in their first fight, weapon in hand, and then try their first skill. The walk before it is gone."
+      },
+      {
+        "type": "new",
+        "text": "<strong>One free class change.</strong> Skipped the class screen? You start as a Warrior and can change your class once for free before level 5."
+      },
+      {
+        "type": "fixed",
+        "text": "<strong>Mages and Priests.</strong> Your attacks no longer stop at other players standing in the way."
+      }
+    ]
+  },
   {
     "date": "2027-01-01",
     "tag": "Major Update",

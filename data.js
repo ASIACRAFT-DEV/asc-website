@@ -1570,6 +1570,12 @@ const GUIDE = [
 const NEWS = [
   {
     tag: 'Update',
+    title: 'The Collector’s Book is open',
+    body: 'Collect all <strong>94 Legendary and Mythical Pokémon</strong> with <code>/collection</code>. Every page you finish pays coins, Orbs, Tokens and a title, and most pages add a key. Also new: <code>/pwiki</code> explains abilities, and <code>/shop log</code> searches the shop.',
+    link: 'patchnotes.html',
+  },
+  {
+    tag: 'Update',
     title: 'Poker, and battles at a set level',
     body: 'Live now: Texas Hold’em against the dealer with <code>/casino poker</code>, player battles at the level you pick, and <code>/pwiki</code> pages for Megas and regional forms. Solstice is over, but the Yule Shop stays open until <strong>January 4, 8:00 AM GMT+8</strong>.',
     link: 'patchnotes.html',
@@ -1731,6 +1737,20 @@ const NEWS = [
 //  newest first. `type` per change is one of: new | improved | fixed.
 // =====================================================================
 const PATCHNOTES = [
+  {
+    date: '2027-01-02',
+    tag: 'Update',
+    title: 'The Collector’s Book, ability texts in /pwiki, and a faster way to search the shop',
+    changes: [
+      { type: 'new', text: '⏰ <strong>Everything here is live now.</strong>' },
+      { type: 'new', text: '📖 <strong>The Collector’s Book.</strong> Open it with <code>/collection</code>. It has one page per generation for all <strong>94 Legendary and Mythical Pokémon</strong>. Have one in your party or PC and its spot unlocks, and it stays unlocked even if you trade the Pokémon away later (idea by LilCamo and darkseverin).' },
+      { type: 'new', text: '🎁 <strong>Rewards for every page.</strong> Each finished page pays <strong>2 to 5 million coins</strong>, Orbs, Tokens and its own title. Depending on the page, there’s also a Mythical or Legendary Spin, a SolForge or Arctis Key, or a Legendary Core. Fill the whole book for a <strong>Nexus Key</strong>, 250 Orbs and the title <strong>The One Above All</strong>. Keys and Cores from the book can’t be traded.' },
+      { type: 'new', text: '🔎 <strong>Good to know.</strong> Each Pokémon unlocks a spot for <strong>one player only</strong>, so check with <code>/collection check</code> before you trade for one. Pokémon you’ve already traded away don’t count, and a Pokémon inside a fusion counts once you unfuse it.' },
+      { type: 'improved', text: '📚 <strong><code>/pwiki</code> explains abilities.</strong> Every ability now has a sentence about what it does, Hidden Abilities too (shimmy_sam).' },
+      { type: 'improved', text: '🛒 <strong>Search the shop right away.</strong> Type <code>/shop</code> and what you’re looking for, like <code>/shop log</code> (shimmy_sam).' },
+      { type: 'fixed', text: '🧹 <strong>Sorting mods can’t buy by accident.</strong> In the chest version of the shop, the sort button of an inventory mod could buy a lot of items at once. Now the shop cancels the trade and tells you why.' },
+    ],
+  },
   {
     date: '2027-01-01',
     tag: 'Update',

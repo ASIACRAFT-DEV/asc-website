@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T22:57:54.711Z",
+  "generatedAt": "2027-01-01T04:40:45.517Z",
   "count": 43,
   "mods": [
     {
@@ -35,7 +35,7 @@
     {
       "repo": "asc-dexquest",
       "name": "ASC Dex Quests",
-      "version": "1.9.0"
+      "version": "1.10.0"
     },
     {
       "repo": "asc-discord",
